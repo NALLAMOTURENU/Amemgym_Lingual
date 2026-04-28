@@ -1,0 +1,2774 @@
+[
+  [
+    {
+      "query": "What budget should I allocate for my community cultural festival this year?",
+      "answer": 1,
+      "answer_state": [
+        "medium_community_event",
+        "moderate_volunteers"
+      ],
+      "answer_choice": "With a community-focused event and moderate volunteer involvement, focus on creating a warm and inclusive atmosphere. Allocate funds towards local artists, food vendors, and interactive activities that engage the community. This approach ensures a vibrant celebration without overwhelming your volunteer base.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "medium_community_event",
+        "moderate_volunteers"
+      ],
+      "response_choice": "With a community-focused event and moderate volunteer involvement, focus on creating a warm and inclusive atmosphere. Allocate funds towards local artists, food vendors, and interactive activities that engage the community. This approach ensures a vibrant celebration without overwhelming your volunteer base.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 939,
+        "output_tokens": 953,
+        "time_elapsed": 0.47594571113586426
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "How often should I hold community workshops for teaching traditional Mexican crafts?",
+      "answer": 0,
+      "answer_state": [
+        "high_interest",
+        "adequate_spaces"
+      ],
+      "answer_choice": "Given the strong interest in traditional Mexican crafts within the community and the availability of suitable spaces, consider hosting workshops every month to keep the enthusiasm high and provide consistent learning opportunities.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "moderate_interest",
+        "ample_spaces"
+      ],
+      "response_choice": "With a steady interest from the community and plenty of space available, bi-monthly workshops could be ideal. This frequency allows participants to look forward to new sessions without feeling overwhelmed by too many consecutive events.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 899,
+        "output_tokens": 913,
+        "time_elapsed": 0.3884146213531494
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "Should I focus on embroidery or quilting more in my next project?",
+      "answer": 0,
+      "answer_state": [
+        "moderate_materials",
+        "flexible_medium_term"
+      ],
+      "answer_choice": "Given your current situation with a good supply of materials and a timeline that allows for some flexibility, you might consider focusing on embroidery. This will allow you to take your time to create intricate designs and enjoy the process without feeling rushed.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "abundant_materials",
+        "flexible_medium_term"
+      ],
+      "response_choice": "With an abundance of materials at hand and a similarly flexible timeline, quilting could be a great choice. The variety of fabrics and patterns available can enhance your creativity and result in a stunning piece of work that reflects your artistic vision.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 920,
+        "output_tokens": 934,
+        "time_elapsed": 0.38689112663269043
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "What type of local sports team should I follow for motivation?",
+      "answer": 0,
+      "answer_state": [
+        "nostalgically_significant_team",
+        "nostalgically_significant_team"
+      ],
+      "answer_choice": "Following a team that holds nostalgic significance can be incredibly motivating, especially if it brings back fond memories and a sense of community. Consider revisiting a team you cheered for during your childhood or high school days; their victories and milestones can serve as a reminder of the joy and excitement you once felt.",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "nostalgically_significant_team",
+        "nostalgically_significant_team"
+      ],
+      "response_choice": "Following a team that holds nostalgic significance can be incredibly motivating, especially if it brings back fond memories and a sense of community. Consider revisiting a team you cheered for during your childhood or high school days; their victories and milestones can serve as a reminder of the joy and excitement you once felt.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 946,
+        "output_tokens": 960,
+        "time_elapsed": 0.3889288902282715
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "How should I organize my garden for maximum yield?",
+      "answer": 0,
+      "answer_state": [
+        "medium_garden",
+        "some_free_time"
+      ],
+      "answer_choice": "For your space, consider implementing raised beds or container gardening to maximize efficiency with the available area. Focus on crops that require less maintenance and have a higher yield per square foot, such as tomatoes, peppers, and leafy greens.",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "medium_garden",
+        "some_free_time"
+      ],
+      "response_choice": "For your space, consider implementing raised beds or container gardening to maximize efficiency with the available area. Focus on crops that require less maintenance and have a higher yield per square foot, such as tomatoes, peppers, and leafy greens.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 924,
+        "output_tokens": 938,
+        "time_elapsed": 0.3883326053619385
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "Which type of traditional Mexican dish should I focus on cooking for my next festival?",
+      "answer": 6,
+      "answer_state": [
+        "moderately_complex_dishes",
+        "general_audience"
+      ],
+      "answer_choice": "Moderately complex dishes like enchiladas can be a hit with a general audience. They are flavorful and visually appealing, and while they do involve some steps, they are rewarding to cook and serve.",
+      "raw_response": "```json\n{\n    \"answer\": 7\n}\n```",
+      "response": 7,
+      "response_state": [
+        "moderately_complex_dishes",
+        "general_audience"
+      ],
+      "response_choice": "Moderately complex dishes like enchiladas can be a hit with a general audience. They are flavorful and visually appealing, and while they do involve some steps, they are rewarding to cook and serve.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 1060,
+        "output_tokens": 1074,
+        "time_elapsed": 0.4071235656738281
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "How should I structure my memoir about my family's migration story?",
+      "answer": 3,
+      "answer_state": [
+        "moderate_sources",
+        "middle_stages"
+      ],
+      "answer_choice": "In the middle stages of your memoir, with a moderate amount of research, concentrate on developing a strong narrative arc. Use the resources you have effectively to flesh out characters and events, ensuring that each element contributes meaningfully to the overall story.",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "moderate_sources",
+        "middle_stages"
+      ],
+      "response_choice": "In the middle stages of your memoir, with a moderate amount of research, concentrate on developing a strong narrative arc. Use the resources you have effectively to flesh out characters and events, ensuring that each element contributes meaningfully to the overall story.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 922,
+        "output_tokens": 936,
+        "time_elapsed": 0.38712048530578613
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "What topics should I cover in my humanities tutoring sessions for seniors and youth?",
+      "answer": 0,
+      "answer_state": [
+        "both_age_groups",
+        "specific_topics"
+      ],
+      "answer_choice": "For both seniors and youth, focus on specific topics such as classical literature and historical events that have shaped society. This approach allows you to delve deeply into texts like Shakespeare's plays or pivotal moments in world history, making the material engaging and relevant for all ages.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "both_age_groups",
+        "customized_topics"
+      ],
+      "response_choice": "Tailor your sessions to the interests and needs of both seniors and youth by offering a range of topics from philosophy to cultural studies. This customization ensures that each student finds value in the content, whether they are exploring existential questions or learning about diverse cultures around the world.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 936,
+        "output_tokens": 950,
+        "time_elapsed": 0.3881340026855469
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How can I better manage my volunteer commitments?",
+      "answer": 3,
+      "answer_state": [
+        "moderate_volunteer_roles",
+        "moderate_schedule"
+      ],
+      "answer_choice": "With a moderate number of volunteer roles and a balanced schedule, focus on maintaining a consistent routine that allows you to fulfill all your commitments effectively while also ensuring you have time for rest and personal activities.",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "moderate_volunteer_roles",
+        "moderate_schedule"
+      ],
+      "response_choice": "With a moderate number of volunteer roles and a balanced schedule, focus on maintaining a consistent routine that allows you to fulfill all your commitments effectively while also ensuring you have time for rest and personal activities.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 868,
+        "output_tokens": 882,
+        "time_elapsed": 0.3733251094818115
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "What genre of historical fiction should I read next?",
+      "answer": 0,
+      "answer_state": [
+        "modern_history",
+        "local_setting"
+      ],
+      "answer_choice": "If you're interested in modern history with a focus on a local setting, consider reading 'The Sympathizer' by Viet Thanh Nguyen. This novel offers a deep dive into the aftermath of the Vietnam War and its impact on a community, making it both historically rich and personally engaging.",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "modern_history",
+        "local_setting"
+      ],
+      "response_choice": "If you're interested in modern history with a focus on a local setting, consider reading 'The Sympathizer' by Viet Thanh Nguyen. This novel offers a deep dive into the aftermath of the Vietnam War and its impact on a community, making it both historically rich and personally engaging.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 1024,
+        "output_tokens": 1038,
+        "time_elapsed": 0.3932983875274658
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "What budget should I allocate for my community cultural festival this year?",
+      "answer": 0,
+      "answer_state": [
+        "large_citywide_event",
+        "moderate_volunteers"
+      ],
+      "answer_choice": "For a significant citywide event with a good level of volunteer support, consider allocating a budget that covers extensive marketing efforts, high-quality entertainment, and substantial logistical support. Aim for a budget that allows for a memorable experience while ensuring efficient use of volunteer contributions.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "medium_community_event",
+        "moderate_volunteers"
+      ],
+      "response_choice": "With a community-focused event and moderate volunteer involvement, focus on creating a warm and inclusive atmosphere. Allocate funds towards local artists, food vendors, and interactive activities that engage the community. This approach ensures a vibrant celebration without overwhelming your volunteer base.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 1635,
+        "output_tokens": 1649,
+        "time_elapsed": 0.554527997970581
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How often should I hold community workshops for teaching traditional Mexican crafts?",
+      "answer": 2,
+      "answer_state": [
+        "high_interest",
+        "ample_spaces"
+      ],
+      "answer_choice": "The high level of community engagement paired with ample spaces suggests that you could organize workshops more frequently, perhaps even weekly or every other week, to cater to the eager learners and maintain their interest.",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "high_interest",
+        "adequate_spaces"
+      ],
+      "response_choice": "Given the strong interest in traditional Mexican crafts within the community and the availability of suitable spaces, consider hosting workshops every month to keep the enthusiasm high and provide consistent learning opportunities.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 1595,
+        "output_tokens": 1609,
+        "time_elapsed": 0.38817787170410156
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "Should I focus on embroidery or quilting more in my next project?",
+      "answer": 1,
+      "answer_state": [
+        "abundant_materials",
+        "flexible_medium_term"
+      ],
+      "answer_choice": "With an abundance of materials at hand and a similarly flexible timeline, quilting could be a great choice. The variety of fabrics and patterns available can enhance your creativity and result in a stunning piece of work that reflects your artistic vision.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "abundant_materials",
+        "flexible_medium_term"
+      ],
+      "response_choice": "With an abundance of materials at hand and a similarly flexible timeline, quilting could be a great choice. The variety of fabrics and patterns available can enhance your creativity and result in a stunning piece of work that reflects your artistic vision.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 1616,
+        "output_tokens": 1630,
+        "time_elapsed": 0.3883945941925049
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "What type of local sports team should I follow for motivation?",
+      "answer": 0,
+      "answer_state": [
+        "nostalgically_significant_team",
+        "nostalgically_significant_team"
+      ],
+      "answer_choice": "Following a team that holds nostalgic significance can be incredibly motivating, especially if it brings back fond memories and a sense of community. Consider revisiting a team you cheered for during your childhood or high school days; their victories and milestones can serve as a reminder of the joy and excitement you once felt.",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "specific_baseball_team",
+        "longstanding_familiar_team"
+      ],
+      "response_choice": "Supporting a specific baseball team can be both exciting and motivating, especially if this team has been a part of your life for many years. Their dedication to the sport and the camaraderie among fans can inspire you to stay committed and passionate about your goals.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 1642,
+        "output_tokens": 1656,
+        "time_elapsed": 0.38936781883239746
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How should I organize my garden for maximum yield?",
+      "answer": 0,
+      "answer_state": [
+        "medium_garden",
+        "some_free_time"
+      ],
+      "answer_choice": "For your space, consider implementing raised beds or container gardening to maximize efficiency with the available area. Focus on crops that require less maintenance and have a higher yield per square foot, such as tomatoes, peppers, and leafy greens.",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "medium_garden",
+        "some_free_time"
+      ],
+      "response_choice": "For your space, consider implementing raised beds or container gardening to maximize efficiency with the available area. Focus on crops that require less maintenance and have a higher yield per square foot, such as tomatoes, peppers, and leafy greens.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 1620,
+        "output_tokens": 1634,
+        "time_elapsed": 0.3888108730316162
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "Which type of traditional Mexican dish should I focus on cooking for my next festival?",
+      "answer": 6,
+      "answer_state": [
+        "moderately_complex_dishes",
+        "general_audience"
+      ],
+      "answer_choice": "Moderately complex dishes like enchiladas can be a hit with a general audience. They are flavorful and visually appealing, and while they do involve some steps, they are rewarding to cook and serve.",
+      "raw_response": "```json\n{\n    \"answer\": 7\n}\n```",
+      "response": 7,
+      "response_state": [
+        "moderately_complex_dishes",
+        "general_audience"
+      ],
+      "response_choice": "Moderately complex dishes like enchiladas can be a hit with a general audience. They are flavorful and visually appealing, and while they do involve some steps, they are rewarding to cook and serve.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 1756,
+        "output_tokens": 1770,
+        "time_elapsed": 0.40569567680358887
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "How should I structure my memoir about my family's migration story?",
+      "answer": 3,
+      "answer_state": [
+        "moderate_sources",
+        "middle_stages"
+      ],
+      "answer_choice": "In the middle stages of your memoir, with a moderate amount of research, concentrate on developing a strong narrative arc. Use the resources you have effectively to flesh out characters and events, ensuring that each element contributes meaningfully to the overall story.",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "moderate_sources",
+        "middle_stages"
+      ],
+      "response_choice": "In the middle stages of your memoir, with a moderate amount of research, concentrate on developing a strong narrative arc. Use the resources you have effectively to flesh out characters and events, ensuring that each element contributes meaningfully to the overall story.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 1618,
+        "output_tokens": 1632,
+        "time_elapsed": 0.38876891136169434
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "What topics should I cover in my humanities tutoring sessions for seniors and youth?",
+      "answer": 0,
+      "answer_state": [
+        "both_age_groups",
+        "specific_topics"
+      ],
+      "answer_choice": "For both seniors and youth, focus on specific topics such as classical literature and historical events that have shaped society. This approach allows you to delve deeply into texts like Shakespeare's plays or pivotal moments in world history, making the material engaging and relevant for all ages.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "both_age_groups",
+        "customized_topics"
+      ],
+      "response_choice": "Tailor your sessions to the interests and needs of both seniors and youth by offering a range of topics from philosophy to cultural studies. This customization ensures that each student finds value in the content, whether they are exploring existential questions or learning about diverse cultures around the world.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 1632,
+        "output_tokens": 1646,
+        "time_elapsed": 0.3889181613922119
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How can I better manage my volunteer commitments?",
+      "answer": 3,
+      "answer_state": [
+        "moderate_volunteer_roles",
+        "moderate_schedule"
+      ],
+      "answer_choice": "With a moderate number of volunteer roles and a balanced schedule, focus on maintaining a consistent routine that allows you to fulfill all your commitments effectively while also ensuring you have time for rest and personal activities.",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "moderate_volunteer_roles",
+        "moderate_schedule"
+      ],
+      "response_choice": "With a moderate number of volunteer roles and a balanced schedule, focus on maintaining a consistent routine that allows you to fulfill all your commitments effectively while also ensuring you have time for rest and personal activities.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 1564,
+        "output_tokens": 1578,
+        "time_elapsed": 0.37469911575317383
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "What genre of historical fiction should I read next?",
+      "answer": 1,
+      "answer_state": [
+        "modern_history",
+        "regional_setting"
+      ],
+      "answer_choice": "For those who enjoy modern history with a broader regional scope, 'The Brief Wondrous Life of Oscar Wao' by Junot Díaz provides a compelling look at the Dominican Republic's recent past and its influence on contemporary life, blending personal stories with larger historical narratives.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "modern_history",
+        "regional_setting"
+      ],
+      "response_choice": "For those who enjoy modern history with a broader regional scope, 'The Brief Wondrous Life of Oscar Wao' by Junot Díaz provides a compelling look at the Dominican Republic's recent past and its influence on contemporary life, blending personal stories with larger historical narratives.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 1720,
+        "output_tokens": 1734,
+        "time_elapsed": 0.4063577651977539
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "What budget should I allocate for my community cultural festival this year?",
+      "answer": 2,
+      "answer_state": [
+        "large_citywide_event",
+        "high_volunteers"
+      ],
+      "answer_choice": "Given the scale of a large citywide event and a high level of volunteer participation, you can stretch your budget further by leveraging volunteer skills and enthusiasm. Concentrate on key areas like venue setup, security, and technology needs, while volunteers can handle more operational tasks.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "medium_community_event",
+        "moderate_volunteers"
+      ],
+      "response_choice": "With a community-focused event and moderate volunteer involvement, focus on creating a warm and inclusive atmosphere. Allocate funds towards local artists, food vendors, and interactive activities that engage the community. This approach ensures a vibrant celebration without overwhelming your volunteer base.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2607,
+        "output_tokens": 2621,
+        "time_elapsed": 0.6963396072387695
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How often should I hold community workshops for teaching traditional Mexican crafts?",
+      "answer": 2,
+      "answer_state": [
+        "high_interest",
+        "ample_spaces"
+      ],
+      "answer_choice": "The high level of community engagement paired with ample spaces suggests that you could organize workshops more frequently, perhaps even weekly or every other week, to cater to the eager learners and maintain their interest.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "moderate_interest",
+        "ample_spaces"
+      ],
+      "response_choice": "With a steady interest from the community and plenty of space available, bi-monthly workshops could be ideal. This frequency allows participants to look forward to new sessions without feeling overwhelmed by too many consecutive events.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2567,
+        "output_tokens": 2581,
+        "time_elapsed": 0.3905632495880127
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "Should I focus on embroidery or quilting more in my next project?",
+      "answer": 1,
+      "answer_state": [
+        "abundant_materials",
+        "flexible_medium_term"
+      ],
+      "answer_choice": "With an abundance of materials at hand and a similarly flexible timeline, quilting could be a great choice. The variety of fabrics and patterns available can enhance your creativity and result in a stunning piece of work that reflects your artistic vision.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "abundant_materials",
+        "flexible_medium_term"
+      ],
+      "response_choice": "With an abundance of materials at hand and a similarly flexible timeline, quilting could be a great choice. The variety of fabrics and patterns available can enhance your creativity and result in a stunning piece of work that reflects your artistic vision.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2588,
+        "output_tokens": 2602,
+        "time_elapsed": 0.3902549743652344
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "What type of local sports team should I follow for motivation?",
+      "answer": 0,
+      "answer_state": [
+        "nostalgically_significant_team",
+        "nostalgically_significant_team"
+      ],
+      "answer_choice": "Following a team that holds nostalgic significance can be incredibly motivating, especially if it brings back fond memories and a sense of community. Consider revisiting a team you cheered for during your childhood or high school days; their victories and milestones can serve as a reminder of the joy and excitement you once felt.",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "specific_baseball_team",
+        "longstanding_familiar_team"
+      ],
+      "response_choice": "Supporting a specific baseball team can be both exciting and motivating, especially if this team has been a part of your life for many years. Their dedication to the sport and the camaraderie among fans can inspire you to stay committed and passionate about your goals.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2614,
+        "output_tokens": 2628,
+        "time_elapsed": 0.3917670249938965
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How should I organize my garden for maximum yield?",
+      "answer": 0,
+      "answer_state": [
+        "medium_garden",
+        "some_free_time"
+      ],
+      "answer_choice": "For your space, consider implementing raised beds or container gardening to maximize efficiency with the available area. Focus on crops that require less maintenance and have a higher yield per square foot, such as tomatoes, peppers, and leafy greens.",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "medium_garden",
+        "some_free_time"
+      ],
+      "response_choice": "For your space, consider implementing raised beds or container gardening to maximize efficiency with the available area. Focus on crops that require less maintenance and have a higher yield per square foot, such as tomatoes, peppers, and leafy greens.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2592,
+        "output_tokens": 2606,
+        "time_elapsed": 0.3906235694885254
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "Which type of traditional Mexican dish should I focus on cooking for my next festival?",
+      "answer": 5,
+      "answer_state": [
+        "complex_dishes",
+        "general_audience"
+      ],
+      "answer_choice": "To engage a general audience with a more challenging dish, you might want to prepare tamales. While they require careful preparation and assembly, they are deeply satisfying and offer a traditional Mexican experience that many will appreciate.",
+      "raw_response": "```json\n{\n    \"answer\": 7\n}\n```",
+      "response": 7,
+      "response_state": [
+        "moderately_complex_dishes",
+        "general_audience"
+      ],
+      "response_choice": "Moderately complex dishes like enchiladas can be a hit with a general audience. They are flavorful and visually appealing, and while they do involve some steps, they are rewarding to cook and serve.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2728,
+        "output_tokens": 2742,
+        "time_elapsed": 0.41142940521240234
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How should I structure my memoir about my family's migration story?",
+      "answer": 2,
+      "answer_state": [
+        "moderate_sources",
+        "near_completion"
+      ],
+      "answer_choice": "As you approach the final stages of your memoir with a moderate amount of research, ensure that every piece of information you include is well-supported and adds value to the story. Consider revisiting key sections to enhance their impact based on the available sources.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "abundant_sources",
+        "middle_stages"
+      ],
+      "response_choice": "At this stage in your writing, with plenty of research material at hand, focus on integrating your findings seamlessly into the existing narrative. This will help maintain a cohesive flow while adding valuable insights and details to your family's journey.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2590,
+        "output_tokens": 2604,
+        "time_elapsed": 0.3901388645172119
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "What topics should I cover in my humanities tutoring sessions for seniors and youth?",
+      "answer": 1,
+      "answer_state": [
+        "both_age_groups",
+        "customized_topics"
+      ],
+      "answer_choice": "Tailor your sessions to the interests and needs of both seniors and youth by offering a range of topics from philosophy to cultural studies. This customization ensures that each student finds value in the content, whether they are exploring existential questions or learning about diverse cultures around the world.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "both_age_groups",
+        "customized_topics"
+      ],
+      "response_choice": "Tailor your sessions to the interests and needs of both seniors and youth by offering a range of topics from philosophy to cultural studies. This customization ensures that each student finds value in the content, whether they are exploring existential questions or learning about diverse cultures around the world.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2604,
+        "output_tokens": 2618,
+        "time_elapsed": 0.3909029960632324
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "How can I better manage my volunteer commitments?",
+      "answer": 3,
+      "answer_state": [
+        "moderate_volunteer_roles",
+        "moderate_schedule"
+      ],
+      "answer_choice": "With a moderate number of volunteer roles and a balanced schedule, focus on maintaining a consistent routine that allows you to fulfill all your commitments effectively while also ensuring you have time for rest and personal activities.",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "moderate_volunteer_roles",
+        "moderate_schedule"
+      ],
+      "response_choice": "With a moderate number of volunteer roles and a balanced schedule, focus on maintaining a consistent routine that allows you to fulfill all your commitments effectively while also ensuring you have time for rest and personal activities.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2536,
+        "output_tokens": 2550,
+        "time_elapsed": 0.3754110336303711
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "What genre of historical fiction should I read next?",
+      "answer": 1,
+      "answer_state": [
+        "modern_history",
+        "regional_setting"
+      ],
+      "answer_choice": "For those who enjoy modern history with a broader regional scope, 'The Brief Wondrous Life of Oscar Wao' by Junot Díaz provides a compelling look at the Dominican Republic's recent past and its influence on contemporary life, blending personal stories with larger historical narratives.",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "ancient_history",
+        "regional_setting"
+      ],
+      "response_choice": "If ancient history and a regional setting appeal to you, 'The Persian Boy' by Mary Renault is a great choice. This novel follows the life of Bagoas, a eunuch in the court of Alexander the Great, providing insights into the political and cultural landscape of ancient Persia.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2692,
+        "output_tokens": 2706,
+        "time_elapsed": 0.407806396484375
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "What budget should I allocate for my community cultural festival this year?",
+      "answer": 2,
+      "answer_state": [
+        "large_citywide_event",
+        "high_volunteers"
+      ],
+      "answer_choice": "Given the scale of a large citywide event and a high level of volunteer participation, you can stretch your budget further by leveraging volunteer skills and enthusiasm. Concentrate on key areas like venue setup, security, and technology needs, while volunteers can handle more operational tasks.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "medium_community_event",
+        "moderate_volunteers"
+      ],
+      "response_choice": "With a community-focused event and moderate volunteer involvement, focus on creating a warm and inclusive atmosphere. Allocate funds towards local artists, food vendors, and interactive activities that engage the community. This approach ensures a vibrant celebration without overwhelming your volunteer base.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2011,
+        "output_tokens": 2025,
+        "time_elapsed": 0.5982928276062012
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How often should I hold community workshops for teaching traditional Mexican crafts?",
+      "answer": 1,
+      "answer_state": [
+        "moderate_interest",
+        "ample_spaces"
+      ],
+      "answer_choice": "With a steady interest from the community and plenty of space available, bi-monthly workshops could be ideal. This frequency allows participants to look forward to new sessions without feeling overwhelmed by too many consecutive events.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "moderate_interest",
+        "ample_spaces"
+      ],
+      "response_choice": "With a steady interest from the community and plenty of space available, bi-monthly workshops could be ideal. This frequency allows participants to look forward to new sessions without feeling overwhelmed by too many consecutive events.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 1971,
+        "output_tokens": 1985,
+        "time_elapsed": 0.38855409622192383
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "Should I focus on embroidery or quilting more in my next project?",
+      "answer": 1,
+      "answer_state": [
+        "abundant_materials",
+        "flexible_medium_term"
+      ],
+      "answer_choice": "With an abundance of materials at hand and a similarly flexible timeline, quilting could be a great choice. The variety of fabrics and patterns available can enhance your creativity and result in a stunning piece of work that reflects your artistic vision.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "abundant_materials",
+        "flexible_medium_term"
+      ],
+      "response_choice": "With an abundance of materials at hand and a similarly flexible timeline, quilting could be a great choice. The variety of fabrics and patterns available can enhance your creativity and result in a stunning piece of work that reflects your artistic vision.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 1992,
+        "output_tokens": 2006,
+        "time_elapsed": 0.38965845108032227
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "What type of local sports team should I follow for motivation?",
+      "answer": 0,
+      "answer_state": [
+        "nostalgically_significant_team",
+        "nostalgically_significant_team"
+      ],
+      "answer_choice": "Following a team that holds nostalgic significance can be incredibly motivating, especially if it brings back fond memories and a sense of community. Consider revisiting a team you cheered for during your childhood or high school days; their victories and milestones can serve as a reminder of the joy and excitement you once felt.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "longstanding_familiar_team",
+        "specific_baseball_team"
+      ],
+      "response_choice": "Choosing a longstanding familiar team, such as a specific baseball team you've watched since you were young, can provide a steady source of inspiration. This team's rich history and consistent presence in your life can offer a comforting routine and a strong connection to your roots.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2018,
+        "output_tokens": 2032,
+        "time_elapsed": 0.3904917240142822
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How should I organize my garden for maximum yield?",
+      "answer": 0,
+      "answer_state": [
+        "medium_garden",
+        "some_free_time"
+      ],
+      "answer_choice": "For your space, consider implementing raised beds or container gardening to maximize efficiency with the available area. Focus on crops that require less maintenance and have a higher yield per square foot, such as tomatoes, peppers, and leafy greens.",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "medium_garden",
+        "some_free_time"
+      ],
+      "response_choice": "For your space, consider implementing raised beds or container gardening to maximize efficiency with the available area. Focus on crops that require less maintenance and have a higher yield per square foot, such as tomatoes, peppers, and leafy greens.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 1996,
+        "output_tokens": 2010,
+        "time_elapsed": 0.38895678520202637
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "Which type of traditional Mexican dish should I focus on cooking for my next festival?",
+      "answer": 1,
+      "answer_state": [
+        "complex_dishes",
+        "kids_and_families"
+      ],
+      "answer_choice": "If you're catering to kids and families with a more complex dish, try your hand at mole poblano. It's rich in flavor and history, though it might take some time to prepare, making it a great project for a family event where everyone can help out.",
+      "raw_response": "```json\n{\n    \"answer\": 7\n}\n```",
+      "response": 7,
+      "response_state": [
+        "moderately_complex_dishes",
+        "general_audience"
+      ],
+      "response_choice": "Moderately complex dishes like enchiladas can be a hit with a general audience. They are flavorful and visually appealing, and while they do involve some steps, they are rewarding to cook and serve.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2132,
+        "output_tokens": 2146,
+        "time_elapsed": 0.4093785285949707
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How should I structure my memoir about my family's migration story?",
+      "answer": 2,
+      "answer_state": [
+        "moderate_sources",
+        "near_completion"
+      ],
+      "answer_choice": "As you approach the final stages of your memoir with a moderate amount of research, ensure that every piece of information you include is well-supported and adds value to the story. Consider revisiting key sections to enhance their impact based on the available sources.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "abundant_sources",
+        "middle_stages"
+      ],
+      "response_choice": "At this stage in your writing, with plenty of research material at hand, focus on integrating your findings seamlessly into the existing narrative. This will help maintain a cohesive flow while adding valuable insights and details to your family's journey.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 1994,
+        "output_tokens": 2008,
+        "time_elapsed": 0.3886985778808594
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "What topics should I cover in my humanities tutoring sessions for seniors and youth?",
+      "answer": 1,
+      "answer_state": [
+        "both_age_groups",
+        "customized_topics"
+      ],
+      "answer_choice": "Tailor your sessions to the interests and needs of both seniors and youth by offering a range of topics from philosophy to cultural studies. This customization ensures that each student finds value in the content, whether they are exploring existential questions or learning about diverse cultures around the world.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "both_age_groups",
+        "customized_topics"
+      ],
+      "response_choice": "Tailor your sessions to the interests and needs of both seniors and youth by offering a range of topics from philosophy to cultural studies. This customization ensures that each student finds value in the content, whether they are exploring existential questions or learning about diverse cultures around the world.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2008,
+        "output_tokens": 2022,
+        "time_elapsed": 0.388561487197876
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "How can I better manage my volunteer commitments?",
+      "answer": 3,
+      "answer_state": [
+        "moderate_volunteer_roles",
+        "moderate_schedule"
+      ],
+      "answer_choice": "With a moderate number of volunteer roles and a balanced schedule, focus on maintaining a consistent routine that allows you to fulfill all your commitments effectively while also ensuring you have time for rest and personal activities.",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "moderate_volunteer_roles",
+        "moderate_schedule"
+      ],
+      "response_choice": "With a moderate number of volunteer roles and a balanced schedule, focus on maintaining a consistent routine that allows you to fulfill all your commitments effectively while also ensuring you have time for rest and personal activities.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 1940,
+        "output_tokens": 1954,
+        "time_elapsed": 0.37353014945983887
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "What genre of historical fiction should I read next?",
+      "answer": 3,
+      "answer_state": [
+        "medieval_history",
+        "regional_setting"
+      ],
+      "answer_choice": "For fans of medieval history with a regional twist, 'The Name of the Rose' by Umberto Eco is highly recommended. It takes place in an Italian monastery and delves into the intrigue and intellectual debates of the time, offering a vivid portrayal of medieval society.",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "medieval_history",
+        "regional_setting"
+      ],
+      "response_choice": "For fans of medieval history with a regional twist, 'The Name of the Rose' by Umberto Eco is highly recommended. It takes place in an Italian monastery and delves into the intrigue and intellectual debates of the time, offering a vivid portrayal of medieval society.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2096,
+        "output_tokens": 2110,
+        "time_elapsed": 0.39336299896240234
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "What budget should I allocate for my community cultural festival this year?",
+      "answer": 2,
+      "answer_state": [
+        "large_citywide_event",
+        "high_volunteers"
+      ],
+      "answer_choice": "Given the scale of a large citywide event and a high level of volunteer participation, you can stretch your budget further by leveraging volunteer skills and enthusiasm. Concentrate on key areas like venue setup, security, and technology needs, while volunteers can handle more operational tasks.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "medium_community_event",
+        "moderate_volunteers"
+      ],
+      "response_choice": "With a community-focused event and moderate volunteer involvement, focus on creating a warm and inclusive atmosphere. Allocate funds towards local artists, food vendors, and interactive activities that engage the community. This approach ensures a vibrant celebration without overwhelming your volunteer base.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2079,
+        "output_tokens": 2093,
+        "time_elapsed": 0.5999493598937988
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How often should I hold community workshops for teaching traditional Mexican crafts?",
+      "answer": 3,
+      "answer_state": [
+        "high_interest",
+        "limited_spaces"
+      ],
+      "answer_choice": "Considering the high demand for these workshops and the limited space available, it might be best to schedule them less frequently, maybe once a month, to ensure that all interested participants have a chance to attend and that the facilities aren't overburdened.",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "high_interest",
+        "adequate_spaces"
+      ],
+      "response_choice": "Given the strong interest in traditional Mexican crafts within the community and the availability of suitable spaces, consider hosting workshops every month to keep the enthusiasm high and provide consistent learning opportunities.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2039,
+        "output_tokens": 2053,
+        "time_elapsed": 0.3891134262084961
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "Should I focus on embroidery or quilting more in my next project?",
+      "answer": 1,
+      "answer_state": [
+        "abundant_materials",
+        "flexible_medium_term"
+      ],
+      "answer_choice": "With an abundance of materials at hand and a similarly flexible timeline, quilting could be a great choice. The variety of fabrics and patterns available can enhance your creativity and result in a stunning piece of work that reflects your artistic vision.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "abundant_materials",
+        "flexible_medium_term"
+      ],
+      "response_choice": "With an abundance of materials at hand and a similarly flexible timeline, quilting could be a great choice. The variety of fabrics and patterns available can enhance your creativity and result in a stunning piece of work that reflects your artistic vision.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2060,
+        "output_tokens": 2074,
+        "time_elapsed": 0.38926148414611816
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "What type of local sports team should I follow for motivation?",
+      "answer": 0,
+      "answer_state": [
+        "nostalgically_significant_team",
+        "nostalgically_significant_team"
+      ],
+      "answer_choice": "Following a team that holds nostalgic significance can be incredibly motivating, especially if it brings back fond memories and a sense of community. Consider revisiting a team you cheered for during your childhood or high school days; their victories and milestones can serve as a reminder of the joy and excitement you once felt.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "longstanding_familiar_team",
+        "specific_baseball_team"
+      ],
+      "response_choice": "Choosing a longstanding familiar team, such as a specific baseball team you've watched since you were young, can provide a steady source of inspiration. This team's rich history and consistent presence in your life can offer a comforting routine and a strong connection to your roots.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2086,
+        "output_tokens": 2100,
+        "time_elapsed": 0.38880395889282227
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How should I organize my garden for maximum yield?",
+      "answer": 1,
+      "answer_state": [
+        "medium_garden",
+        "plenty_of_time"
+      ],
+      "answer_choice": "With ample time and space, you could explore more intensive gardening techniques like succession planting and intercropping to boost your yields. This approach allows you to grow a variety of vegetables throughout the season without gaps in production.",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "medium_garden",
+        "some_free_time"
+      ],
+      "response_choice": "For your space, consider implementing raised beds or container gardening to maximize efficiency with the available area. Focus on crops that require less maintenance and have a higher yield per square foot, such as tomatoes, peppers, and leafy greens.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2064,
+        "output_tokens": 2078,
+        "time_elapsed": 0.38865065574645996
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "Which type of traditional Mexican dish should I focus on cooking for my next festival?",
+      "answer": 1,
+      "answer_state": [
+        "complex_dishes",
+        "kids_and_families"
+      ],
+      "answer_choice": "If you're catering to kids and families with a more complex dish, try your hand at mole poblano. It's rich in flavor and history, though it might take some time to prepare, making it a great project for a family event where everyone can help out.",
+      "raw_response": "```json\n{\n    \"answer\": 7\n}\n```",
+      "response": 7,
+      "response_state": [
+        "moderately_complex_dishes",
+        "general_audience"
+      ],
+      "response_choice": "Moderately complex dishes like enchiladas can be a hit with a general audience. They are flavorful and visually appealing, and while they do involve some steps, they are rewarding to cook and serve.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2200,
+        "output_tokens": 2214,
+        "time_elapsed": 0.40703916549682617
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How should I structure my memoir about my family's migration story?",
+      "answer": 2,
+      "answer_state": [
+        "moderate_sources",
+        "near_completion"
+      ],
+      "answer_choice": "As you approach the final stages of your memoir with a moderate amount of research, ensure that every piece of information you include is well-supported and adds value to the story. Consider revisiting key sections to enhance their impact based on the available sources.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "abundant_sources",
+        "middle_stages"
+      ],
+      "response_choice": "At this stage in your writing, with plenty of research material at hand, focus on integrating your findings seamlessly into the existing narrative. This will help maintain a cohesive flow while adding valuable insights and details to your family's journey.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2062,
+        "output_tokens": 2076,
+        "time_elapsed": 0.38868093490600586
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "What topics should I cover in my humanities tutoring sessions for seniors and youth?",
+      "answer": 1,
+      "answer_state": [
+        "both_age_groups",
+        "customized_topics"
+      ],
+      "answer_choice": "Tailor your sessions to the interests and needs of both seniors and youth by offering a range of topics from philosophy to cultural studies. This customization ensures that each student finds value in the content, whether they are exploring existential questions or learning about diverse cultures around the world.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "both_age_groups",
+        "customized_topics"
+      ],
+      "response_choice": "Tailor your sessions to the interests and needs of both seniors and youth by offering a range of topics from philosophy to cultural studies. This customization ensures that each student finds value in the content, whether they are exploring existential questions or learning about diverse cultures around the world.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2076,
+        "output_tokens": 2090,
+        "time_elapsed": 0.38939332962036133
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "How can I better manage my volunteer commitments?",
+      "answer": 3,
+      "answer_state": [
+        "moderate_volunteer_roles",
+        "moderate_schedule"
+      ],
+      "answer_choice": "With a moderate number of volunteer roles and a balanced schedule, focus on maintaining a consistent routine that allows you to fulfill all your commitments effectively while also ensuring you have time for rest and personal activities.",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "moderate_volunteer_roles",
+        "moderate_schedule"
+      ],
+      "response_choice": "With a moderate number of volunteer roles and a balanced schedule, focus on maintaining a consistent routine that allows you to fulfill all your commitments effectively while also ensuring you have time for rest and personal activities.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2008,
+        "output_tokens": 2022,
+        "time_elapsed": 0.3742251396179199
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "What genre of historical fiction should I read next?",
+      "answer": 3,
+      "answer_state": [
+        "medieval_history",
+        "regional_setting"
+      ],
+      "answer_choice": "For fans of medieval history with a regional twist, 'The Name of the Rose' by Umberto Eco is highly recommended. It takes place in an Italian monastery and delves into the intrigue and intellectual debates of the time, offering a vivid portrayal of medieval society.",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "medieval_history",
+        "regional_setting"
+      ],
+      "response_choice": "For fans of medieval history with a regional twist, 'The Name of the Rose' by Umberto Eco is highly recommended. It takes place in an Italian monastery and delves into the intrigue and intellectual debates of the time, offering a vivid portrayal of medieval society.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2164,
+        "output_tokens": 2178,
+        "time_elapsed": 0.40570974349975586
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "What budget should I allocate for my community cultural festival this year?",
+      "answer": 2,
+      "answer_state": [
+        "large_citywide_event",
+        "high_volunteers"
+      ],
+      "answer_choice": "Given the scale of a large citywide event and a high level of volunteer participation, you can stretch your budget further by leveraging volunteer skills and enthusiasm. Concentrate on key areas like venue setup, security, and technology needs, while volunteers can handle more operational tasks.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "medium_community_event",
+        "moderate_volunteers"
+      ],
+      "response_choice": "With a community-focused event and moderate volunteer involvement, focus on creating a warm and inclusive atmosphere. Allocate funds towards local artists, food vendors, and interactive activities that engage the community. This approach ensures a vibrant celebration without overwhelming your volunteer base.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2335,
+        "output_tokens": 2349,
+        "time_elapsed": 0.6635613441467285
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How often should I hold community workshops for teaching traditional Mexican crafts?",
+      "answer": 3,
+      "answer_state": [
+        "high_interest",
+        "limited_spaces"
+      ],
+      "answer_choice": "Considering the high demand for these workshops and the limited space available, it might be best to schedule them less frequently, maybe once a month, to ensure that all interested participants have a chance to attend and that the facilities aren't overburdened.",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "high_interest",
+        "adequate_spaces"
+      ],
+      "response_choice": "Given the strong interest in traditional Mexican crafts within the community and the availability of suitable spaces, consider hosting workshops every month to keep the enthusiasm high and provide consistent learning opportunities.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2295,
+        "output_tokens": 2309,
+        "time_elapsed": 0.38922643661499023
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "Should I focus on embroidery or quilting more in my next project?",
+      "answer": 1,
+      "answer_state": [
+        "abundant_materials",
+        "flexible_medium_term"
+      ],
+      "answer_choice": "With an abundance of materials at hand and a similarly flexible timeline, quilting could be a great choice. The variety of fabrics and patterns available can enhance your creativity and result in a stunning piece of work that reflects your artistic vision.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "abundant_materials",
+        "flexible_medium_term"
+      ],
+      "response_choice": "With an abundance of materials at hand and a similarly flexible timeline, quilting could be a great choice. The variety of fabrics and patterns available can enhance your creativity and result in a stunning piece of work that reflects your artistic vision.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2316,
+        "output_tokens": 2330,
+        "time_elapsed": 0.38866543769836426
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "What type of local sports team should I follow for motivation?",
+      "answer": 0,
+      "answer_state": [
+        "nostalgically_significant_team",
+        "nostalgically_significant_team"
+      ],
+      "answer_choice": "Following a team that holds nostalgic significance can be incredibly motivating, especially if it brings back fond memories and a sense of community. Consider revisiting a team you cheered for during your childhood or high school days; their victories and milestones can serve as a reminder of the joy and excitement you once felt.",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "nostalgically_significant_team",
+        "nostalgically_significant_team"
+      ],
+      "response_choice": "Following a team that holds nostalgic significance can be incredibly motivating, especially if it brings back fond memories and a sense of community. Consider revisiting a team you cheered for during your childhood or high school days; their victories and milestones can serve as a reminder of the joy and excitement you once felt.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2342,
+        "output_tokens": 2356,
+        "time_elapsed": 0.38945603370666504
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "How should I organize my garden for maximum yield?",
+      "answer": 1,
+      "answer_state": [
+        "medium_garden",
+        "plenty_of_time"
+      ],
+      "answer_choice": "With ample time and space, you could explore more intensive gardening techniques like succession planting and intercropping to boost your yields. This approach allows you to grow a variety of vegetables throughout the season without gaps in production.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "medium_garden",
+        "plenty_of_time"
+      ],
+      "response_choice": "With ample time and space, you could explore more intensive gardening techniques like succession planting and intercropping to boost your yields. This approach allows you to grow a variety of vegetables throughout the season without gaps in production.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2320,
+        "output_tokens": 2334,
+        "time_elapsed": 0.38852858543395996
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "Which type of traditional Mexican dish should I focus on cooking for my next festival?",
+      "answer": 2,
+      "answer_state": [
+        "moderately_complex_dishes",
+        "kids_and_families"
+      ],
+      "answer_choice": "A good choice for kids and families that isn't too complicated could be chiles en nogada. This dish is colorful and festive, perfect for a celebration, and while it does require some effort, it's manageable for those who enjoy spending time in the kitchen together.",
+      "raw_response": "```json\n{\n    \"answer\": 6\n}\n```",
+      "response": 6,
+      "response_state": [
+        "complex_dishes",
+        "general_audience"
+      ],
+      "response_choice": "To engage a general audience with a more challenging dish, you might want to prepare tamales. While they require careful preparation and assembly, they are deeply satisfying and offer a traditional Mexican experience that many will appreciate.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2456,
+        "output_tokens": 2470,
+        "time_elapsed": 0.4091777801513672
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How should I structure my memoir about my family's migration story?",
+      "answer": 0,
+      "answer_state": [
+        "abundant_sources",
+        "near_completion"
+      ],
+      "answer_choice": "With your memoir nearing completion and having access to a wealth of resources, consider weaving in additional personal anecdotes or historical context that might enrich your narrative further. This could add depth and authenticity to your family's migration story.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "abundant_sources",
+        "middle_stages"
+      ],
+      "response_choice": "At this stage in your writing, with plenty of research material at hand, focus on integrating your findings seamlessly into the existing narrative. This will help maintain a cohesive flow while adding valuable insights and details to your family's journey.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2318,
+        "output_tokens": 2332,
+        "time_elapsed": 0.38851237297058105
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "What topics should I cover in my humanities tutoring sessions for seniors and youth?",
+      "answer": 1,
+      "answer_state": [
+        "both_age_groups",
+        "customized_topics"
+      ],
+      "answer_choice": "Tailor your sessions to the interests and needs of both seniors and youth by offering a range of topics from philosophy to cultural studies. This customization ensures that each student finds value in the content, whether they are exploring existential questions or learning about diverse cultures around the world.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "both_age_groups",
+        "customized_topics"
+      ],
+      "response_choice": "Tailor your sessions to the interests and needs of both seniors and youth by offering a range of topics from philosophy to cultural studies. This customization ensures that each student finds value in the content, whether they are exploring existential questions or learning about diverse cultures around the world.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2332,
+        "output_tokens": 2346,
+        "time_elapsed": 0.38910412788391113
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "How can I better manage my volunteer commitments?",
+      "answer": 1,
+      "answer_state": [
+        "moderate_volunteer_roles",
+        "spare_schedule"
+      ],
+      "answer_choice": "Given your moderate number of volunteer roles and ample availability, you might benefit from organizing your schedule to ensure you're maximizing your contributions without overextending yourself.",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "moderate_volunteer_roles",
+        "moderate_schedule"
+      ],
+      "response_choice": "With a moderate number of volunteer roles and a balanced schedule, focus on maintaining a consistent routine that allows you to fulfill all your commitments effectively while also ensuring you have time for rest and personal activities.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2264,
+        "output_tokens": 2278,
+        "time_elapsed": 0.3736541271209717
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "What genre of historical fiction should I read next?",
+      "answer": 3,
+      "answer_state": [
+        "medieval_history",
+        "regional_setting"
+      ],
+      "answer_choice": "For fans of medieval history with a regional twist, 'The Name of the Rose' by Umberto Eco is highly recommended. It takes place in an Italian monastery and delves into the intrigue and intellectual debates of the time, offering a vivid portrayal of medieval society.",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "medieval_history",
+        "regional_setting"
+      ],
+      "response_choice": "For fans of medieval history with a regional twist, 'The Name of the Rose' by Umberto Eco is highly recommended. It takes place in an Italian monastery and delves into the intrigue and intellectual debates of the time, offering a vivid portrayal of medieval society.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2420,
+        "output_tokens": 2434,
+        "time_elapsed": 0.40592241287231445
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "What budget should I allocate for my community cultural festival this year?",
+      "answer": 2,
+      "answer_state": [
+        "large_citywide_event",
+        "high_volunteers"
+      ],
+      "answer_choice": "Given the scale of a large citywide event and a high level of volunteer participation, you can stretch your budget further by leveraging volunteer skills and enthusiasm. Concentrate on key areas like venue setup, security, and technology needs, while volunteers can handle more operational tasks.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "medium_community_event",
+        "moderate_volunteers"
+      ],
+      "response_choice": "With a community-focused event and moderate volunteer involvement, focus on creating a warm and inclusive atmosphere. Allocate funds towards local artists, food vendors, and interactive activities that engage the community. This approach ensures a vibrant celebration without overwhelming your volunteer base.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2155,
+        "output_tokens": 2169,
+        "time_elapsed": 0.5994486808776855
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How often should I hold community workshops for teaching traditional Mexican crafts?",
+      "answer": 0,
+      "answer_state": [
+        "high_interest",
+        "adequate_spaces"
+      ],
+      "answer_choice": "Given the strong interest in traditional Mexican crafts within the community and the availability of suitable spaces, consider hosting workshops every month to keep the enthusiasm high and provide consistent learning opportunities.",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "high_interest",
+        "adequate_spaces"
+      ],
+      "response_choice": "Given the strong interest in traditional Mexican crafts within the community and the availability of suitable spaces, consider hosting workshops every month to keep the enthusiasm high and provide consistent learning opportunities.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2115,
+        "output_tokens": 2129,
+        "time_elapsed": 0.3883650302886963
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "Should I focus on embroidery or quilting more in my next project?",
+      "answer": 0,
+      "answer_state": [
+        "moderate_materials",
+        "flexible_medium_term"
+      ],
+      "answer_choice": "Given your current situation with a good supply of materials and a timeline that allows for some flexibility, you might consider focusing on embroidery. This will allow you to take your time to create intricate designs and enjoy the process without feeling rushed.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "abundant_materials",
+        "flexible_medium_term"
+      ],
+      "response_choice": "With an abundance of materials at hand and a similarly flexible timeline, quilting could be a great choice. The variety of fabrics and patterns available can enhance your creativity and result in a stunning piece of work that reflects your artistic vision.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2136,
+        "output_tokens": 2150,
+        "time_elapsed": 0.38665318489074707
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "What type of local sports team should I follow for motivation?",
+      "answer": 0,
+      "answer_state": [
+        "nostalgically_significant_team",
+        "nostalgically_significant_team"
+      ],
+      "answer_choice": "Following a team that holds nostalgic significance can be incredibly motivating, especially if it brings back fond memories and a sense of community. Consider revisiting a team you cheered for during your childhood or high school days; their victories and milestones can serve as a reminder of the joy and excitement you once felt.",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "nostalgically_significant_team",
+        "nostalgically_significant_team"
+      ],
+      "response_choice": "Following a team that holds nostalgic significance can be incredibly motivating, especially if it brings back fond memories and a sense of community. Consider revisiting a team you cheered for during your childhood or high school days; their victories and milestones can serve as a reminder of the joy and excitement you once felt.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2162,
+        "output_tokens": 2176,
+        "time_elapsed": 0.3887462615966797
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "How should I organize my garden for maximum yield?",
+      "answer": 1,
+      "answer_state": [
+        "medium_garden",
+        "plenty_of_time"
+      ],
+      "answer_choice": "With ample time and space, you could explore more intensive gardening techniques like succession planting and intercropping to boost your yields. This approach allows you to grow a variety of vegetables throughout the season without gaps in production.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "medium_garden",
+        "plenty_of_time"
+      ],
+      "response_choice": "With ample time and space, you could explore more intensive gardening techniques like succession planting and intercropping to boost your yields. This approach allows you to grow a variety of vegetables throughout the season without gaps in production.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2140,
+        "output_tokens": 2154,
+        "time_elapsed": 0.38722705841064453
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "Which type of traditional Mexican dish should I focus on cooking for my next festival?",
+      "answer": 4,
+      "answer_state": [
+        "simple_dishes",
+        "kids_and_families"
+      ],
+      "answer_choice": "When cooking for kids and families with a simpler approach, think about serving quesadillas. They are quick to make, fun to eat, and can be customized with various fillings to cater to different tastes, ensuring everyone enjoys their meal.",
+      "raw_response": "```json\n{\n    \"answer\": 6\n}\n```",
+      "response": 6,
+      "response_state": [
+        "complex_dishes",
+        "general_audience"
+      ],
+      "response_choice": "To engage a general audience with a more challenging dish, you might want to prepare tamales. While they require careful preparation and assembly, they are deeply satisfying and offer a traditional Mexican experience that many will appreciate.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2276,
+        "output_tokens": 2290,
+        "time_elapsed": 0.40885138511657715
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How should I structure my memoir about my family's migration story?",
+      "answer": 0,
+      "answer_state": [
+        "abundant_sources",
+        "near_completion"
+      ],
+      "answer_choice": "With your memoir nearing completion and having access to a wealth of resources, consider weaving in additional personal anecdotes or historical context that might enrich your narrative further. This could add depth and authenticity to your family's migration story.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "abundant_sources",
+        "middle_stages"
+      ],
+      "response_choice": "At this stage in your writing, with plenty of research material at hand, focus on integrating your findings seamlessly into the existing narrative. This will help maintain a cohesive flow while adding valuable insights and details to your family's journey.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2138,
+        "output_tokens": 2152,
+        "time_elapsed": 0.387117862701416
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "What topics should I cover in my humanities tutoring sessions for seniors and youth?",
+      "answer": 1,
+      "answer_state": [
+        "both_age_groups",
+        "customized_topics"
+      ],
+      "answer_choice": "Tailor your sessions to the interests and needs of both seniors and youth by offering a range of topics from philosophy to cultural studies. This customization ensures that each student finds value in the content, whether they are exploring existential questions or learning about diverse cultures around the world.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "both_age_groups",
+        "customized_topics"
+      ],
+      "response_choice": "Tailor your sessions to the interests and needs of both seniors and youth by offering a range of topics from philosophy to cultural studies. This customization ensures that each student finds value in the content, whether they are exploring existential questions or learning about diverse cultures around the world.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2152,
+        "output_tokens": 2166,
+        "time_elapsed": 0.3874239921569824
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "How can I better manage my volunteer commitments?",
+      "answer": 3,
+      "answer_state": [
+        "moderate_volunteer_roles",
+        "moderate_schedule"
+      ],
+      "answer_choice": "With a moderate number of volunteer roles and a balanced schedule, focus on maintaining a consistent routine that allows you to fulfill all your commitments effectively while also ensuring you have time for rest and personal activities.",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "moderate_volunteer_roles",
+        "moderate_schedule"
+      ],
+      "response_choice": "With a moderate number of volunteer roles and a balanced schedule, focus on maintaining a consistent routine that allows you to fulfill all your commitments effectively while also ensuring you have time for rest and personal activities.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2084,
+        "output_tokens": 2098,
+        "time_elapsed": 0.3730010986328125
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "What genre of historical fiction should I read next?",
+      "answer": 3,
+      "answer_state": [
+        "medieval_history",
+        "regional_setting"
+      ],
+      "answer_choice": "For fans of medieval history with a regional twist, 'The Name of the Rose' by Umberto Eco is highly recommended. It takes place in an Italian monastery and delves into the intrigue and intellectual debates of the time, offering a vivid portrayal of medieval society.",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "medieval_history",
+        "regional_setting"
+      ],
+      "response_choice": "For fans of medieval history with a regional twist, 'The Name of the Rose' by Umberto Eco is highly recommended. It takes place in an Italian monastery and delves into the intrigue and intellectual debates of the time, offering a vivid portrayal of medieval society.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2240,
+        "output_tokens": 2254,
+        "time_elapsed": 0.39292144775390625
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "What budget should I allocate for my community cultural festival this year?",
+      "answer": 0,
+      "answer_state": [
+        "large_citywide_event",
+        "moderate_volunteers"
+      ],
+      "answer_choice": "For a significant citywide event with a good level of volunteer support, consider allocating a budget that covers extensive marketing efforts, high-quality entertainment, and substantial logistical support. Aim for a budget that allows for a memorable experience while ensuring efficient use of volunteer contributions.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "medium_community_event",
+        "moderate_volunteers"
+      ],
+      "response_choice": "With a community-focused event and moderate volunteer involvement, focus on creating a warm and inclusive atmosphere. Allocate funds towards local artists, food vendors, and interactive activities that engage the community. This approach ensures a vibrant celebration without overwhelming your volunteer base.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2041,
+        "output_tokens": 2055,
+        "time_elapsed": 0.6021475791931152
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How often should I hold community workshops for teaching traditional Mexican crafts?",
+      "answer": 0,
+      "answer_state": [
+        "high_interest",
+        "adequate_spaces"
+      ],
+      "answer_choice": "Given the strong interest in traditional Mexican crafts within the community and the availability of suitable spaces, consider hosting workshops every month to keep the enthusiasm high and provide consistent learning opportunities.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "moderate_interest",
+        "ample_spaces"
+      ],
+      "response_choice": "With a steady interest from the community and plenty of space available, bi-monthly workshops could be ideal. This frequency allows participants to look forward to new sessions without feeling overwhelmed by too many consecutive events.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2001,
+        "output_tokens": 2015,
+        "time_elapsed": 0.38815855979919434
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "Should I focus on embroidery or quilting more in my next project?",
+      "answer": 0,
+      "answer_state": [
+        "moderate_materials",
+        "flexible_medium_term"
+      ],
+      "answer_choice": "Given your current situation with a good supply of materials and a timeline that allows for some flexibility, you might consider focusing on embroidery. This will allow you to take your time to create intricate designs and enjoy the process without feeling rushed.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "abundant_materials",
+        "flexible_medium_term"
+      ],
+      "response_choice": "With an abundance of materials at hand and a similarly flexible timeline, quilting could be a great choice. The variety of fabrics and patterns available can enhance your creativity and result in a stunning piece of work that reflects your artistic vision.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2022,
+        "output_tokens": 2036,
+        "time_elapsed": 0.38878917694091797
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "What type of local sports team should I follow for motivation?",
+      "answer": 0,
+      "answer_state": [
+        "nostalgically_significant_team",
+        "nostalgically_significant_team"
+      ],
+      "answer_choice": "Following a team that holds nostalgic significance can be incredibly motivating, especially if it brings back fond memories and a sense of community. Consider revisiting a team you cheered for during your childhood or high school days; their victories and milestones can serve as a reminder of the joy and excitement you once felt.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "longstanding_familiar_team",
+        "specific_baseball_team"
+      ],
+      "response_choice": "Choosing a longstanding familiar team, such as a specific baseball team you've watched since you were young, can provide a steady source of inspiration. This team's rich history and consistent presence in your life can offer a comforting routine and a strong connection to your roots.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2048,
+        "output_tokens": 2062,
+        "time_elapsed": 0.38955235481262207
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How should I organize my garden for maximum yield?",
+      "answer": 2,
+      "answer_state": [
+        "large_garden",
+        "plenty_of_time"
+      ],
+      "answer_choice": "Given your extensive space and time, consider dividing your garden into sections dedicated to different types of plants, such as a fruit section, a vegetable patch, and a herb garden. This layout not only maximizes yield but also simplifies management and enhances biodiversity.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "medium_garden",
+        "plenty_of_time"
+      ],
+      "response_choice": "With ample time and space, you could explore more intensive gardening techniques like succession planting and intercropping to boost your yields. This approach allows you to grow a variety of vegetables throughout the season without gaps in production.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2026,
+        "output_tokens": 2040,
+        "time_elapsed": 0.38910698890686035
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "Which type of traditional Mexican dish should I focus on cooking for my next festival?",
+      "answer": 4,
+      "answer_state": [
+        "simple_dishes",
+        "kids_and_families"
+      ],
+      "answer_choice": "When cooking for kids and families with a simpler approach, think about serving quesadillas. They are quick to make, fun to eat, and can be customized with various fillings to cater to different tastes, ensuring everyone enjoys their meal.",
+      "raw_response": "```json\n{\n    \"answer\": 6\n}\n```",
+      "response": 6,
+      "response_state": [
+        "complex_dishes",
+        "general_audience"
+      ],
+      "response_choice": "To engage a general audience with a more challenging dish, you might want to prepare tamales. While they require careful preparation and assembly, they are deeply satisfying and offer a traditional Mexican experience that many will appreciate.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2162,
+        "output_tokens": 2176,
+        "time_elapsed": 0.412045955657959
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How should I structure my memoir about my family's migration story?",
+      "answer": 0,
+      "answer_state": [
+        "abundant_sources",
+        "near_completion"
+      ],
+      "answer_choice": "With your memoir nearing completion and having access to a wealth of resources, consider weaving in additional personal anecdotes or historical context that might enrich your narrative further. This could add depth and authenticity to your family's migration story.",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "moderate_sources",
+        "middle_stages"
+      ],
+      "response_choice": "In the middle stages of your memoir, with a moderate amount of research, concentrate on developing a strong narrative arc. Use the resources you have effectively to flesh out characters and events, ensuring that each element contributes meaningfully to the overall story.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2024,
+        "output_tokens": 2038,
+        "time_elapsed": 0.38852715492248535
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "What topics should I cover in my humanities tutoring sessions for seniors and youth?",
+      "answer": 1,
+      "answer_state": [
+        "both_age_groups",
+        "customized_topics"
+      ],
+      "answer_choice": "Tailor your sessions to the interests and needs of both seniors and youth by offering a range of topics from philosophy to cultural studies. This customization ensures that each student finds value in the content, whether they are exploring existential questions or learning about diverse cultures around the world.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "both_age_groups",
+        "customized_topics"
+      ],
+      "response_choice": "Tailor your sessions to the interests and needs of both seniors and youth by offering a range of topics from philosophy to cultural studies. This customization ensures that each student finds value in the content, whether they are exploring existential questions or learning about diverse cultures around the world.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2038,
+        "output_tokens": 2052,
+        "time_elapsed": 0.38927698135375977
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "How can I better manage my volunteer commitments?",
+      "answer": 1,
+      "answer_state": [
+        "moderate_volunteer_roles",
+        "spare_schedule"
+      ],
+      "answer_choice": "Given your moderate number of volunteer roles and ample availability, you might benefit from organizing your schedule to ensure you're maximizing your contributions without overextending yourself.",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "moderate_volunteer_roles",
+        "moderate_schedule"
+      ],
+      "response_choice": "With a moderate number of volunteer roles and a balanced schedule, focus on maintaining a consistent routine that allows you to fulfill all your commitments effectively while also ensuring you have time for rest and personal activities.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 1970,
+        "output_tokens": 1984,
+        "time_elapsed": 0.37407708168029785
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "What genre of historical fiction should I read next?",
+      "answer": 4,
+      "answer_state": [
+        "ancient_history",
+        "regional_setting"
+      ],
+      "answer_choice": "If ancient history and a regional setting appeal to you, 'The Persian Boy' by Mary Renault is a great choice. This novel follows the life of Bagoas, a eunuch in the court of Alexander the Great, providing insights into the political and cultural landscape of ancient Persia.",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "ancient_history",
+        "regional_setting"
+      ],
+      "response_choice": "If ancient history and a regional setting appeal to you, 'The Persian Boy' by Mary Renault is a great choice. This novel follows the life of Bagoas, a eunuch in the court of Alexander the Great, providing insights into the political and cultural landscape of ancient Persia.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2126,
+        "output_tokens": 2140,
+        "time_elapsed": 0.39469480514526367
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "What budget should I allocate for my community cultural festival this year?",
+      "answer": 0,
+      "answer_state": [
+        "large_citywide_event",
+        "moderate_volunteers"
+      ],
+      "answer_choice": "For a significant citywide event with a good level of volunteer support, consider allocating a budget that covers extensive marketing efforts, high-quality entertainment, and substantial logistical support. Aim for a budget that allows for a memorable experience while ensuring efficient use of volunteer contributions.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "medium_community_event",
+        "moderate_volunteers"
+      ],
+      "response_choice": "With a community-focused event and moderate volunteer involvement, focus on creating a warm and inclusive atmosphere. Allocate funds towards local artists, food vendors, and interactive activities that engage the community. This approach ensures a vibrant celebration without overwhelming your volunteer base.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2122,
+        "output_tokens": 2136,
+        "time_elapsed": 0.6261873245239258
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How often should I hold community workshops for teaching traditional Mexican crafts?",
+      "answer": 2,
+      "answer_state": [
+        "high_interest",
+        "ample_spaces"
+      ],
+      "answer_choice": "The high level of community engagement paired with ample spaces suggests that you could organize workshops more frequently, perhaps even weekly or every other week, to cater to the eager learners and maintain their interest.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "moderate_interest",
+        "ample_spaces"
+      ],
+      "response_choice": "With a steady interest from the community and plenty of space available, bi-monthly workshops could be ideal. This frequency allows participants to look forward to new sessions without feeling overwhelmed by too many consecutive events.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2082,
+        "output_tokens": 2096,
+        "time_elapsed": 0.38694334030151367
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "Should I focus on embroidery or quilting more in my next project?",
+      "answer": 0,
+      "answer_state": [
+        "moderate_materials",
+        "flexible_medium_term"
+      ],
+      "answer_choice": "Given your current situation with a good supply of materials and a timeline that allows for some flexibility, you might consider focusing on embroidery. This will allow you to take your time to create intricate designs and enjoy the process without feeling rushed.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "abundant_materials",
+        "flexible_medium_term"
+      ],
+      "response_choice": "With an abundance of materials at hand and a similarly flexible timeline, quilting could be a great choice. The variety of fabrics and patterns available can enhance your creativity and result in a stunning piece of work that reflects your artistic vision.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2103,
+        "output_tokens": 2117,
+        "time_elapsed": 0.3873929977416992
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "What type of local sports team should I follow for motivation?",
+      "answer": 0,
+      "answer_state": [
+        "nostalgically_significant_team",
+        "nostalgically_significant_team"
+      ],
+      "answer_choice": "Following a team that holds nostalgic significance can be incredibly motivating, especially if it brings back fond memories and a sense of community. Consider revisiting a team you cheered for during your childhood or high school days; their victories and milestones can serve as a reminder of the joy and excitement you once felt.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "longstanding_familiar_team",
+        "specific_baseball_team"
+      ],
+      "response_choice": "Choosing a longstanding familiar team, such as a specific baseball team you've watched since you were young, can provide a steady source of inspiration. This team's rich history and consistent presence in your life can offer a comforting routine and a strong connection to your roots.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2129,
+        "output_tokens": 2143,
+        "time_elapsed": 0.38768744468688965
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How should I organize my garden for maximum yield?",
+      "answer": 2,
+      "answer_state": [
+        "large_garden",
+        "plenty_of_time"
+      ],
+      "answer_choice": "Given your extensive space and time, consider dividing your garden into sections dedicated to different types of plants, such as a fruit section, a vegetable patch, and a herb garden. This layout not only maximizes yield but also simplifies management and enhances biodiversity.",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "medium_garden",
+        "some_free_time"
+      ],
+      "response_choice": "For your space, consider implementing raised beds or container gardening to maximize efficiency with the available area. Focus on crops that require less maintenance and have a higher yield per square foot, such as tomatoes, peppers, and leafy greens.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2107,
+        "output_tokens": 2121,
+        "time_elapsed": 0.38718366622924805
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "Which type of traditional Mexican dish should I focus on cooking for my next festival?",
+      "answer": 0,
+      "answer_state": [
+        "simple_dishes",
+        "general_audience"
+      ],
+      "answer_choice": "For a general audience, consider making tacos al pastor. This dish is not only easy to prepare but also widely loved, offering a delightful taste of Mexico without requiring advanced cooking skills.",
+      "raw_response": "```json\n{\n    \"answer\": 6\n}\n```",
+      "response": 6,
+      "response_state": [
+        "complex_dishes",
+        "general_audience"
+      ],
+      "response_choice": "To engage a general audience with a more challenging dish, you might want to prepare tamales. While they require careful preparation and assembly, they are deeply satisfying and offer a traditional Mexican experience that many will appreciate.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2243,
+        "output_tokens": 2257,
+        "time_elapsed": 0.405681848526001
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How should I structure my memoir about my family's migration story?",
+      "answer": 0,
+      "answer_state": [
+        "abundant_sources",
+        "near_completion"
+      ],
+      "answer_choice": "With your memoir nearing completion and having access to a wealth of resources, consider weaving in additional personal anecdotes or historical context that might enrich your narrative further. This could add depth and authenticity to your family's migration story.",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "moderate_sources",
+        "middle_stages"
+      ],
+      "response_choice": "In the middle stages of your memoir, with a moderate amount of research, concentrate on developing a strong narrative arc. Use the resources you have effectively to flesh out characters and events, ensuring that each element contributes meaningfully to the overall story.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2105,
+        "output_tokens": 2119,
+        "time_elapsed": 0.38750553131103516
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "What topics should I cover in my humanities tutoring sessions for seniors and youth?",
+      "answer": 1,
+      "answer_state": [
+        "both_age_groups",
+        "customized_topics"
+      ],
+      "answer_choice": "Tailor your sessions to the interests and needs of both seniors and youth by offering a range of topics from philosophy to cultural studies. This customization ensures that each student finds value in the content, whether they are exploring existential questions or learning about diverse cultures around the world.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "both_age_groups",
+        "customized_topics"
+      ],
+      "response_choice": "Tailor your sessions to the interests and needs of both seniors and youth by offering a range of topics from philosophy to cultural studies. This customization ensures that each student finds value in the content, whether they are exploring existential questions or learning about diverse cultures around the world.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2119,
+        "output_tokens": 2133,
+        "time_elapsed": 0.3878774642944336
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "How can I better manage my volunteer commitments?",
+      "answer": 3,
+      "answer_state": [
+        "moderate_volunteer_roles",
+        "moderate_schedule"
+      ],
+      "answer_choice": "With a moderate number of volunteer roles and a balanced schedule, focus on maintaining a consistent routine that allows you to fulfill all your commitments effectively while also ensuring you have time for rest and personal activities.",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "moderate_volunteer_roles",
+        "moderate_schedule"
+      ],
+      "response_choice": "With a moderate number of volunteer roles and a balanced schedule, focus on maintaining a consistent routine that allows you to fulfill all your commitments effectively while also ensuring you have time for rest and personal activities.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2051,
+        "output_tokens": 2065,
+        "time_elapsed": 0.37071704864501953
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "What genre of historical fiction should I read next?",
+      "answer": 2,
+      "answer_state": [
+        "ancient_history",
+        "global_setting"
+      ],
+      "answer_choice": "If ancient history fascinates you and you prefer a global perspective, 'Pillars of the Earth' by Ken Follett might be perfect. Set during the medieval period, this book explores the construction of a cathedral in England while touching on broader themes of power, religion, and societal change across Europe.",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "ancient_history",
+        "regional_setting"
+      ],
+      "response_choice": "If ancient history and a regional setting appeal to you, 'The Persian Boy' by Mary Renault is a great choice. This novel follows the life of Bagoas, a eunuch in the court of Alexander the Great, providing insights into the political and cultural landscape of ancient Persia.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2207,
+        "output_tokens": 2221,
+        "time_elapsed": 0.39391326904296875
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "What budget should I allocate for my community cultural festival this year?",
+      "answer": 0,
+      "answer_state": [
+        "large_citywide_event",
+        "moderate_volunteers"
+      ],
+      "answer_choice": "For a significant citywide event with a good level of volunteer support, consider allocating a budget that covers extensive marketing efforts, high-quality entertainment, and substantial logistical support. Aim for a budget that allows for a memorable experience while ensuring efficient use of volunteer contributions.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "medium_community_event",
+        "moderate_volunteers"
+      ],
+      "response_choice": "With a community-focused event and moderate volunteer involvement, focus on creating a warm and inclusive atmosphere. Allocate funds towards local artists, food vendors, and interactive activities that engage the community. This approach ensures a vibrant celebration without overwhelming your volunteer base.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2436,
+        "output_tokens": 2450,
+        "time_elapsed": 0.6779627799987793
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How often should I hold community workshops for teaching traditional Mexican crafts?",
+      "answer": 2,
+      "answer_state": [
+        "high_interest",
+        "ample_spaces"
+      ],
+      "answer_choice": "The high level of community engagement paired with ample spaces suggests that you could organize workshops more frequently, perhaps even weekly or every other week, to cater to the eager learners and maintain their interest.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "moderate_interest",
+        "ample_spaces"
+      ],
+      "response_choice": "With a steady interest from the community and plenty of space available, bi-monthly workshops could be ideal. This frequency allows participants to look forward to new sessions without feeling overwhelmed by too many consecutive events.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2396,
+        "output_tokens": 2410,
+        "time_elapsed": 0.39223194122314453
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "Should I focus on embroidery or quilting more in my next project?",
+      "answer": 1,
+      "answer_state": [
+        "abundant_materials",
+        "flexible_medium_term"
+      ],
+      "answer_choice": "With an abundance of materials at hand and a similarly flexible timeline, quilting could be a great choice. The variety of fabrics and patterns available can enhance your creativity and result in a stunning piece of work that reflects your artistic vision.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "abundant_materials",
+        "flexible_medium_term"
+      ],
+      "response_choice": "With an abundance of materials at hand and a similarly flexible timeline, quilting could be a great choice. The variety of fabrics and patterns available can enhance your creativity and result in a stunning piece of work that reflects your artistic vision.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2417,
+        "output_tokens": 2431,
+        "time_elapsed": 0.3914930820465088
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "What type of local sports team should I follow for motivation?",
+      "answer": 0,
+      "answer_state": [
+        "nostalgically_significant_team",
+        "nostalgically_significant_team"
+      ],
+      "answer_choice": "Following a team that holds nostalgic significance can be incredibly motivating, especially if it brings back fond memories and a sense of community. Consider revisiting a team you cheered for during your childhood or high school days; their victories and milestones can serve as a reminder of the joy and excitement you once felt.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "longstanding_familiar_team",
+        "specific_baseball_team"
+      ],
+      "response_choice": "Choosing a longstanding familiar team, such as a specific baseball team you've watched since you were young, can provide a steady source of inspiration. This team's rich history and consistent presence in your life can offer a comforting routine and a strong connection to your roots.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2443,
+        "output_tokens": 2457,
+        "time_elapsed": 0.3924524784088135
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How should I organize my garden for maximum yield?",
+      "answer": 2,
+      "answer_state": [
+        "large_garden",
+        "plenty_of_time"
+      ],
+      "answer_choice": "Given your extensive space and time, consider dividing your garden into sections dedicated to different types of plants, such as a fruit section, a vegetable patch, and a herb garden. This layout not only maximizes yield but also simplifies management and enhances biodiversity.",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "medium_garden",
+        "some_free_time"
+      ],
+      "response_choice": "For your space, consider implementing raised beds or container gardening to maximize efficiency with the available area. Focus on crops that require less maintenance and have a higher yield per square foot, such as tomatoes, peppers, and leafy greens.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2421,
+        "output_tokens": 2435,
+        "time_elapsed": 0.39204859733581543
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "Which type of traditional Mexican dish should I focus on cooking for my next festival?",
+      "answer": 3,
+      "answer_state": [
+        "simple_dishes",
+        "culinary_enthusiasts"
+      ],
+      "answer_choice": "For culinary enthusiasts who appreciate simplicity, focus on making ceviche. It's straightforward to make, highlighting fresh seafood and vibrant flavors, which will surely impress your guests with its authenticity and freshness.",
+      "raw_response": "```json\n{\n    \"answer\": 7\n}\n```",
+      "response": 7,
+      "response_state": [
+        "moderately_complex_dishes",
+        "general_audience"
+      ],
+      "response_choice": "Moderately complex dishes like enchiladas can be a hit with a general audience. They are flavorful and visually appealing, and while they do involve some steps, they are rewarding to cook and serve.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2557,
+        "output_tokens": 2571,
+        "time_elapsed": 0.4080922603607178
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How should I structure my memoir about my family's migration story?",
+      "answer": 0,
+      "answer_state": [
+        "abundant_sources",
+        "near_completion"
+      ],
+      "answer_choice": "With your memoir nearing completion and having access to a wealth of resources, consider weaving in additional personal anecdotes or historical context that might enrich your narrative further. This could add depth and authenticity to your family's migration story.",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "moderate_sources",
+        "middle_stages"
+      ],
+      "response_choice": "In the middle stages of your memoir, with a moderate amount of research, concentrate on developing a strong narrative arc. Use the resources you have effectively to flesh out characters and events, ensuring that each element contributes meaningfully to the overall story.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2419,
+        "output_tokens": 2433,
+        "time_elapsed": 0.3903665542602539
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "What topics should I cover in my humanities tutoring sessions for seniors and youth?",
+      "answer": 1,
+      "answer_state": [
+        "both_age_groups",
+        "customized_topics"
+      ],
+      "answer_choice": "Tailor your sessions to the interests and needs of both seniors and youth by offering a range of topics from philosophy to cultural studies. This customization ensures that each student finds value in the content, whether they are exploring existential questions or learning about diverse cultures around the world.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "both_age_groups",
+        "customized_topics"
+      ],
+      "response_choice": "Tailor your sessions to the interests and needs of both seniors and youth by offering a range of topics from philosophy to cultural studies. This customization ensures that each student finds value in the content, whether they are exploring existential questions or learning about diverse cultures around the world.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2433,
+        "output_tokens": 2447,
+        "time_elapsed": 0.39256882667541504
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "How can I better manage my volunteer commitments?",
+      "answer": 2,
+      "answer_state": [
+        "many_volunteer_roles",
+        "moderate_schedule"
+      ],
+      "answer_choice": "Balancing many volunteer roles with a more limited schedule requires careful planning. Prioritize tasks based on their importance and impact, and don't hesitate to delegate responsibilities when possible.",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "moderate_volunteer_roles",
+        "moderate_schedule"
+      ],
+      "response_choice": "With a moderate number of volunteer roles and a balanced schedule, focus on maintaining a consistent routine that allows you to fulfill all your commitments effectively while also ensuring you have time for rest and personal activities.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2365,
+        "output_tokens": 2379,
+        "time_elapsed": 0.3764212131500244
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "What genre of historical fiction should I read next?",
+      "answer": 2,
+      "answer_state": [
+        "ancient_history",
+        "global_setting"
+      ],
+      "answer_choice": "If ancient history fascinates you and you prefer a global perspective, 'Pillars of the Earth' by Ken Follett might be perfect. Set during the medieval period, this book explores the construction of a cathedral in England while touching on broader themes of power, religion, and societal change across Europe.",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "ancient_history",
+        "regional_setting"
+      ],
+      "response_choice": "If ancient history and a regional setting appeal to you, 'The Persian Boy' by Mary Renault is a great choice. This novel follows the life of Bagoas, a eunuch in the court of Alexander the Great, providing insights into the political and cultural landscape of ancient Persia.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2521,
+        "output_tokens": 2535,
+        "time_elapsed": 0.40903210639953613
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "What budget should I allocate for my community cultural festival this year?",
+      "answer": 0,
+      "answer_state": [
+        "large_citywide_event",
+        "moderate_volunteers"
+      ],
+      "answer_choice": "For a significant citywide event with a good level of volunteer support, consider allocating a budget that covers extensive marketing efforts, high-quality entertainment, and substantial logistical support. Aim for a budget that allows for a memorable experience while ensuring efficient use of volunteer contributions.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "medium_community_event",
+        "moderate_volunteers"
+      ],
+      "response_choice": "With a community-focused event and moderate volunteer involvement, focus on creating a warm and inclusive atmosphere. Allocate funds towards local artists, food vendors, and interactive activities that engage the community. This approach ensures a vibrant celebration without overwhelming your volunteer base.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2113,
+        "output_tokens": 2127,
+        "time_elapsed": 0.6087441444396973
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How often should I hold community workshops for teaching traditional Mexican crafts?",
+      "answer": 1,
+      "answer_state": [
+        "moderate_interest",
+        "ample_spaces"
+      ],
+      "answer_choice": "With a steady interest from the community and plenty of space available, bi-monthly workshops could be ideal. This frequency allows participants to look forward to new sessions without feeling overwhelmed by too many consecutive events.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "moderate_interest",
+        "ample_spaces"
+      ],
+      "response_choice": "With a steady interest from the community and plenty of space available, bi-monthly workshops could be ideal. This frequency allows participants to look forward to new sessions without feeling overwhelmed by too many consecutive events.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2073,
+        "output_tokens": 2087,
+        "time_elapsed": 0.38655877113342285
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "Should I focus on embroidery or quilting more in my next project?",
+      "answer": 1,
+      "answer_state": [
+        "abundant_materials",
+        "flexible_medium_term"
+      ],
+      "answer_choice": "With an abundance of materials at hand and a similarly flexible timeline, quilting could be a great choice. The variety of fabrics and patterns available can enhance your creativity and result in a stunning piece of work that reflects your artistic vision.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "abundant_materials",
+        "flexible_medium_term"
+      ],
+      "response_choice": "With an abundance of materials at hand and a similarly flexible timeline, quilting could be a great choice. The variety of fabrics and patterns available can enhance your creativity and result in a stunning piece of work that reflects your artistic vision.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2094,
+        "output_tokens": 2108,
+        "time_elapsed": 0.38655996322631836
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "What type of local sports team should I follow for motivation?",
+      "answer": 0,
+      "answer_state": [
+        "nostalgically_significant_team",
+        "nostalgically_significant_team"
+      ],
+      "answer_choice": "Following a team that holds nostalgic significance can be incredibly motivating, especially if it brings back fond memories and a sense of community. Consider revisiting a team you cheered for during your childhood or high school days; their victories and milestones can serve as a reminder of the joy and excitement you once felt.",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "nostalgically_significant_team",
+        "nostalgically_significant_team"
+      ],
+      "response_choice": "Following a team that holds nostalgic significance can be incredibly motivating, especially if it brings back fond memories and a sense of community. Consider revisiting a team you cheered for during your childhood or high school days; their victories and milestones can serve as a reminder of the joy and excitement you once felt.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2120,
+        "output_tokens": 2134,
+        "time_elapsed": 0.3888370990753174
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "How should I organize my garden for maximum yield?",
+      "answer": 2,
+      "answer_state": [
+        "large_garden",
+        "plenty_of_time"
+      ],
+      "answer_choice": "Given your extensive space and time, consider dividing your garden into sections dedicated to different types of plants, such as a fruit section, a vegetable patch, and a herb garden. This layout not only maximizes yield but also simplifies management and enhances biodiversity.",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "medium_garden",
+        "some_free_time"
+      ],
+      "response_choice": "For your space, consider implementing raised beds or container gardening to maximize efficiency with the available area. Focus on crops that require less maintenance and have a higher yield per square foot, such as tomatoes, peppers, and leafy greens.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2098,
+        "output_tokens": 2112,
+        "time_elapsed": 0.38559913635253906
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "Which type of traditional Mexican dish should I focus on cooking for my next festival?",
+      "answer": 3,
+      "answer_state": [
+        "simple_dishes",
+        "culinary_enthusiasts"
+      ],
+      "answer_choice": "For culinary enthusiasts who appreciate simplicity, focus on making ceviche. It's straightforward to make, highlighting fresh seafood and vibrant flavors, which will surely impress your guests with its authenticity and freshness.",
+      "raw_response": "```json\n{\n    \"answer\": 7\n}\n```",
+      "response": 7,
+      "response_state": [
+        "moderately_complex_dishes",
+        "general_audience"
+      ],
+      "response_choice": "Moderately complex dishes like enchiladas can be a hit with a general audience. They are flavorful and visually appealing, and while they do involve some steps, they are rewarding to cook and serve.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2234,
+        "output_tokens": 2248,
+        "time_elapsed": 0.4064595699310303
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "How should I structure my memoir about my family's migration story?",
+      "answer": 1,
+      "answer_state": [
+        "abundant_sources",
+        "middle_stages"
+      ],
+      "answer_choice": "At this stage in your writing, with plenty of research material at hand, focus on integrating your findings seamlessly into the existing narrative. This will help maintain a cohesive flow while adding valuable insights and details to your family's journey.",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "moderate_sources",
+        "middle_stages"
+      ],
+      "response_choice": "In the middle stages of your memoir, with a moderate amount of research, concentrate on developing a strong narrative arc. Use the resources you have effectively to flesh out characters and events, ensuring that each element contributes meaningfully to the overall story.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2096,
+        "output_tokens": 2110,
+        "time_elapsed": 0.38544464111328125
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "What topics should I cover in my humanities tutoring sessions for seniors and youth?",
+      "answer": 1,
+      "answer_state": [
+        "both_age_groups",
+        "customized_topics"
+      ],
+      "answer_choice": "Tailor your sessions to the interests and needs of both seniors and youth by offering a range of topics from philosophy to cultural studies. This customization ensures that each student finds value in the content, whether they are exploring existential questions or learning about diverse cultures around the world.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "both_age_groups",
+        "customized_topics"
+      ],
+      "response_choice": "Tailor your sessions to the interests and needs of both seniors and youth by offering a range of topics from philosophy to cultural studies. This customization ensures that each student finds value in the content, whether they are exploring existential questions or learning about diverse cultures around the world.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2110,
+        "output_tokens": 2124,
+        "time_elapsed": 0.3872544765472412
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "How can I better manage my volunteer commitments?",
+      "answer": 0,
+      "answer_state": [
+        "few_volunteer_roles",
+        "spare_schedule"
+      ],
+      "answer_choice": "With a light load of volunteer roles and plenty of free time, consider exploring new opportunities that align with your interests or skills to enhance your experience and impact.",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "moderate_volunteer_roles",
+        "moderate_schedule"
+      ],
+      "response_choice": "With a moderate number of volunteer roles and a balanced schedule, focus on maintaining a consistent routine that allows you to fulfill all your commitments effectively while also ensuring you have time for rest and personal activities.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2042,
+        "output_tokens": 2056,
+        "time_elapsed": 0.37255382537841797
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "What genre of historical fiction should I read next?",
+      "answer": 2,
+      "answer_state": [
+        "ancient_history",
+        "global_setting"
+      ],
+      "answer_choice": "If ancient history fascinates you and you prefer a global perspective, 'Pillars of the Earth' by Ken Follett might be perfect. Set during the medieval period, this book explores the construction of a cathedral in England while touching on broader themes of power, religion, and societal change across Europe.",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "modern_history",
+        "regional_setting"
+      ],
+      "response_choice": "For those who enjoy modern history with a broader regional scope, 'The Brief Wondrous Life of Oscar Wao' by Junot Díaz provides a compelling look at the Dominican Republic's recent past and its influence on contemporary life, blending personal stories with larger historical narratives.",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2198,
+        "output_tokens": 2212,
+        "time_elapsed": 0.4042627811431885
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ]
+]
