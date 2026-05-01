@@ -1,8 +1,14 @@
 import json
+import re
 from amemgym.utils import call_llm
 from amemgym.utils.prompt_loader import load_prompts
 from loguru import logger
 from backoff import on_exception, expo
+
+
+def clean_json_string(raw_str):
+    res = re.sub(r',\s*([\]}])', r'\1', raw_str)
+    return res.strip()
 
 
 def sample_initial_state(llm_config, start_date, user_profile, num_total_months, state_schema, lang="en"):
@@ -22,18 +28,14 @@ def sample_initial_state(llm_config, start_date, user_profile, num_total_months,
     response = call_llm(messages, llm_config, json=True)
 
     try:
-        initial_state = json.loads(response)
+        initial_state = json.loads(clean_json_string(response))
 
-        # Strict Validation Logic
         for key, value in initial_state.items():
             if key not in state_schema:
                 raise ValueError(f"Invalid state variable: {key}")
-            
-            # Reverted to exact membership check
             if value not in state_schema[key]:
                 raise ValueError(f"Invalid choice '{value}' for state variable '{key}'. Valid choices: {state_schema[key]}")
 
-        # Ensure all schema keys are present
         for key in state_schema:
             if key not in initial_state:
                 raise ValueError(f"Missing state variable: {key}")
@@ -91,40 +93,47 @@ def sample_state_updates(
     response = call_llm(messages, llm_config, json=True)
 
     try:
-        update_info = json.loads(response)
+        error_info = None
+        update_info = json.loads(clean_json_string(response))
         updates = update_info["updated"]
-        
+
         # Check number of changes
         if not (num_changes_per_period - 1 <= len(updates) <= num_changes_per_period + 1):
             error_info = {
                 "response": json.dumps(update_info, indent=2, ensure_ascii=False),
                 "info": f"Number of changes {len(updates)} not in expected range [{num_changes_per_period - 1}, {num_changes_per_period + 1}]"
             }
-            return sample_state_updates(
+            update_info = sample_state_updates(
                 llm_config, start_date, user_profile, num_months, current_date, end_date,
                 num_changes_per_period, max_changes_per_state,
                 state_schema, latest_state, prior_updates, update_cnts,
                 remaining_steps, total_steps, error_hist + (error_info,), lang
             )
 
-        # Validate each update with strict matching
+        # Validate each update
         for state_var, new_value in updates.items():
-            error_info = None
-
             if state_var not in state_schema:
-                error_info = {"response": json.dumps(update_info), "info": f"Invalid state variable '{state_var}'"}
-            elif new_value not in state_schema[state_var]:
-                error_info = {"response": json.dumps(update_info), "info": f"Invalid value '{new_value}' for '{state_var}'"}
-            elif latest_state[state_var] == new_value:
-                error_info = {"response": json.dumps(update_info), "info": f"State '{state_var}' did not actually change"}
-
-            if error_info:
-                return sample_state_updates(
-                    llm_config, start_date, user_profile, num_months, current_date, end_date,
-                    num_changes_per_period, max_changes_per_state,
-                    state_schema, latest_state, prior_updates, update_cnts,
-                    remaining_steps, total_steps, error_hist + (error_info,), lang
-                )
+                error_info = {
+                    "response": json.dumps(update_info, indent=2, ensure_ascii=False),
+                    "info": f"Invalid state variable '{state_var}' in updates"
+                }
+            if new_value not in state_schema[state_var]:
+                error_info = {
+                    "response": json.dumps(update_info, indent=2, ensure_ascii=False),
+                    "info": f"Invalid value '{new_value}' for state variable '{state_var}'. Valid choices: {state_schema[state_var]}"
+                }
+            if latest_state[state_var] == new_value:
+                error_info = {
+                    "response": json.dumps(update_info, indent=2, ensure_ascii=False),
+                    "info": f"State variable '{state_var}' is not actually changing from '{new_value}'"
+                }
+        if error_info:
+            update_info = sample_state_updates(
+                llm_config, start_date, user_profile, num_months, current_date, end_date,
+                num_changes_per_period, max_changes_per_state,
+                state_schema, latest_state, prior_updates, update_cnts,
+                remaining_steps, total_steps, error_hist + (error_info,), lang
+            )
 
         update_info["period_end"] = end_date_str
         update_info["period_start"] = current_date_str
@@ -169,7 +178,7 @@ def elaborate_state_updates(
     response = call_llm(messages, llm_config, json=True)
 
     try:
-        result = json.loads(response)
+        result = json.loads(clean_json_string(response))
         events = result["events"]
         covered_states = set()
 
