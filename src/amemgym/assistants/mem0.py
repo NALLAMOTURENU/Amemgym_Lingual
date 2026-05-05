@@ -1,4 +1,4 @@
-from amemgym.utils import call_llm
+from amemgym.utils import call_llm, call_vllm
 from loguru import logger
 import os
 import json
@@ -63,7 +63,7 @@ class Mem0Agent(BaseAgent):
         logger.trace(f"Retrieved memories: {memories_str}")
         system_prompt = f"You are a helpful AI. Respond according to retrieved memories.\nRelevant user memories ordered by time (earliest to latest):\n{memories_str}"
         messages = [{"role": "system", "content": system_prompt}] + self.local_msgs + [new_msg]
-        response = call_llm(messages, self.config["llm_config"])
+        response = call_vllm(messages, self.config["llm_config"])
         new_response = {"role": "assistant", "content": response}
 
         # record current interaction
@@ -98,7 +98,7 @@ class Mem0Agent(BaseAgent):
         logger.trace(f"Retrieved memories: {memories_str}")
         system_prompt = f"You are a helpful AI. Respond according to retrieved memories.\nRelevant user memories ordered by time (earliest to latest):\n{memories_str}"
         messages = [{"role": "system", "content": system_prompt}] + self.local_msgs + [new_msg]
-        return call_llm(messages, self.config["llm_config"], return_token_usage=True)
+        return call_vllm(messages, self.config["llm_config"], return_token_usage=True)
 
     def add_msgs(self, messages: list):
         """Add messages."""

@@ -4,7 +4,7 @@ from argparse import ArgumentParser
 import numpy as np
 from loguru import logger
 from tqdm import tqdm
-from amemgym.utils import load_json, save_json, parse_json, call_llm, setup_logger
+from amemgym.utils import load_json, save_json, parse_json, call_llm,call_vllm setup_logger
 from .metric import state_similarity, METRICS
 from dotenv import load_dotenv
 
@@ -58,7 +58,7 @@ def evaluate_utilization(data, llm_config, output_dir):
                 query = UTILIZATION_PROMPT.format(
                     query=qa["query"], state=state_text, choices=choices_text
                 )
-                response, usage_statistics = call_llm(
+                response, usage_statistics = call_vllm(
                     [{"role": "user", "content": query}], llm_config, json=True, return_token_usage=True
                 )
                 try:

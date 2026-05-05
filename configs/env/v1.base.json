@@ -1,6 +1,6 @@
 {
   "start_date": "2020-10-01",
-  "lang": "en",
+  "lang": "zh",
   "num_user_profiles": 20,
   "num_questions": 10,
   "num_periods": 10,
@@ -13,17 +13,24 @@
   "num_rounds_init": 1,
   "num_rounds_update": 2,
   "llm_config_high_temp": {
-    "llm_model": "gpt-4.1",
+    "llm_model": "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
     "temperature": 1.0,
     "max_tokens": 8192,
+    "tensor_parallel_size": 2,
+    "gpu_memory_utilization": 0.8,
     "source": "env:data-generation"
   },
   "llm_config_low_temp": {
-    "llm_model": "gpt-4.1",
+    "llm_model": "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
     "temperature": 0.2,
     "max_tokens": 8192,
-    "source": "env:data-generation"
+    "tensor_parallel_size": 2,
+    "gpu_memory_utilization": 0.8,
+    "dtype": "auto",
+    "source": "local_vllm",
+    "enable_expert_parallel": "True"
   },
   "exclude_ids": [],
-  "seed": 42
+  "seed": 42,
+  "selected_user_id": "1aed28fb83da4c7486ad72937c41165d"
 }

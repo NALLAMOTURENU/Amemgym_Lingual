@@ -10,7 +10,7 @@ from dotenv import load_dotenv
 import random
 import shutil
 from argparse import ArgumentParser
-
+os.environ.setdefault("CUDA_VISIBLE_DEVICES", "0,1,2")
 import numpy as np
 from loguru import logger
 from tqdm import tqdm
@@ -178,13 +178,13 @@ def evaluate_item(item, agent, output_dir, env_config, off_policy=False) -> None
 if __name__ == "__main__":
     parser = ArgumentParser(
         description="Evaluate agents using environment data and user simulation.")
-    parser.add_argument("--env_data", type=str, default="data/v1.base/data.json",
+    parser.add_argument("--env_data", type=str, default="../data/v1.base/data.json",
                         help="Environment data file")
-    parser.add_argument("--env_config", type=str, default="configs/env/v1.base.json",
+    parser.add_argument("--env_config", type=str, default="../configs/env/v1.base.json",
                         help="Environment configuration file")
     parser.add_argument("--agent_config", type=str, required=True,
                         help="Agent configuration file")
-    parser.add_argument("--output_dir", type=str, default="eval-output/v1.base/native",
+    parser.add_argument("--output_dir", type=str, default="../eval-output/v1.base/native",
                         help="Output directory for evaluation results")
     parser.add_argument("--off_policy_dir", type=str, default="",
                         help="Directory to load off-policy interactions.")

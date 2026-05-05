@@ -10,7 +10,7 @@ import json
 from datetime import datetime
 from loguru import logger
 
-from amemgym.utils import call_llm, load_json, save_json, parse_json
+from amemgym.utils import call_llm,call_vllm, load_json, save_json, parse_json
 from .awi import InContextMemAgent
 from .mem0 import Mem0Agent, format_mem0_memories
 from .prompts import (
@@ -121,7 +121,7 @@ class EvolvableInContextAgent(InContextMemAgent):
             current_memories=current_memories_str, conversation=conversation_str
         )
 
-        memory_updates = call_llm(
+        memory_updates = call_vllm(
             [{"role": "user", "content": memory_prompt}], self.config["llm_config"], json=True)
         memory_updates = json.loads(memory_updates)
         timestamp = datetime.now().strftime('%Y-%m-%dT%H:%M:%S.%f')[:-3]
@@ -161,7 +161,7 @@ class EvolvableInContextAgent(InContextMemAgent):
                     ] + self.local_msgs + [new_msg]
 
         # Return memories_str alongside the LLM response
-        return memories_str, call_llm(messages, self.config["llm_config"], return_token_usage=True)
+        return memories_str, call_vllm(messages, self.config["llm_config"], return_token_usage=True)
 
     def save_state(self, local_dir):
         """Extended save_state to include evolution state."""
@@ -213,7 +213,7 @@ class EvolvableInContextAgent(InContextMemAgent):
                     self.memory_types_section, json.dumps(feedback, indent=2),
                     guided=guided)
 
-                result = call_llm(messages, self.config["llm_config"])
+                result = call_vllm(messages, self.config["llm_config"])
                 result = parse_json(result)
 
                 # Get new memory_types_section
@@ -229,7 +229,7 @@ class EvolvableInContextAgent(InContextMemAgent):
                 messages = self._build_evolution_prompt(
                     prompt_type, prompt, json.dumps(feedback, indent=2))
 
-                result = call_llm(messages, self.config["llm_config"])
+                result = call_vllm(messages, self.config["llm_config"])
                 result = parse_json(result)
 
                 # Fixing input format errors
@@ -462,7 +462,7 @@ class EvolvableMem0Agent(Mem0Agent):
         messages = [{"role": "system", "content": system_prompt}
                     ] + self.local_msgs + [new_msg]
 
-        return memories_str, call_llm(messages, self.config["llm_config"], return_token_usage=True)
+        return memories_str, call_vllm(messages, self.config["llm_config"], return_token_usage=True)
 
     def save_state(self, local_dir):
         """Extended save_state to include evolution state.
@@ -512,7 +512,7 @@ class EvolvableMem0Agent(Mem0Agent):
             messages = self._build_evolution_prompt(
                 prompt_type, prompt, json.dumps(feedback, indent=2))
 
-            result = call_llm(messages, self.config["llm_config"])
+            result = call_vllm(messages, self.config["llm_config"])
             result = parse_json(result)
 
             # Fixing input format errors

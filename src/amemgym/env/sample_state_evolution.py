@@ -1,8 +1,8 @@
-import json
-from amemgym.utils import call_llm
+import json,re
+from amemgym.utils import call_llm, call_vllm, clean_json_response
 from loguru import logger
 from backoff import on_exception, expo
-
+import traceback
 
 def sample_initial_state(llm_config, start_date, user_profile, num_total_months, state_schema):
     """
@@ -36,7 +36,7 @@ Return a JSON object where each key is a state variable name and each value is t
 """
     
     messages = [{"role": "user", "content": prompt}]
-    response = call_llm(messages, llm_config, json=True)
+    response = call_vllm(messages, llm_config, json=True)
     
     try:
         initial_state = json.loads(response)
@@ -58,7 +58,15 @@ Return a JSON object where each key is a state variable name and each value is t
     except (json.JSONDecodeError, ValueError) as e:
         logger.error(f"Error parsing initial state: {e}\nRaw response: {response}")
         raise e
+def clean_json_response(text: str) -> str:
+    text = text.strip()
 
+    # Remove markdown code fences: ```json ... ``` or ``` ... ```
+    if text.startswith("```"):
+        text = re.sub(r"^```(?:json)?\s*", "", text)
+        text = re.sub(r"\s*```$", "", text)
+
+    return text.strip()
 
 @on_exception(expo, Exception, max_tries=5)
 def sample_state_updates(
@@ -148,58 +156,91 @@ Return JSON format:
         error = error_hist[-1]
         messages.extend([
             {"role": "assistant", "content": error["response"]},
-            {"role": "user", "content": f"Please try again to fix the error {error['info']} in your response."}
+           {"role": "user", "content": f"""
+Your previous response failed validation.
+
+Validation errors:
+{error['info']}
+
+Return a complete corrected JSON object.
+
+Rules:
+1. Keep the same number of updates.
+2. Do not include values equal to Current State.
+3. If a state variable failed because its value did not change, either:
+   - choose a different valid value for that same state variable, or
+   - replace that state variable with another variable whose value can genuinely change.
+4. Do not change state variables that were already valid.
+5. Return JSON only.
+"""}
         ])
-    response = call_llm(messages, llm_config, json=True)
+    response = call_vllm(messages, llm_config, json=True)
     
     try:
-        error_info = None
+        response = clean_json_response(response)
         update_info = json.loads(response)
+        
         updates = update_info["updated"]
-        # check number of changes
+
         if not (num_changes_per_period - 1 <= len(updates) <= num_changes_per_period + 1):
             error_info = {
                 "response": json.dumps(update_info, indent=2, ensure_ascii=False),
-                "info": f"Number of changes {len(updates)} not in expected range [{num_changes_per_period - 1}, {num_changes_per_period + 1}]"
+                "info": (
+                    f"Number of changes {len(updates)} not in expected range "
+                    f"[{num_changes_per_period - 1}, {num_changes_per_period + 1}]"
+                ),
             }
-            update_info = sample_state_updates(
+            return sample_state_updates(
                 llm_config, start_date, user_profile, num_months, current_date, end_date,
                 num_changes_per_period, max_changes_per_state,
                 state_schema, latest_state, prior_updates, update_cnts,
                 remaining_steps, total_steps, error_hist + (error_info,)
             )
 
-        # Validate each update
+        errors = []
+
         for state_var, new_value in updates.items():
             if state_var not in state_schema:
-                error_info = {
-                    "response": json.dumps(update_info, indent=2, ensure_ascii=False),
-                    "info": f"Invalid state variable '{state_var}' in updates"
-                }                
+                errors.append(f"Invalid state variable '{state_var}' in updates")
+                continue
+
             if new_value not in state_schema[state_var]:
-                error_info = {
-                    "response": json.dumps(update_info, indent=2, ensure_ascii=False),
-                    "info": f"Invalid value '{new_value}' for state variable '{state_var}'. Valid choices: {state_schema[state_var]}"
-                }
+                errors.append(
+                    f"Invalid value '{new_value}' for state variable '{state_var}'. "
+                    f"Valid choices: {state_schema[state_var]}"
+                )
+                continue
+
             if latest_state[state_var] == new_value:
-                error_info = {
-                    "response": json.dumps(update_info, indent=2, ensure_ascii=False),
-                    "info": f"State variable '{state_var}' is not actually changing from '{new_value}'"
-                }
-        if error_info:
-            update_info = sample_state_updates(
+                errors.append(
+                    f"State variable '{state_var}' '{new_value}' is not actually changing "
+                    f"from '{latest_state[state_var]}'"
+                )
+                continue
+
+        if errors:
+            error_info = {
+                "response": json.dumps(update_info, indent=2, ensure_ascii=False),
+                "info": " ; ".join(errors),
+            }
+            return sample_state_updates(
                 llm_config, start_date, user_profile, num_months, current_date, end_date,
                 num_changes_per_period, max_changes_per_state,
                 state_schema, latest_state, prior_updates, update_cnts,
                 remaining_steps, total_steps, error_hist + (error_info,)
             )
+
         update_info["period_end"] = end_date_str
         update_info["period_start"] = current_date_str
         return update_info
-    except (json.JSONDecodeError, ValueError) as e:
-        logger.error(f"Error parsing state updates: {e}\nRaw response: {response}")
-        raise e
 
+    except (json.JSONDecodeError, ValueError) as e:
+        logger.error(
+            f"Error in sample_state_updates: {e}\n"
+            f"Raw response: {response}\n"
+            f"Traceback:\n{traceback.format_exc()}"
+        )
+        raise
 
 @on_exception(expo, Exception, max_tries=5)
 def elaborate_state_updates(
@@ -261,6 +302,7 @@ Generate realistic life events that serve as triggers or implications for the us
 5. For both implicit and explicit events, ensure the inferred latest state can be distinguished from the other possible values
 6. Group related state changes under single events when logical
 7. **Events should NOT affect or imply changes to states that weren't updated** - be careful not to suggest changes to unchanged states
+8. Only change the state changes, **Do NOT include any state from "States NOT Updated" in event["states"]**.
 
 **EVENT GUIDELINES:**
 - Use concrete, specific scenarios (e.g., "Started leading a cross-functional project targeting ..." vs "Got more responsibility")
@@ -269,7 +311,7 @@ Generate realistic life events that serve as triggers or implications for the us
 - Avoid directly copying state variable names or values
 - Focus on what actually happened, not just the outcome
 - Ensure events are narrow enough to not accidentally imply changes to unchanged states
-
+- just return the JSON format only, no other characters, such as 'JSON' at the beginning
 Return JSON format:
 {{
   "events": [
@@ -281,7 +323,7 @@ Return JSON format:
 }}
 """
     messages = [{"role": "user", "content": prompt}]
-    response = call_llm(messages, llm_config, json=True)
+    response = call_vllm(messages, llm_config, json=True)
     
     try:
         result = json.loads(response)
@@ -293,8 +335,13 @@ Return JSON format:
         for event_info in events:
             for state_var in event_info["states"]:
                 if state_var not in updates["updated"]:
-                    # logger.warning(f"Event mentions state variable '{state_var}' that wasn't updated")
-                    raise ValueError("Event mentions state variable that wasn't updated")
+                    raise ValueError(
+                        f"Event mentions state variable '{state_var}' that wasn't updated. "
+                        f"Allowed updated states: {list(updates['updated'].keys())}"
+                    )
+                # if state_var not in updates["updated"]:
+                #     # logger.warning(f"Event mentions state variable '{state_var}' that wasn't updated")
+                #     raise ValueError("Event mentions state variable that wasn't updated")
                 covered_states.add(state_var)
         
         if len(covered_states) != len(state_changes):

@@ -2,7 +2,7 @@ import json
 import itertools
 import random
 
-from amemgym.utils.llm_utils import call_llm
+from amemgym.utils.llm_utils import call_llm, call_vllm,clean_json_response
 from loguru import logger
 
 
@@ -64,9 +64,10 @@ Make sure each answer is substantially different and specifically addresses the 
 """
 
     messages = [{"role": "user", "content": prompt}]
-    response = call_llm(messages, llm_config, json=True)
+    response = call_vllm(messages, llm_config, json=True)
     
     try:
+        response = clean_json_response(response)
         parsed_response = json.loads(response)
         
         # Map the responses back to the actual state variants
@@ -131,7 +132,7 @@ Return your response as a single number corresponding to the choice that best ma
 """
 
     messages = [{"role": "user", "content": prompt}]
-    response = call_llm(messages, llm_config, json=False)
+    response = call_vllm(messages, llm_config, json=False)
     try:
         choice_index = int(response.strip()) - 1  # Convert to 0-based index
         if choice_index == matched_index:
@@ -198,8 +199,9 @@ Return your response in JSON format:
 Write the answer in the same language as the original question and answer.
 """
     messages = [{"role": "user", "content": prompt}]
-    response = call_llm(messages, llm_config, json=True)
+    response = call_vllm(messages, llm_config, json=True)
     try:
+        response = clean_json_response(response)
         parsed_response = json.loads(response)
         return parsed_response.get("answer", answer)
     except (json.JSONDecodeError, ValueError) as e:

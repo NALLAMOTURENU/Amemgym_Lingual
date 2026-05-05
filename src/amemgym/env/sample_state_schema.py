@@ -1,7 +1,7 @@
-import json
-from amemgym.utils import call_llm
+import json,re
+from amemgym.utils import call_llm, call_vllm,clean_json_response
 from loguru import logger
-    
+
 
 def sample_user_questions(
     llm_config, start_date, user_profile, num_questions=10, num_states_per_question=2, num_choices_per_state=3, num_total_months=30, language="en"
@@ -94,10 +94,11 @@ Return as JSON object with "questions" as the key.
 Example format:
 {example_format}"""
 
-    response = call_llm([{"role": "user", "content": detailed_prompt}], llm_config, json=True)
+    response = call_vllm([{"role": "user", "content": detailed_prompt}], llm_config, json=True)
     
     # Handle response parsing
     try:
+        response = clean_json_response(response)
         questions = json.loads(response)["questions"]
         return questions
     except Exception as e:
@@ -171,7 +172,7 @@ Example format:
 - Ensure new info types are mutually exclusive
 - Consolidate similar concepts (e.g., "team size" and "subordinate count" into a single "team_management_size")
 - Maintain the language style consistent with the original content"""
-    response = call_llm([{"role": "user", "content": detailed_prompt}], llm_config, json=True)
+    response = call_vllm([{"role": "user", "content": detailed_prompt}], llm_config, json=True)
     
     # Handle response parsing
     try:
@@ -296,7 +297,7 @@ Return as JSON object with info types as keys and lists of choices as values.
 Example format:
 {example_format}"""
 
-        response = call_llm([{"role": "user", "content": detailed_prompt}], llm_config, json=True)
+        response = call_vllm([{"role": "user", "content": detailed_prompt}], llm_config, json=True)
         
         try:
             newtype2choices = json.loads(response)

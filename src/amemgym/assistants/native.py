@@ -1,4 +1,5 @@
-from amemgym.utils import load_json, save_json, call_llm
+from amemgym.utils import load_json, save_json, call_llm, call_vllm
+
 from .base import BaseAgent
 import os
 
@@ -15,7 +16,7 @@ class NaiveAgent(BaseAgent):
 
     def act(self, obs: str) -> str:
         self.msg_history.append({"role": "user", "content": obs})
-        response = call_llm(self.msg_history, self.llm_config)
+        response = call_vllm(self.msg_history, self.llm_config)
         self.msg_history.append({"role": "assistant", "content": response})
         return response
 
@@ -31,4 +32,4 @@ class NaiveAgent(BaseAgent):
 
     def answer_question(self, question: str):
         msg = {"role": "user", "content": question}
-        return call_llm(self.msg_history + [msg], self.llm_config, return_token_usage=True)
+        return call_vllm(self.msg_history + [msg], self.llm_config, return_token_usage=True)

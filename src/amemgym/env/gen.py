@@ -5,8 +5,9 @@ import sys
 import shutil
 from tqdm import tqdm
 from loguru import logger
+import traceback
 from dotenv import load_dotenv
-
+os.environ["CUDA_VISIBLE_DEVICES"] = "4,5"
 from .sample_user_profile import sample_nemotron_persona, format_nemotron_persona
 from .sample_state_schema import refine_state_schema, fix_schema_inconsistencies, sample_user_questions
 from .sample_state_evolution import sample_initial_state, sample_state_updates, elaborate_state_updates
@@ -308,7 +309,7 @@ def main():
             file_path=args.persona_path,
             num_samples=config["num_user_profiles"],
             exclude_ids=config["exclude_ids"],
-            random_state=config["seed"]
+            random_state=config["seed"],user_id=config['selected_user_id']
         )
         personas = [
             format_nemotron_persona(persona, llm_config=llm_config_low)
@@ -333,6 +334,8 @@ def main():
             all_data.append(item)
             save_json(os.path.join(user_dir, "item.json"), item)
         except:
+            traceback.format_exc()
+            
             continue
     save_json(os.path.join(args.data_dir, "data.json"), all_data)
 

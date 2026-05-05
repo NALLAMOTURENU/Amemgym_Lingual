@@ -1,5 +1,5 @@
 import json
-from amemgym.utils import call_llm
+from amemgym.utils import call_llm, call_vllm
 
 
 def _generate_user_followup(llm_config, query, user_profile, state_schema, start_date, current_date, conversation_history):
@@ -59,7 +59,7 @@ Instructions:
 You must respond with a natural follow-up response that continues the conversation. Return only the response text, no additional formatting or explanation.
 """
     messages = [{"role": "user", "content": followup_prompt}]
-    response = call_llm(messages, llm_config, json=False).strip()
+    response = call_vllm(messages, llm_config, json=False).strip()
     
     return response
 

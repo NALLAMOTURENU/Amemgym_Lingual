@@ -1,11 +1,13 @@
 {
     "type": "awi",
-    "name": "gpt-4.1-mini-awi",
+    "name": "qwen3-awi",
     "llm_config": {
         "base_url": null,
         "api_key": null,
-        "llm_model": "gpt-4.1-mini",
+        "llm_model": "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
         "temperature": 0.0,
+        "tensor_parallel_size": 2,
+        "gpu_memory_utilization": 0.9,
         "max_tokens": 8192,
         "source": "agent:interaction"
     },

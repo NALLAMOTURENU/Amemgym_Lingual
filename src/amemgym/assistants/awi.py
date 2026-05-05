@@ -1,7 +1,7 @@
 """Agentic Write & Internal Storage (AWI) assistant."""
 
 from loguru import logger
-from amemgym.utils import load_json, save_json, call_llm
+from amemgym.utils import load_json, save_json, call_llm, call_vllm
 from .prompts import IN_CONTEXT_MEMORY_UPDATE_PROMPT, get_in_context_hack_prompt
 import os
 import json
@@ -31,7 +31,7 @@ class InContextMemAgent(BaseAgent):
         memories_str = "\n".join([f"- {entry['label']}: {entry['value']}" for entry in sorted_memories])
         system_prompt = f"You are a helpful AI. Respond according to memories of the user.\nUser memories ordered by time (earliest to latest):\n{memories_str}"
         messages = [{"role": "system", "content": system_prompt}] + self.local_msgs + [new_msg]
-        response = call_llm(messages, self.config["llm_config"])
+        response = call_vllm(messages, self.config["llm_config"])
         new_response = {"role": "assistant", "content": response}
         self.add_msgs([new_msg, new_response])
         return response
@@ -52,7 +52,7 @@ class InContextMemAgent(BaseAgent):
         memories_str = "\n".join([f"- {entry['label']}: {entry['value']}" for entry in sorted_memories])
         system_prompt = f"You are a helpful AI. Respond according to memories of the user.\nUser memories ordered by time (earliest to latest):\n{memories_str}"
         messages = [{"role": "system", "content": system_prompt}] + self.local_msgs + [new_msg]
-        return call_llm(messages, self.config["llm_config"], return_token_usage=True)
+        return call_vllm(messages, self.config["llm_config"], return_token_usage=True)
 
     def add_msgs(self, messages: list):
         # load interactions to update internal state
@@ -75,7 +75,7 @@ class InContextMemAgent(BaseAgent):
         memory_prompt = self.memory_update_prompt.format(
             current_memories=current_memories_str, conversation=conversation_str
         )
-        memory_updates = call_llm(
+        memory_updates = call_vllm(
             [{"role": "user", "content": memory_prompt}], self.config["llm_config"], json=True)
         memory_updates = json.loads(memory_updates)
         timestamp = datetime.now().strftime(

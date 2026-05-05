@@ -1,6 +1,7 @@
-import json
-from amemgym.utils import call_llm
+import json,re
+from amemgym.utils import call_llm, call_vllm,clean_json_response
 from loguru import logger
+
 
 
 def sample_update_queries(llm_config, start_date, user_profile, state_schema, updates):
@@ -55,9 +56,10 @@ Generate one query for each group of state transition, following these guideline
 Format your response as a JSON object mapping "queries" to a list of query strings, in the same order as the context events.
 """
     messages = [{"role": "user", "content": prompt}]
-    response = call_llm(messages, llm_config, json=True)
+    response = call_vllm(messages, llm_config, json=True)
     
     try:
+        response = clean_json_response(response)
         queries = json.loads(response)["queries"]
         if len(queries) != len(updates["events"]):
             raise ValueError(f"Number of queries {len(queries)} does not match number of updates {len(updates['events'])}")
@@ -133,8 +135,9 @@ Example format:
 }}
 """
     messages = [{"role": "user", "content": prompt}]
-    response = call_llm(messages, llm_config, json=True)
+    response = call_vllm(messages, llm_config, json=True)
     try:
+        response = clean_json_response(response)
         queries = json.loads(response)["queries"]
         exposed_states = set()
         for state in queries:
@@ -184,8 +187,9 @@ Example format:
 }}
 """
     messages = [{"role": "user", "content": prompt}]
-    response = call_llm(messages, llm_config, json=True) 
+    response = call_vllm(messages, llm_config, json=True) 
     try:
+        response = clean_json_response(response)
         predicted_states = json.loads(response)
         # Compare predicted states with expected exposed states
         for state_var, expected_value in exposed_states.items():
@@ -246,9 +250,10 @@ Example format:
 """
     
     messages = [{"role": "user", "content": prompt}]
-    response = call_llm(messages, llm_config, json=True)
+    response = call_vllm(messages, llm_config, json=True)
     
     try:
+        response = clean_json_response(response)
         refined_query = json.loads(response)["query"]
         return refined_query.strip()
     except Exception as e:

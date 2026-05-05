@@ -1,6 +1,6 @@
 import json
 import pandas as pd
-from amemgym.utils import call_llm
+from amemgym.utils import call_llm, call_vllm,clean_json_response
 from loguru import logger
 
 
@@ -25,7 +25,7 @@ def check_nemotron_occupation_dist(file_path="./data/nemotron-personas.parquet")
 
 def sample_nemotron_persona(
     file_path="./data/personas/nemotron.parquet", num_samples=20,
-    exclude_ids=None, random_state=None
+    exclude_ids=None, random_state=None,user_id = None
 ):
     """Sample personas from the given parquet file.
     Data source: https://huggingface.co/datasets/nvidia/Nemotron-Personas
@@ -52,9 +52,11 @@ def sample_nemotron_persona(
     actual_samples = min(num_samples, len(df))
     if actual_samples < num_samples:
         logger.warning(f"Requested {num_samples} samples but only {actual_samples} available")
-    
+    if user_id is not None:
+        sampled_df = df[df['uuid']==user_id]
+    else:
     # Sample the specified number of personas
-    sampled_df = df.sample(n=actual_samples, random_state=random_state)
+        sampled_df = df.sample(n=actual_samples, random_state=random_state)
     
     # Convert to list of dictionaries using column names as keys
     return sampled_df.to_dict(orient="records")
@@ -108,14 +110,15 @@ def format_nemotron_persona(persona, llm_config):
     
     # call llm to format
     completion_prompt = (
-        f"You have two tasks:\n"
+        f"\no_think You have two tasks:\n"
         f"1. Extract the full name from the complementary information below\n"
         f"2. Write a concise paragraph (less than 500 words) summarizing the complementary information. Include only details that cannot be derived from the basic profile.\n\n"
         f"Basic Profile:\n{basic_profile_str}\n\n"
         f"Complementary Information:\n{json.dumps(complementary_info, indent=2, ensure_ascii=False)}\n\n"
         f"Keep the summary professional and suitable for role-play scenarios. Make it informative but concise. Respond in JSON format with `name` and `profile` as keys."
+        f"return a json format only, do not including any extra text or reasoning process"
     )
-    ret = call_llm(
+    ret = call_vllm(
         messages=[
             {"role": "system", "content": "You are a helpful assistant that extracts names and summarizes user profiles."},
             {"role": "user", "content": completion_prompt}
@@ -123,6 +126,7 @@ def format_nemotron_persona(persona, llm_config):
         llm_config=llm_config,
         json=True
     )
+    logger.info(ret)
     ret = json.loads(ret)
     name = ret.get("name", "N/A")
 
