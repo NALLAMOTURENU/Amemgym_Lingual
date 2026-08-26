@@ -1,0 +1,47 @@
+[
+  {
+    "label": "food_plan",
+    "value": "Launched a new spring menu at the restaurant, focusing on a cultural fusion theme that combines traditional dishes from different cultures with local, seasonal ingredients.",
+    "timestamp": "2026-05-01T22:05:51.738"
+  },
+  {
+    "label": "professional_details",
+    "value": "Invested in waste reduction with a substantial budget for new composting systems, reusable containers, and educational materials. Aims to effectively communicate these changes to customers and staff to ensure maximum engagement and impact. Exploring creative ways to involve customers in the waste reduction process, such as monthly challenges, educational workshops, interactive experiences, community events, social media campaigns, loyalty programs, collaborations with local businesses, feedback mechanisms, and recognition programs.",
+    "timestamp": "2026-05-01T22:07:10.451"
+  },
+  {
+    "label": "health_and_wellness_preferences",
+    "value": "Experiencing joint discomfort, switched to a gentler form of yoga focusing on restorative poses and deep relaxation. Interested in tips for integrating gentle yoga into a busy schedule.",
+    "timestamp": "2026-05-01T22:07:31.422"
+  },
+  {
+    "label": "garden_preferences",
+    "value": "Interested in using harvested rainwater effectively in the garden. Looking for specific plants and gardening techniques that work best with rainwater.",
+    "timestamp": "2026-05-01T22:02:44.280"
+  },
+  {
+    "label": "activity_preferences",
+    "value": "Planning to fit in a short yoga session during lunch break, interested in quick, effective poses that can be done in a limited space",
+    "timestamp": "2026-05-01T22:07:57.134"
+  },
+  {
+    "label": "financial_goals",
+    "value": "Aiming to save for a down payment on a house within the next 3 to 5 years with a monthly income between $3000 and $6000",
+    "timestamp": "2026-05-01T22:00:25.801"
+  },
+  {
+    "label": "savings_strategies",
+    "value": "Using strategies such as setting a clear savings goal, creating a budget, automating savings, increasing income, reducing debt, cutting unnecessary expenses, using windfalls wisely, exploring government programs, staying motivated, and monitoring progress",
+    "timestamp": "2026-05-01T22:00:25.801"
+  },
+  {
+    "label": "time_management_strategies",
+    "value": "Using a planner, setting boundaries, batching similar tasks, limiting multitasking, scheduling breaks, exercising regularly, maintaining a healthy diet, getting enough sleep, seeking support, setting realistic goals, staying organized, reflecting weekly, taking time off, engaging in meaningful activities, celebrating successes, building relationships, staying informed",
+    "timestamp": "2026-05-01T22:00:52.319"
+  },
+  {
+    "label": "social_media_strategies",
+    "value": "Using social media to engage with customers and build a community around the new cultural fusion menu, including creating a consistent brand voice, high-quality visual content, engaging content types, interactive content, a hashtag strategy, collaborations and influencer partnerships, a regular posting schedule, engaging with the audience, utilizing paid advertising, and monitoring and analyzing performance.",
+    "timestamp": "2026-05-01T22:06:20.341"
+  }
+]

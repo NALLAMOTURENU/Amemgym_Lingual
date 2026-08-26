@@ -1,0 +1,367 @@
+[
+  {
+    "label": "activity_plan",
+    "value": "发现户外活动更能帮助我放松和激发创意，所以现在我更喜欢在周末去徒步和野营。",
+    "timestamp": "2026-05-06T21:30:35.804"
+  },
+  {
+    "label": "work_stress",
+    "value": "自从公司业务扩展计划顺利实施后，工作变得更加高效，减少了加班时间，工作压力减轻了很多。",
+    "timestamp": "2026-05-06T21:12:57.551"
+  },
+  {
+    "label": "professional_details",
+    "value": "为了更好地胜任运营管理的研究生课程，需要掌握一系列关键的技能和知识，包括数据分析和统计、项目管理、供应链管理、质量管理、生产管理、信息技术、领导力和团队合作、战略管理、伦理和可持续性、跨文化管理。",
+    "timestamp": "2026-05-06T21:32:44.007"
+  },
+  {
+    "label": "budget",
+    "value": "每月的可支配收入在1000到2000美元之间，这样的投资对我的财务状况造成了一定的压力。",
+    "timestamp": "2026-05-06T21:17:40.301"
+  },
+  {
+    "label": "interests",
+    "value": "继续提升数字插画技能，参加在线课程和工作坊，设定个人项目，参加插画挑战，加入社区和论坛；尝试新的食谱，参加烹饪俱乐部的活动，提升烹饪技巧；阅读伦理学、艺术理论、项目管理等领域的书籍，丰富知识。",
+    "timestamp": "2026-05-06T21:15:48.618"
+  },
+  {
+    "label": "income",
+    "value": "月薪已经提升至2000美元以上",
+    "timestamp": "2026-05-06T21:25:34.415"
+  },
+  {
+    "label": "travel_frequency",
+    "value": "为了更好地专注于职业发展，决定减少外出旅行的次数，现在每年只安排两次旅行。",
+    "timestamp": "2026-05-06T21:15:48.618"
+  },
+  {
+    "label": "travel_preferences",
+    "value": "特别喜欢摄影，对犹他州的国家公园和俄勒冈州的海岸线的自然美景非常有吸引力，计划在旅行中尝试新的户外活动，如皮划 kayak 和攀岩，注重安全事项和准备工作。对纽约市、洛杉矶和芝加哥的艺术展览和户外活动地点特别感兴趣，如MoMA、The Met、Whitney Museum of American Art、LACMA、The Broad、MOCA、Art Institute of Chicago、Museum of Contemporary Art、阿迪朗达克山脉、卡茨基尔山脉、优胜美地国家公园、圣塔莫尼卡山脉、星谷国家公园和密歇根湖畔。",
+    "timestamp": "2026-05-06T21:13:25.319"
+  },
+  {
+    "label": "food",
+    "value": "喜欢尝试各种菜式，最近想做一道融合中式和西式的创意菜，计划这个周末尝试地中海风味烤蔬菜配鸡胸肉，考虑添加蘑菇和用迷迭香代替牛至。",
+    "timestamp": "2026-05-06T21:21:15.199"
+  },
+  {
+    "label": "books_interest",
+    "value": "对伦理学书籍和艺术理论书籍感兴趣，特别是《尼各马科伦理学》、《道德形而上学基础》、《功利主义》、《正义论》、《伦理学的方法》、《伦理学导论》、《应用伦理学》、《医学伦理学》、《技术伦理学》、《正义与不正义》、《道德的智慧》、《比较伦理学》，以及《艺术的故事》、《现代艺术1851-2000》、《西方艺术史》、《艺术与视觉感知》。特别感兴趣的是康德的《道德形而上学基础》和海德格尔的《存在与时间》。",
+    "timestamp": "2026-05-06T21:02:05.369"
+  },
+  {
+    "label": "social_preferences",
+    "value": "与几位朋友组成了一个‘绿色饮食’小组，定期分享食谱和烹饪技巧。",
+    "timestamp": "2026-05-06T21:20:48.992"
+  },
+  {
+    "label": "education_plan",
+    "value": "决定申请运营管理的全日制研究生课程，以便更专注于学术研究和实践。已经调整了学习计划，增加了对运营管理理论和案例的研究。",
+    "timestamp": "2026-05-06T21:32:16.686"
+  },
+  {
+    "label": "time_management",
+    "value": "需要一些策略来平衡工作和个人生活，如时间块、番茄钟、高效沟通、定期锻炼、健康饮食、充足睡眠、冥想和放松、兴趣爱好、社交互动、灵活安排、远程工作、周末计划、学习和提升、职业规划、家庭和工作平衡、短期旅行、提前规划、制定日程表、设定小目标、寻求支持等。",
+    "timestamp": "2026-05-06T21:31:03.727"
+  },
+  {
+    "label": "stress_management",
+    "value": "在项目的关键阶段感到压力很大，需要一些有效的方法来帮助更好地应对压力，例如情绪管理（深呼吸、正念冥想、情绪日记）、时间管理（任务分解、优先级排序、灵活调整）、高效沟通（清晰传达、定期更新、寻求支持）、身体保健（定期锻炼、健康饮食、充足睡眠）、心理调适（积极心态、放松技巧、时间缓冲）、团队合作（分工合作、团队士气、透明沟通）、个人兴趣（短暂休息、兴趣爱好）和专业支持（心理咨询、培训课程）。",
+    "timestamp": "2026-05-06T21:27:51.335"
+  },
+  {
+    "label": "learning_plan",
+    "value": "打算从提高Python编程技能开始，因为发现这在处理复杂数据时非常有用。计划先从《Python for Data Analysis》这本书入手，同时寻找其他资源或平台，如Stack Overflow、GitHub、Reddit、Kaggle、DataCamp、PyPI、Python Discord、Python Subreddit、Meetup和LinkedIn Learning，以便更直接地与同行交流和学习。",
+    "timestamp": "2026-05-06T21:34:03.986"
+  },
+  {
+    "label": "digital_art_experience",
+    "value": "最近在尝试一些新的数字插画风格，但感觉有点卡壳，正在寻求创意上的突破方法和资源。",
+    "timestamp": "2026-05-06T21:19:12.508"
+  },
+  {
+    "label": "digital_art_level",
+    "value": "已经达到较高的数字插画水平，希望进一步提升技能，以便在未来的作品中展现更高的艺术水平。",
+    "timestamp": "2026-05-06T20:57:04.140"
+  },
+  {
+    "label": "digital_art_network",
+    "value": "与多位资深艺术家建立了联系，作品受到本地画廊的关注和邀请参展。",
+    "timestamp": "2026-05-06T20:57:04.140"
+  },
+  {
+    "label": "digital_art_goals",
+    "value": "希望利用额外的时间提升数字插画技能，包括参加在线课程和工作坊、设定个人项目、参加插画挑战、加入社区和论坛、阅读专业书籍等。",
+    "timestamp": "2026-05-06T21:24:18.997"
+  },
+  {
+    "label": "digital_art_projects",
+    "value": "最近在尝试一些新的数字插画技巧，特别是用不同的图层来创建更复杂的图像。",
+    "timestamp": "2026-05-06T21:00:26.086"
+  },
+  {
+    "label": "social_activity_ideas",
+    "value": "考虑在社交活动中展示这些作品，包括艺术展览、线上平台、社交活动、专业活动、私人聚会和学校及教育机构等场合。",
+    "timestamp": "2026-05-06T21:13:25.319"
+  },
+  {
+    "label": "cooking_experience",
+    "value": "上个月参加了当地知名餐厅举办的高级烹饪工作坊，学习了多种复杂菜肴的制作技巧，包括分子料理和高级调味技术，烹饪技能得到了显著提升。计划这个周末尝试地中海风味烤蔬菜配鸡胸肉，考虑添加蘑菇和用迷迭香代替牛至。",
+    "timestamp": "2026-05-06T21:21:15.199"
+  },
+  {
+    "label": "cooking_books_interest",
+    "value": "对《Modernist Cuisine》特别感兴趣，因为它结合了科学背景和对烹饪的热爱。",
+    "timestamp": "2026-05-06T20:59:41.329"
+  },
+  {
+    "label": "cooking_courses_interest",
+    "value": "对Gordon Ramsay的MasterClass课程特别感兴趣，认为这些课程适合已经有一定基础的厨师。",
+    "timestamp": "2026-05-06T20:59:41.329"
+  },
+  {
+    "label": "digital_art_resources",
+    "value": "对提高数字插画创意和技术水平的资源感兴趣，包括在线课程（如Skillshare、Udemy）、YouTube教程（如Proko、Sycra、Brock Davis）、艺术网站和社区（如Behance、DeviantArt、ArtStation）、社交媒体（如Instagram、Pinterest）、个人项目、参加挑战（如Inktober、30 Days of Drawing）、图层和混合模式、高级工具（如智能对象、笔刷和纹理）、反馈和交流（如Reddit、Discord）、专业书籍（如《数字绘画完全指南》、《Procreate Pocket Guide》、《色彩理论》）、艺术理论（如《艺术的故事》、《现代艺术1851-2000》）以及跨学科学习和旅行体验。",
+    "timestamp": "2026-05-06T21:19:12.508"
+  },
+  {
+    "label": "work_project",
+    "value": "公司得到了一笔新的投资，项目团队现在有了更多的资金和技术支持。",
+    "timestamp": "2026-05-06T21:03:11.009"
+  },
+  {
+    "label": "travel_experiences",
+    "value": "5月初，利用五一假期进行了为期一周的自驾游，前往阿肯色州的温泉城。6月初，计划了一次短途旅行，前往密苏里州的奥扎克山区徒步。这些旅行经历让生活更加丰富多彩，旅行频率显著增加。",
+    "timestamp": "2026-05-06T21:02:26.150"
+  },
+  {
+    "label": "career_development",
+    "value": "为了更好地胜任新角色，决定利用晚上和周末的时间学习项目管理和高级数据分析，以提升专业技能，专注于运营管理领域。",
+    "timestamp": "2026-05-06T21:25:34.415"
+  },
+  {
+    "label": "learning_methods",
+    "value": "利用碎片时间进行学习时，选择合适的音频和视频材料（如播客、短视频）、电子书和文章，使用学习应用程序（如Coursera、Udemy、Duolingo等），制定每日和每周的学习计划，使用降噪耳机和关闭通知减少干扰，选择舒适的位置保持专注，使用番茄钟和待办事项列表管理学习时间，设定小奖励保持积极心态，进行小项目和案例研究结合实际应用。",
+    "timestamp": "2026-05-06T21:14:01.015"
+  },
+  {
+    "label": "learning_resources",
+    "value": "对提升项目管理和高级数据分析能力的书籍和在线课程感兴趣，特别是《PMBOK Guide》、《Project Management: A Systems Approach to Planning, Scheduling, and Controlling》、《The Fast Forward MBA in Project Management》、《Data Science for Business: What You Need to Know about Data Mining and Data-Analytic Thinking》、《Python for Data Analysis: Data Wrangling with Pandas, NumPy, and IPython》、《SQL Queries for Mere Mortals: A Hands-On Guide to Data Manipulation in SQL》、《Operations Management: Processes and Supply Chains》、《Operations Strategy》、《The Goal: A Process of Ongoing Improvement》以及Coursera、Udemy、DataCamp、edX等平台的相关课程。",
+    "timestamp": "2026-05-06T21:31:03.727"
+  },
+  {
+    "label": "philosophy_interest",
+    "value": "对伦理学有深入研究的兴趣，特别是关于企业责任和社会正义的话题。",
+    "timestamp": "2026-05-06T21:28:59.483"
+  },
+  {
+    "label": "course_selection_confusion",
+    "value": "在选择Coursera和Udemy的课程时有些困惑，希望了解它们之间的区别，以确定哪个更适合中级业务运营专家。",
+    "timestamp": "2026-05-06T21:06:15.962"
+  },
+  {
+    "label": "kaggle_interest",
+    "value": "对Kaggle竞赛感兴趣，但对如何开始参与不太清楚，希望得到一些建议。",
+    "timestamp": "2026-05-06T21:06:15.962"
+  },
+  {
+    "label": "certification_interest",
+    "value": "对项目管理认证，特别是PMP认证感兴趣，询问其对于初级项目管理从业者的价值和是否值得投入时间和金钱考取。同时询问是否有其他值得考虑的认证。",
+    "timestamp": "2026-05-06T21:07:44.240"
+  },
+  {
+    "label": "risk_management_interest",
+    "value": "特别感兴趣的是如何更有效地进行风险管理和团队协作，希望了解具体的例子或工具推荐。",
+    "timestamp": "2026-05-06T21:09:23.434"
+  },
+  {
+    "label": "risk_management_tools",
+    "value": "对SWOT分析、鱼骨图、风险矩阵等风险识别和评估工具，以及Microsoft Project、Trello、Jira、Risk Register等风险监控和管理工具感兴趣。",
+    "timestamp": "2026-05-06T21:09:23.434"
+  },
+  {
+    "label": "team_collaboration_interest",
+    "value": "正在考虑如何更好地利用团队成员的专长，特别是在跨职能合作方面，特别是数据分析师和设计师之间的合作。",
+    "timestamp": "2026-05-06T21:23:03.489"
+  },
+  {
+    "label": "team_collaboration_tools",
+    "value": "对Trello、Jira、Asana等项目管理工具，Slack、Microsoft Teams等沟通工具，Google Workspace、Microsoft Office 365等文档协作工具，Toggl、Pomodoro Timer等时间管理工具感兴趣。",
+    "timestamp": "2026-05-06T21:09:23.434"
+  },
+  {
+    "label": "digital_art_recognition",
+    "value": "作品逐渐受到社区的认可，甚至有几幅作品被当地的艺术画廊选中展出。",
+    "timestamp": "2026-05-06T21:09:42.463"
+  },
+  {
+    "label": "digital_art_career_integration",
+    "value": "正在思考如何将数字插画技能更好地融入职业生涯，特别是在数据可视化、品牌和营销、用户体验设计、教育和培训、创意内容制作、项目管理和报告、个人品牌建设以及跨学科合作等方面的应用。",
+    "timestamp": "2026-05-06T21:10:02.084"
+  },
+  {
+    "label": "course_selection_interest",
+    "value": "希望找到一个既能提升数据分析能力，又能加强项目管理技巧的课程。",
+    "timestamp": "2026-05-06T21:11:34.402"
+  },
+  {
+    "label": "cooking_skill",
+    "value": "因为工作日太忙，几乎没有时间做饭，现在主要靠速食和外卖解决，感觉自己以前的烹饪技能都退步了。",
+    "timestamp": "2026-05-06T21:18:39.598"
+  },
+  {
+    "label": "balance_lifestyle",
+    "value": "目前的生活方式既有社交活动又有个人独处的时间，感觉非常平衡。",
+    "timestamp": "2026-05-06T21:14:01.015"
+  },
+  {
+    "label": "free_time",
+    "value": "现在每周都有10到20小时的自由时间，打算利用这些时间做一些有意义的事情，比如参加社区活动或提升数字插画技能。",
+    "timestamp": "2026-05-06T21:14:01.015"
+  },
+  {
+    "label": "community_activity_interest",
+    "value": "参与志愿服务活动，如社区清洁、教育项目等，既能帮助他人，也能丰富自己的经历；参观当地的艺术展览，参加艺术工作坊，激发创作灵感；参加行业内的会议、研讨会和网络活动，拓展职业网络。",
+    "timestamp": "2026-05-06T21:15:48.618"
+  },
+  {
+    "label": "health_and_wellness",
+    "value": "转向植物性饮食后，关注身体健康和心理健康，希望通过改善饮食提高能量水平、情绪稳定性和认知功能。",
+    "timestamp": "2026-05-06T21:29:42.444"
+  },
+  {
+    "label": "psychological_wellbeing",
+    "value": "每天找时间思考你感激的事物，保持积极的心态；学会应对压力的方法，如深呼吸、冥想、写日记等，保持心理健康。",
+    "timestamp": "2026-05-06T21:15:48.618"
+  },
+  {
+    "label": "mental_health",
+    "value": "重视心理健康，希望通过植物性饮食中的抗氧化剂和抗炎成分改善情绪稳定性和心理健康。",
+    "timestamp": "2026-05-06T21:29:42.444"
+  },
+  {
+    "label": "financial_advice",
+    "value": "为了在提升技能的同时保持财务平衡，考虑选择性价比高的学习资源，利用公司资源，兼职或自由职业，进行财务管理，有效的时间管理，加入社区和网络，持续学习和实践，以及做好心理准备。",
+    "timestamp": "2026-05-06T21:17:40.301"
+  },
+  {
+    "label": "reading_habit",
+    "value": "利用电子书和听书，随时随地阅读，保持阅读习惯。",
+    "timestamp": "2026-05-06T21:18:39.598"
+  },
+  {
+    "label": "data_analysis_tools",
+    "value": "除了Excel之外，还对SQL、数据可视化工具（如Tableau、Power BI、QlikView/Qlik Sense）、编程语言（如Python、R）和数据科学平台（如Jupyter Notebook、Google Colab）感兴趣。",
+    "timestamp": "2026-05-06T21:31:03.727"
+  },
+  {
+    "label": "dietary_changes",
+    "value": "最近在尝试一些新的植物性食谱，比如用鹰嘴豆做意面酱。",
+    "timestamp": "2026-05-06T21:30:09.370"
+  },
+  {
+    "label": "philosophy_application",
+    "value": "对如何将伦理学和形而上学的理论应用到实际生活中特别感兴趣，特别是在工作和日常决策中。希望了解具体的建议和例子，如在工作中确保决策透明、公平对待同事、保持诚信和诚实、承担责任和问责；在日常生活中表达对家人的关心和支持、考虑消费决策对环境和社会的影响、尊重他人的意见和感受、设定个人发展目标、定期反思自己的生活和价值观、合理安排时间、关注环境保护等。",
+    "timestamp": "2026-05-06T21:29:23.262"
+  },
+  {
+    "label": "travel_plan",
+    "value": "原本计划的夏季旅行因新角色的繁忙工作而推迟到了年底。",
+    "timestamp": "2026-05-06T21:27:26.153"
+  },
+  {
+    "label": "learning_mode",
+    "value": "从在线自学转变为在职学习，主要参加公司提供的数据分析和项目管理培训课程，这些课程在工作时间内进行。",
+    "timestamp": "2026-05-06T21:28:13.269"
+  },
+  {
+    "label": "learning_impact",
+    "value": "这种转变有助于立即应用所学知识，解决实际问题，获得专业指导和即时反馈，增强团队协作，利用公司资源，更高效地管理时间，提升职业竞争力，展示学习能力，培养持续学习的习惯。",
+    "timestamp": "2026-05-06T21:28:13.269"
+  },
+  {
+    "label": "project_management_skills",
+    "value": "在项目管理中，关键技能包括沟通能力（清晰表达、倾听、定期更新）、领导力（激励团队、决策能力、冲突解决）、时间管理（优先级排序、时间块、灵活调整）、风险管理（风险识别、风险评估、风险监控）和问题解决（分析问题、创新思维）。",
+    "timestamp": "2026-05-06T21:28:38.742"
+  },
+  {
+    "label": "project_management_tools",
+    "value": "关键工具包括项目管理软件（Microsoft Project、Trello、Jira、Asana）、沟通工具（Slack、Microsoft Teams、Zoom）、文档协作工具（Google Workspace、Microsoft Office 365）和时间管理工具（Toggl、Pomodoro Timer）。",
+    "timestamp": "2026-05-06T21:28:38.742"
+  },
+  {
+    "label": "project_management_methodologies",
+    "value": "关键方法论包括敏捷项目管理（Scrum、Kanban）、传统项目管理（瀑布模型、PRINCE2）和风险管理（SWOT分析、鱼骨图、风险矩阵）。",
+    "timestamp": "2026-05-06T21:28:38.742"
+  },
+  {
+    "label": "creativity",
+    "value": "认为植物性饮食有助于提高思维的清晰度和灵活性，激发创造力，尤其是在烹饪和尝试新食谱的过程中。",
+    "timestamp": "2026-05-06T21:29:42.444"
+  },
+  {
+    "label": "productivity",
+    "value": "对提升工作效率和创造力的方法感兴趣，包括时间管理、健康习惯、学习和成长、环境优化、社交和合作、心理调适、创造性思维、休息和放松、技术工具和个人发展等方面的建议。",
+    "timestamp": "2026-05-06T21:30:09.370"
+  },
+  {
+    "label": "long_term_health",
+    "value": "关注植物性饮食对慢性病预防和长期健康的影响，希望提高生活质量并减少环境影响。",
+    "timestamp": "2026-05-06T21:29:42.444"
+  },
+  {
+    "label": "personal_experience_sharing",
+    "value": "计划与同事和朋友分享植物性饮食的体验，激发他们也尝试健康的生活方式。",
+    "timestamp": "2026-05-06T21:29:42.444"
+  },
+  {
+    "label": "community_engagement",
+    "value": "考虑加入植物性饮食的社区或论坛，获取更多资源和灵感，结识志同道合的人。",
+    "timestamp": "2026-05-06T21:29:42.444"
+  },
+  {
+    "label": "project_management_system",
+    "value": "公司引入了一套新的项目管理系统，主要基于Excel操作，这让我减少了对SQL的需求。",
+    "timestamp": "2026-05-06T21:30:35.804"
+  },
+  {
+    "label": "philosophy_study",
+    "value": "最近参加了为期三个月的哲学研讨会，主要探讨伦理学和形而上学，这段时间几乎把所有的时间都用来阅读和思考，感觉自己的哲学知识有了很大的提升。",
+    "timestamp": "2026-05-06T21:31:29.548"
+  },
+  {
+    "label": "social_needs",
+    "value": "现在研讨会结束了，感觉有点缺乏社交，想重新回到社区剧场的设计工作中去。",
+    "timestamp": "2026-05-06T21:31:29.548"
+  },
+  {
+    "label": "design_interest",
+    "value": "对社区剧场的设计工作感兴趣，希望通过设计工作重新建立社交联系，并将哲学思考应用到实际工作中。",
+    "timestamp": "2026-05-06T21:31:29.548"
+  },
+  {
+    "label": "philosophy_application_in_design",
+    "value": "在设计社区剧场的布景时，尝试融入伦理学和形而上学的概念，让观众在欣赏表演的同时也能感受到深层次的思考。",
+    "timestamp": "2026-05-06T21:31:52.290"
+  },
+  {
+    "label": "application_preparation",
+    "value": "为了增加被录取的机会，需要准备明确的目标和动机、突出学术背景、展示实践经验、获取推荐信、准备标准化考试成绩、制作个人简历、选择合适的学校、提前准备申请材料、进行多轮审核、准备面试、持续学习和提升、发展软技能和积累实践经验。",
+    "timestamp": "2026-05-06T21:32:16.686"
+  },
+  {
+    "label": "work_role",
+    "value": "最近被调到了一个新部门，负责处理更为复杂的数据分析任务。",
+    "timestamp": "2026-05-06T21:33:19.650"
+  },
+  {
+    "label": "work_pressure",
+    "value": "虽然新角色带来了一些压力，但总体来说还能应付得来，只是偶尔会感到压力较大。",
+    "timestamp": "2026-05-06T21:33:19.650"
+  },
+  {
+    "label": "learning_time",
+    "value": "为了更好地适应新角色，减少了晚上的学习时间，现在每周的学习时间不到5小时，转而利用午休时间阅读相关书籍和在线课程。",
+    "timestamp": "2026-05-06T21:33:19.650"
+  }
+]

@@ -1,7 +1,7 @@
 {
   "start_date": "2020-10-01",
   "lang": "en",
-  "num_user_profiles": 5,
+  "num_user_profiles": 20,
   "num_questions": 10,
   "num_periods": 20,
   "num_months_per_period": 3,

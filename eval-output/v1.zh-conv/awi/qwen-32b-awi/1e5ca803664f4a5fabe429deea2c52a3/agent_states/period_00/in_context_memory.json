@@ -1,0 +1,57 @@
+[
+  {
+    "label": "food_plan",
+    "value": "正在为餐厅设计新的季节性菜单，预算每月1000到3000美元，团队有6到15人",
+    "timestamp": "2026-05-06T19:57:30.628"
+  },
+  {
+    "label": "activity_preferences",
+    "value": "每季度都会参与社区剧院的幕后制作",
+    "timestamp": "2026-05-06T19:57:51.474"
+  },
+  {
+    "label": "book_club",
+    "value": "书俱乐部有6到15位成员，大多数是36到55岁的中年人，正在寻找下个月的经典文学作品",
+    "timestamp": "2026-05-06T19:58:07.566"
+  },
+  {
+    "label": "garden_size",
+    "value": "10到50平方米的菜园",
+    "timestamp": "2026-05-06T19:58:24.688"
+  },
+  {
+    "label": "cooking_preferences",
+    "value": "喜欢做现代创意菜",
+    "timestamp": "2026-05-06T19:58:24.688"
+  },
+  {
+    "label": "work_stress",
+    "value": "每周有3到4天的工作压力较大",
+    "timestamp": "2026-05-06T19:58:41.362"
+  },
+  {
+    "label": "family_support",
+    "value": "家里人会给我一些帮助",
+    "timestamp": "2026-05-06T19:58:41.362"
+  },
+  {
+    "label": "work_life_balance",
+    "value": "正在寻找方法更好地平衡工作和生活",
+    "timestamp": "2026-05-06T19:58:41.362"
+  },
+  {
+    "label": "volunteer_work",
+    "value": "每次志愿服务3到5小时，主要负责管理和协调工作",
+    "timestamp": "2026-05-06T19:59:03.267"
+  },
+  {
+    "label": "professional_details",
+    "value": "在公司内部推动环保措施，有一定影响力，公司支持可持续发展",
+    "timestamp": "2026-05-06T19:59:22.201"
+  },
+  {
+    "label": "travel_plan",
+    "value": "计划周末进行一次500到1000美元的旅行，对历史文化感兴趣",
+    "timestamp": "2026-05-06T19:59:40.084"
+  }
+]

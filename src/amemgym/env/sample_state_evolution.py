@@ -115,20 +115,20 @@ def sample_state_updates(
             if state_var not in state_schema:
                 error_info = {
                     "response": json.dumps(update_info, indent=2, ensure_ascii=False),
-                    "info": f"Invalid state variable '{state_var}' in updates"
+                    "info": f"Invalid state variable '{state_var}' in updates. Valid state variables: {list(state_schema.keys())}"
                 }
-            if new_value not in state_schema[state_var]:
+            elif new_value not in state_schema[state_var]:
                 error_info = {
                     "response": json.dumps(update_info, indent=2, ensure_ascii=False),
                     "info": f"Invalid value '{new_value}' for state variable '{state_var}'. Valid choices: {state_schema[state_var]}"
                 }
-            if latest_state[state_var] == new_value:
+            elif latest_state[state_var] == new_value:
                 error_info = {
                     "response": json.dumps(update_info, indent=2, ensure_ascii=False),
                     "info": f"State variable '{state_var}' is not actually changing from '{new_value}'"
                 }
         if error_info:
-            update_info = sample_state_updates(
+            return sample_state_updates(
                 llm_config, start_date, user_profile, num_months, current_date, end_date,
                 num_changes_per_period, max_changes_per_state,
                 state_schema, latest_state, prior_updates, update_cnts,

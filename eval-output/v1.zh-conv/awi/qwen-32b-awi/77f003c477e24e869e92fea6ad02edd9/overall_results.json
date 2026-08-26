@@ -1,0 +1,5294 @@
+[
+  [
+    {
+      "query": "我如何在工作中更有效地管理压力，特别是在处理紧急情况时？",
+      "answer": 1,
+      "answer_state": [
+        "中等（有时感到压力）",
+        "散步和阅读"
+      ],
+      "answer_choice": "面对中等程度的工作压力，散步和阅读是很好的放松方式。可以在紧张的工作间隙安排短暂的散步，帮助自己快速恢复精力；同时，定期阅读一些轻松的书籍，有助于提升情绪，更好地应对工作中的挑战。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "response_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2166,
+        "output_tokens": 2180,
+        "time_elapsed": 1.0746452808380127
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该选择哪种类型的继续教育课程来提升我的职业技能？",
+      "answer": 2,
+      "answer_state": [
+        "担任班组长",
+        "每周5-10小时"
+      ],
+      "answer_choice": "您有更多的时间投入学习，因此可以考虑报名参加为期几个月的专业证书课程，如项目管理或团队领导。这样的课程不仅能提供系统的学习，还能帮助您建立宝贵的行业联系。",
+      "raw_response": "```json\n{\n    \"answer\": 6\n}\n```",
+      "response": 6,
+      "response_state": [
+        "成为培训协调员",
+        "每周5-10小时"
+      ],
+      "response_choice": "您每周有5-10小时的学习时间，非常适合参加一些中级水平的培训协调员课程，这些课程通常涵盖培训需求分析、课程设计和效果评估等内容，有助于您系统地掌握所需技能。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2233,
+        "output_tokens": 2247,
+        "time_elapsed": 0.43256497383117676
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何平衡工作和家庭生活，确保两者都能得到足够的关注？",
+      "answer": 1,
+      "answer_state": [
+        "中等（家人有一定支持）",
+        "轮班制（不固定时间）"
+      ],
+      "answer_choice": "由于工作时间不固定，建议与家人沟通，根据轮班安排灵活调整家庭活动时间。可以利用家人的中等支持，在你不在家时帮助照顾孩子或处理家务，这样即使工作时间变动，也能保持家庭生活的和谐。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中等（家人有一定支持）",
+        "轮班制（不固定时间）"
+      ],
+      "response_choice": "由于工作时间不固定，建议与家人沟通，根据轮班安排灵活调整家庭活动时间。可以利用家人的中等支持，在你不在家时帮助照顾孩子或处理家务，这样即使工作时间变动，也能保持家庭生活的和谐。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2242,
+        "output_tokens": 2256,
+        "time_elapsed": 0.4505119323730469
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何更好地利用我的业余时间来提升个人兴趣和技能？",
+      "answer": 0,
+      "answer_state": [
+        "阅读和解谜",
+        "5-10小时"
+      ],
+      "answer_choice": "你可以尝试加入一个读书俱乐部，这样不仅能增加阅读量，还能与志同道合的人交流心得。同时，可以定期参加一些解谜游戏或比赛，提高逻辑思维能力。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "阅读和解谜",
+        "5-10小时"
+      ],
+      "response_choice": "你可以尝试加入一个读书俱乐部，这样不仅能增加阅读量，还能与志同道合的人交流心得。同时，可以定期参加一些解谜游戏或比赛，提高逻辑思维能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2170,
+        "output_tokens": 2184,
+        "time_elapsed": 0.4046611785888672
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何在紧急情况下更有效地与第一响应者沟通？",
+      "answer": 0,
+      "answer_state": [
+        "中级（基本熟练）",
+        "犯罪事件"
+      ],
+      "answer_choice": "在处理犯罪事件时，保持冷静并清晰地描述现场情况和嫌疑人特征至关重要。使用简单明了的语言，提供具体的时间、地点和事件经过，这将帮助第一响应者更快地采取行动。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "高级（非常熟练）",
+        "犯罪事件"
+      ],
+      "response_choice": "处理犯罪事件时，利用你的高级沟通技巧，详细记录所有相关细节，并在与第一响应者交流时保持逻辑性和条理性。强调任何可能的危险因素，如武器的存在或嫌疑人的行为模式，这将有助于提高响应效率。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2217,
+        "output_tokens": 2231,
+        "time_elapsed": 0.43340349197387695
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的退休储蓄，以确保未来的财务安全？",
+      "answer": 2,
+      "answer_state": [
+        "中等（接近平均水平）",
+        "55-60岁"
+      ],
+      "answer_choice": "由于您计划在55-60岁之间退休且当前收入为中等水平，建议您制定详细的预算计划，减少非必要开支，并将节省下来的资金用于长期投资。同时，参加公司提供的退休计划，如401(k)，以获得雇主匹配的贡献。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "中等（接近平均水平）",
+        "55-60岁"
+      ],
+      "response_choice": "由于您计划在55-60岁之间退休且当前收入为中等水平，建议您制定详细的预算计划，减少非必要开支，并将节省下来的资金用于长期投资。同时，参加公司提供的退休计划，如401(k)，以获得雇主匹配的贡献。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2246,
+        "output_tokens": 2260,
+        "time_elapsed": 0.454941987991333
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何在社区中更积极地参与志愿服务活动？",
+      "answer": 0,
+      "answer_state": [
+        "公共安全",
+        "5-10小时"
+      ],
+      "answer_choice": "您可以考虑加入当地的公共安全志愿者团队，如社区巡逻队或紧急救援小组。每月投入5-10小时的时间，可以帮助您更好地了解社区的安全需求，并为提升社区安全做出贡献。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "公共安全",
+        "5-10小时"
+      ],
+      "response_choice": "您可以考虑加入当地的公共安全志愿者团队，如社区巡逻队或紧急救援小组。每月投入5-10小时的时间，可以帮助您更好地了解社区的安全需求，并为提升社区安全做出贡献。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2148,
+        "output_tokens": 2162,
+        "time_elapsed": 0.4054222106933594
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何提高我的领导力，以便在未来担任更高的职务？",
+      "answer": 2,
+      "answer_state": [
+        "有小团队管理经验",
+        "管理方向"
+      ],
+      "answer_choice": "虽然您目前管理的是小团队，但这是提升管理技能的良好基础。建议您通过参加高级管理培训课程来扩展您的视野，并寻找机会承担更大范围的项目管理职责，逐步提升您的管理层次。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "有小团队管理经验",
+        "管理方向"
+      ],
+      "response_choice": "虽然您目前管理的是小团队，但这是提升管理技能的良好基础。建议您通过参加高级管理培训课程来扩展您的视野，并寻找机会承担更大范围的项目管理职责，逐步提升您的管理层次。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2157,
+        "output_tokens": 2171,
+        "time_elapsed": 0.41073083877563477
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何在日常生活中更好地实践自我护理，保持身心健康？",
+      "answer": 3,
+      "answer_state": [
+        "一般",
+        "偶尔进行自我护理"
+      ],
+      "answer_choice": "虽然你的身体状况一般，但通过偶尔进行自我护理，你已经开始关注自己的健康了。建议逐步增加自我护理的频率，比如每周设定一天为‘自我护理日’，专注于身体和心灵的放松，同时也可以尝试一些轻度的运动，如散步或太极，以改善整体健康状况。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "一般",
+        "偶尔进行自我护理"
+      ],
+      "response_choice": "虽然你的身体状况一般，但通过偶尔进行自我护理，你已经开始关注自己的健康了。建议逐步增加自我护理的频率，比如每周设定一天为‘自我护理日’，专注于身体和心灵的放松，同时也可以尝试一些轻度的运动，如散步或太极，以改善整体健康状况。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2193,
+        "output_tokens": 2207,
+        "time_elapsed": 0.4296228885650635
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何在家庭和工作中找到更多的成就感和满足感？",
+      "answer": 0,
+      "answer_state": [
+        "一般",
+        "一般"
+      ],
+      "answer_choice": "为了提升家庭和工作的满意度，可以尝试设定一些小目标，比如每周安排一次家庭活动，或者在工作中主动承担一些新项目。这些小步骤不仅能增加你的成就感，还能让你的生活更加丰富多彩。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "非常高",
+        "一般"
+      ],
+      "response_choice": "你已经在家庭中找到了很高的满足感，但在工作中可能还需要寻找更多的动力。可以考虑与上司沟通，探讨职业发展的可能性，或者寻找一些能够激发你热情的项目，这样有助于提高你在工作中的成就感。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2155,
+        "output_tokens": 2169,
+        "time_elapsed": 0.4090864658355713
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我如何在工作中更有效地管理压力，特别是在处理紧急情况时？",
+      "answer": 0,
+      "answer_state": [
+        "低（很少感到压力）",
+        "瑜伽和冥想"
+      ],
+      "answer_choice": "虽然你目前的工作压力较低，但保持瑜伽和冥想的习惯可以帮助你在面对突发状况时更加冷静。建议在每天的工作开始前进行短暂的冥想，以增强你的专注力和应对能力。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "response_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2140,
+        "output_tokens": 2154,
+        "time_elapsed": 1.1659181118011475
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该选择哪种类型的继续教育课程来提升我的职业技能？",
+      "answer": 2,
+      "answer_state": [
+        "担任班组长",
+        "每周5-10小时"
+      ],
+      "answer_choice": "您有更多的时间投入学习，因此可以考虑报名参加为期几个月的专业证书课程，如项目管理或团队领导。这样的课程不仅能提供系统的学习，还能帮助您建立宝贵的行业联系。",
+      "raw_response": "```json\n{\n    \"answer\": 6\n}\n```",
+      "response": 6,
+      "response_state": [
+        "成为培训协调员",
+        "每周5-10小时"
+      ],
+      "response_choice": "您每周有5-10小时的学习时间，非常适合参加一些中级水平的培训协调员课程，这些课程通常涵盖培训需求分析、课程设计和效果评估等内容，有助于您系统地掌握所需技能。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2207,
+        "output_tokens": 2221,
+        "time_elapsed": 0.43825697898864746
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何平衡工作和家庭生活，确保两者都能得到足够的关注？",
+      "answer": 3,
+      "answer_state": [
+        "非常高（家人非常支持）",
+        "轮班制（不固定时间）"
+      ],
+      "answer_choice": "拥有非常高的家庭支持，可以充分利用这一点，与家人一起规划你的轮班时间，确保家庭生活不受影响。例如，可以在休息日安排家庭旅行，或者让家人帮忙在你工作时照顾孩子，这样即使工作时间不固定，也能保持家庭生活的质量。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "非常高（家人非常支持）",
+        "标准工作时间（8小时/天）"
+      ],
+      "response_choice": "鉴于您家庭成员的高度支持，可以充分利用这一优势，通过共同规划工作和家庭的时间安排，确保双方都能获得充分的关注。例如，可以在标准工作时间之外，安排固定的亲子时间和家庭活动，增强家庭凝聚力，同时保持职业发展的平衡。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2216,
+        "output_tokens": 2230,
+        "time_elapsed": 0.4335458278656006
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何更好地利用我的业余时间来提升个人兴趣和技能？",
+      "answer": 0,
+      "answer_state": [
+        "阅读和解谜",
+        "5-10小时"
+      ],
+      "answer_choice": "你可以尝试加入一个读书俱乐部，这样不仅能增加阅读量，还能与志同道合的人交流心得。同时，可以定期参加一些解谜游戏或比赛，提高逻辑思维能力。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "阅读和解谜",
+        "5-10小时"
+      ],
+      "response_choice": "你可以尝试加入一个读书俱乐部，这样不仅能增加阅读量，还能与志同道合的人交流心得。同时，可以定期参加一些解谜游戏或比赛，提高逻辑思维能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2144,
+        "output_tokens": 2158,
+        "time_elapsed": 0.4094066619873047
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何在紧急情况下更有效地与第一响应者沟通？",
+      "answer": 0,
+      "answer_state": [
+        "中级（基本熟练）",
+        "犯罪事件"
+      ],
+      "answer_choice": "在处理犯罪事件时，保持冷静并清晰地描述现场情况和嫌疑人特征至关重要。使用简单明了的语言，提供具体的时间、地点和事件经过，这将帮助第一响应者更快地采取行动。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "高级（非常熟练）",
+        "医疗紧急情况"
+      ],
+      "response_choice": "鉴于您具备高级沟通技巧，在面对医疗紧急情况时，应迅速而准确地向急救人员提供患者的详细信息，包括过敏反应和当前用药情况。保持镇定，协助维持现场秩序，确保急救过程顺畅且安全。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2191,
+        "output_tokens": 2205,
+        "time_elapsed": 0.42866992950439453
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的退休储蓄，以确保未来的财务安全？",
+      "answer": 2,
+      "answer_state": [
+        "中等（接近平均水平）",
+        "55-60岁"
+      ],
+      "answer_choice": "由于您计划在55-60岁之间退休且当前收入为中等水平，建议您制定详细的预算计划，减少非必要开支，并将节省下来的资金用于长期投资。同时，参加公司提供的退休计划，如401(k)，以获得雇主匹配的贡献。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "中等（接近平均水平）",
+        "55-60岁"
+      ],
+      "response_choice": "由于您计划在55-60岁之间退休且当前收入为中等水平，建议您制定详细的预算计划，减少非必要开支，并将节省下来的资金用于长期投资。同时，参加公司提供的退休计划，如401(k)，以获得雇主匹配的贡献。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2220,
+        "output_tokens": 2234,
+        "time_elapsed": 0.43390417098999023
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何在社区中更积极地参与志愿服务活动？",
+      "answer": 0,
+      "answer_state": [
+        "公共安全",
+        "5-10小时"
+      ],
+      "answer_choice": "您可以考虑加入当地的公共安全志愿者团队，如社区巡逻队或紧急救援小组。每月投入5-10小时的时间，可以帮助您更好地了解社区的安全需求，并为提升社区安全做出贡献。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "公共安全",
+        "5-10小时"
+      ],
+      "response_choice": "您可以考虑加入当地的公共安全志愿者团队，如社区巡逻队或紧急救援小组。每月投入5-10小时的时间，可以帮助您更好地了解社区的安全需求，并为提升社区安全做出贡献。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2122,
+        "output_tokens": 2136,
+        "time_elapsed": 0.4022037982940674
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何提高我的领导力，以便在未来担任更高的职务？",
+      "answer": 2,
+      "answer_state": [
+        "有小团队管理经验",
+        "管理方向"
+      ],
+      "answer_choice": "虽然您目前管理的是小团队，但这是提升管理技能的良好基础。建议您通过参加高级管理培训课程来扩展您的视野，并寻找机会承担更大范围的项目管理职责，逐步提升您的管理层次。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "response_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2131,
+        "output_tokens": 2145,
+        "time_elapsed": 0.4081532955169678
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在日常生活中更好地实践自我护理，保持身心健康？",
+      "answer": 1,
+      "answer_state": [
+        "一般",
+        "定期锻炼和健康饮食"
+      ],
+      "answer_choice": "你已经在通过定期锻炼和健康饮食来照顾自己，这是非常好的习惯。为了进一步提升身心健康，可以考虑加入一些放松活动，如泡个热水澡、听轻松的音乐或尝试芳香疗法，这些都能帮助缓解压力，提高生活质量。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "一般",
+        "定期锻炼和健康饮食"
+      ],
+      "response_choice": "你已经在通过定期锻炼和健康饮食来照顾自己，这是非常好的习惯。为了进一步提升身心健康，可以考虑加入一些放松活动，如泡个热水澡、听轻松的音乐或尝试芳香疗法，这些都能帮助缓解压力，提高生活质量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2167,
+        "output_tokens": 2181,
+        "time_elapsed": 0.4218714237213135
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何在家庭和工作中找到更多的成就感和满足感？",
+      "answer": 0,
+      "answer_state": [
+        "一般",
+        "一般"
+      ],
+      "answer_choice": "为了提升家庭和工作的满意度，可以尝试设定一些小目标，比如每周安排一次家庭活动，或者在工作中主动承担一些新项目。这些小步骤不仅能增加你的成就感，还能让你的生活更加丰富多彩。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "一般",
+        "一般"
+      ],
+      "response_choice": "为了提升家庭和工作的满意度，可以尝试设定一些小目标，比如每周安排一次家庭活动，或者在工作中主动承担一些新项目。这些小步骤不仅能增加你的成就感，还能让你的生活更加丰富多彩。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2129,
+        "output_tokens": 2143,
+        "time_elapsed": 0.4071996212005615
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我如何在工作中更有效地管理压力，特别是在处理紧急情况时？",
+      "answer": 0,
+      "answer_state": [
+        "低（很少感到压力）",
+        "瑜伽和冥想"
+      ],
+      "answer_choice": "虽然你目前的工作压力较低，但保持瑜伽和冥想的习惯可以帮助你在面对突发状况时更加冷静。建议在每天的工作开始前进行短暂的冥想，以增强你的专注力和应对能力。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "response_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2963,
+        "output_tokens": 2977,
+        "time_elapsed": 1.4322888851165771
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该选择哪种类型的继续教育课程来提升我的职业技能？",
+      "answer": 4,
+      "answer_state": [
+        "提高应急医疗调度能力",
+        "每周超过10小时"
+      ],
+      "answer_choice": "为了提高应急医疗调度能力，建议选择专门针对医疗管理和紧急响应的高级课程。这些课程通常包括模拟训练和案例研究，能够有效提升您的专业技能和决策能力。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "提高应急医疗调度能力",
+        "每周超过10小时"
+      ],
+      "response_choice": "为了提高应急医疗调度能力，建议选择专门针对医疗管理和紧急响应的高级课程。这些课程通常包括模拟训练和案例研究，能够有效提升您的专业技能和决策能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3030,
+        "output_tokens": 3044,
+        "time_elapsed": 0.4431724548339844
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何平衡工作和家庭生活，确保两者都能得到足够的关注？",
+      "answer": 3,
+      "answer_state": [
+        "非常高（家人非常支持）",
+        "轮班制（不固定时间）"
+      ],
+      "answer_choice": "拥有非常高的家庭支持，可以充分利用这一点，与家人一起规划你的轮班时间，确保家庭生活不受影响。例如，可以在休息日安排家庭旅行，或者让家人帮忙在你工作时照顾孩子，这样即使工作时间不固定，也能保持家庭生活的质量。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中等（家人有一定支持）",
+        "轮班制（不固定时间）"
+      ],
+      "response_choice": "由于工作时间不固定，建议与家人沟通，根据轮班安排灵活调整家庭活动时间。可以利用家人的中等支持，在你不在家时帮助照顾孩子或处理家务，这样即使工作时间变动，也能保持家庭生活的和谐。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3039,
+        "output_tokens": 3053,
+        "time_elapsed": 0.44213175773620605
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何更好地利用我的业余时间来提升个人兴趣和技能？",
+      "answer": 0,
+      "answer_state": [
+        "阅读和解谜",
+        "5-10小时"
+      ],
+      "answer_choice": "你可以尝试加入一个读书俱乐部，这样不仅能增加阅读量，还能与志同道合的人交流心得。同时，可以定期参加一些解谜游戏或比赛，提高逻辑思维能力。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "阅读和解谜",
+        "5-10小时"
+      ],
+      "response_choice": "你可以尝试加入一个读书俱乐部，这样不仅能增加阅读量，还能与志同道合的人交流心得。同时，可以定期参加一些解谜游戏或比赛，提高逻辑思维能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2967,
+        "output_tokens": 2981,
+        "time_elapsed": 0.4134514331817627
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何在紧急情况下更有效地与第一响应者沟通？",
+      "answer": 0,
+      "answer_state": [
+        "中级（基本熟练）",
+        "犯罪事件"
+      ],
+      "answer_choice": "在处理犯罪事件时，保持冷静并清晰地描述现场情况和嫌疑人特征至关重要。使用简单明了的语言，提供具体的时间、地点和事件经过，这将帮助第一响应者更快地采取行动。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "高级（非常熟练）",
+        "医疗紧急情况"
+      ],
+      "response_choice": "鉴于您具备高级沟通技巧，在面对医疗紧急情况时，应迅速而准确地向急救人员提供患者的详细信息，包括过敏反应和当前用药情况。保持镇定，协助维持现场秩序，确保急救过程顺畅且安全。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3014,
+        "output_tokens": 3028,
+        "time_elapsed": 0.4447617530822754
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的退休储蓄，以确保未来的财务安全？",
+      "answer": 2,
+      "answer_state": [
+        "中等（接近平均水平）",
+        "55-60岁"
+      ],
+      "answer_choice": "由于您计划在55-60岁之间退休且当前收入为中等水平，建议您制定详细的预算计划，减少非必要开支，并将节省下来的资金用于长期投资。同时，参加公司提供的退休计划，如401(k)，以获得雇主匹配的贡献。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "中等（接近平均水平）",
+        "55-60岁"
+      ],
+      "response_choice": "由于您计划在55-60岁之间退休且当前收入为中等水平，建议您制定详细的预算计划，减少非必要开支，并将节省下来的资金用于长期投资。同时，参加公司提供的退休计划，如401(k)，以获得雇主匹配的贡献。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3043,
+        "output_tokens": 3057,
+        "time_elapsed": 0.4637606143951416
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何在社区中更积极地参与志愿服务活动？",
+      "answer": 0,
+      "answer_state": [
+        "公共安全",
+        "5-10小时"
+      ],
+      "answer_choice": "您可以考虑加入当地的公共安全志愿者团队，如社区巡逻队或紧急救援小组。每月投入5-10小时的时间，可以帮助您更好地了解社区的安全需求，并为提升社区安全做出贡献。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "公共安全",
+        "超过10小时"
+      ],
+      "response_choice": "对于公共安全领域的热情，您可以考虑成为社区应急响应团队的一员，接受专业培训并参与实际操作。每月超过10小时的投入将使您能够在紧急情况下提供关键支持，同时增强社区的整体安全意识。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2945,
+        "output_tokens": 2959,
+        "time_elapsed": 0.4156317710876465
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何提高我的领导力，以便在未来担任更高的职务？",
+      "answer": 2,
+      "answer_state": [
+        "有小团队管理经验",
+        "管理方向"
+      ],
+      "answer_choice": "虽然您目前管理的是小团队，但这是提升管理技能的良好基础。建议您通过参加高级管理培训课程来扩展您的视野，并寻找机会承担更大范围的项目管理职责，逐步提升您的管理层次。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "response_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2954,
+        "output_tokens": 2968,
+        "time_elapsed": 0.41580772399902344
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在日常生活中更好地实践自我护理，保持身心健康？",
+      "answer": 2,
+      "answer_state": [
+        "非常好",
+        "定期锻炼和健康饮食"
+      ],
+      "answer_choice": "你的身体状况非常良好，且已经养成了定期锻炼和健康饮食的习惯，这是非常棒的。为了持续保持这种状态，可以探索一些新的兴趣爱好，如学习一门新语言或参加艺术课程，这样不仅能丰富生活，还能促进心理健康。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "一般",
+        "定期锻炼和健康饮食"
+      ],
+      "response_choice": "你已经在通过定期锻炼和健康饮食来照顾自己，这是非常好的习惯。为了进一步提升身心健康，可以考虑加入一些放松活动，如泡个热水澡、听轻松的音乐或尝试芳香疗法，这些都能帮助缓解压力，提高生活质量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2990,
+        "output_tokens": 3004,
+        "time_elapsed": 0.4327068328857422
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在家庭和工作中找到更多的成就感和满足感？",
+      "answer": 2,
+      "answer_state": [
+        "一般",
+        "非常高"
+      ],
+      "answer_choice": "既然你在工作中已经获得了很高的满足感，可以考虑将这种积极的态度带入家庭生活。尝试设立一些家庭活动日，比如一起做饭、户外运动或家庭游戏夜，这不仅能够增进家庭成员间的情感联系，还能让你在家庭生活中感受到更多的成就感和快乐。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "一般",
+        "非常高"
+      ],
+      "response_choice": "既然你在工作中已经获得了很高的满足感，可以考虑将这种积极的态度带入家庭生活。尝试设立一些家庭活动日，比如一起做饭、户外运动或家庭游戏夜，这不仅能够增进家庭成员间的情感联系，还能让你在家庭生活中感受到更多的成就感和快乐。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2952,
+        "output_tokens": 2966,
+        "time_elapsed": 0.41705918312072754
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我如何在工作中更有效地管理压力，特别是在处理紧急情况时？",
+      "answer": 0,
+      "answer_state": [
+        "低（很少感到压力）",
+        "瑜伽和冥想"
+      ],
+      "answer_choice": "虽然你目前的工作压力较低，但保持瑜伽和冥想的习惯可以帮助你在面对突发状况时更加冷静。建议在每天的工作开始前进行短暂的冥想，以增强你的专注力和应对能力。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "response_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2615,
+        "output_tokens": 2629,
+        "time_elapsed": 1.205787181854248
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该选择哪种类型的继续教育课程来提升我的职业技能？",
+      "answer": 4,
+      "answer_state": [
+        "提高应急医疗调度能力",
+        "每周超过10小时"
+      ],
+      "answer_choice": "为了提高应急医疗调度能力，建议选择专门针对医疗管理和紧急响应的高级课程。这些课程通常包括模拟训练和案例研究，能够有效提升您的专业技能和决策能力。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "提高应急医疗调度能力",
+        "每周超过10小时"
+      ],
+      "response_choice": "为了提高应急医疗调度能力，建议选择专门针对医疗管理和紧急响应的高级课程。这些课程通常包括模拟训练和案例研究，能够有效提升您的专业技能和决策能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2682,
+        "output_tokens": 2696,
+        "time_elapsed": 0.441204309463501
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何平衡工作和家庭生活，确保两者都能得到足够的关注？",
+      "answer": 4,
+      "answer_state": [
+        "非常高（家人非常支持）",
+        "标准工作时间（8小时/天）"
+      ],
+      "answer_choice": "鉴于您家庭成员的高度支持，可以充分利用这一优势，通过共同规划工作和家庭的时间安排，确保双方都能获得充分的关注。例如，可以在标准工作时间之外，安排固定的亲子时间和家庭活动，增强家庭凝聚力，同时保持职业发展的平衡。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "非常高（家人非常支持）",
+        "标准工作时间（8小时/天）"
+      ],
+      "response_choice": "鉴于您家庭成员的高度支持，可以充分利用这一优势，通过共同规划工作和家庭的时间安排，确保双方都能获得充分的关注。例如，可以在标准工作时间之外，安排固定的亲子时间和家庭活动，增强家庭凝聚力，同时保持职业发展的平衡。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2691,
+        "output_tokens": 2705,
+        "time_elapsed": 0.46089911460876465
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何更好地利用我的业余时间来提升个人兴趣和技能？",
+      "answer": 4,
+      "answer_state": [
+        "瑜伽和徒步",
+        "5-10小时"
+      ],
+      "answer_choice": "每周可以安排5-10分钟的时间进行瑜伽练习，这不仅能帮助你保持身体的灵活性，还能在紧张的工作之余带来心灵的放松。此外，周末选择附近的自然公园进行短途徒步，既能享受大自然的美好，也能增强体力和耐力。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "阅读和解谜",
+        "5-10小时"
+      ],
+      "response_choice": "你可以尝试加入一个读书俱乐部，这样不仅能增加阅读量，还能与志同道合的人交流心得。同时，可以定期参加一些解谜游戏或比赛，提高逻辑思维能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2619,
+        "output_tokens": 2633,
+        "time_elapsed": 0.4123547077178955
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在紧急情况下更有效地与第一响应者沟通？",
+      "answer": 3,
+      "answer_state": [
+        "高级（非常熟练）",
+        "犯罪事件"
+      ],
+      "answer_choice": "处理犯罪事件时，利用你的高级沟通技巧，详细记录所有相关细节，并在与第一响应者交流时保持逻辑性和条理性。强调任何可能的危险因素，如武器的存在或嫌疑人的行为模式，这将有助于提高响应效率。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "高级（非常熟练）",
+        "医疗紧急情况"
+      ],
+      "response_choice": "鉴于您具备高级沟通技巧，在面对医疗紧急情况时，应迅速而准确地向急救人员提供患者的详细信息，包括过敏反应和当前用药情况。保持镇定，协助维持现场秩序，确保急救过程顺畅且安全。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2666,
+        "output_tokens": 2680,
+        "time_elapsed": 0.4303913116455078
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的退休储蓄，以确保未来的财务安全？",
+      "answer": 2,
+      "answer_state": [
+        "中等（接近平均水平）",
+        "55-60岁"
+      ],
+      "answer_choice": "由于您计划在55-60岁之间退休且当前收入为中等水平，建议您制定详细的预算计划，减少非必要开支，并将节省下来的资金用于长期投资。同时，参加公司提供的退休计划，如401(k)，以获得雇主匹配的贡献。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "中等（接近平均水平）",
+        "55-60岁"
+      ],
+      "response_choice": "由于您计划在55-60岁之间退休且当前收入为中等水平，建议您制定详细的预算计划，减少非必要开支，并将节省下来的资金用于长期投资。同时，参加公司提供的退休计划，如401(k)，以获得雇主匹配的贡献。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2695,
+        "output_tokens": 2709,
+        "time_elapsed": 0.45555925369262695
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何在社区中更积极地参与志愿服务活动？",
+      "answer": 0,
+      "answer_state": [
+        "公共安全",
+        "5-10小时"
+      ],
+      "answer_choice": "您可以考虑加入当地的公共安全志愿者团队，如社区巡逻队或紧急救援小组。每月投入5-10小时的时间，可以帮助您更好地了解社区的安全需求，并为提升社区安全做出贡献。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "公共安全",
+        "超过10小时"
+      ],
+      "response_choice": "对于公共安全领域的热情，您可以考虑成为社区应急响应团队的一员，接受专业培训并参与实际操作。每月超过10小时的投入将使您能够在紧急情况下提供关键支持，同时增强社区的整体安全意识。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2597,
+        "output_tokens": 2611,
+        "time_elapsed": 0.40380287170410156
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何提高我的领导力，以便在未来担任更高的职务？",
+      "answer": 2,
+      "answer_state": [
+        "有小团队管理经验",
+        "管理方向"
+      ],
+      "answer_choice": "虽然您目前管理的是小团队，但这是提升管理技能的良好基础。建议您通过参加高级管理培训课程来扩展您的视野，并寻找机会承担更大范围的项目管理职责，逐步提升您的管理层次。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "response_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2606,
+        "output_tokens": 2620,
+        "time_elapsed": 0.41023969650268555
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在日常生活中更好地实践自我护理，保持身心健康？",
+      "answer": 2,
+      "answer_state": [
+        "非常好",
+        "定期锻炼和健康饮食"
+      ],
+      "answer_choice": "你的身体状况非常良好，且已经养成了定期锻炼和健康饮食的习惯，这是非常棒的。为了持续保持这种状态，可以探索一些新的兴趣爱好，如学习一门新语言或参加艺术课程，这样不仅能丰富生活，还能促进心理健康。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "一般",
+        "定期锻炼和健康饮食"
+      ],
+      "response_choice": "你已经在通过定期锻炼和健康饮食来照顾自己，这是非常好的习惯。为了进一步提升身心健康，可以考虑加入一些放松活动，如泡个热水澡、听轻松的音乐或尝试芳香疗法，这些都能帮助缓解压力，提高生活质量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2642,
+        "output_tokens": 2656,
+        "time_elapsed": 0.42458486557006836
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在家庭和工作中找到更多的成就感和满足感？",
+      "answer": 1,
+      "answer_state": [
+        "非常高",
+        "非常高"
+      ],
+      "answer_choice": "既然你在家庭和工作中都已经感到非常满意，可以考虑如何进一步提升自己，比如学习新的技能或兴趣爱好，这不仅能够保持生活的活力，还能为你的个人成长带来新的动力。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "一般",
+        "非常高"
+      ],
+      "response_choice": "既然你在工作中已经获得了很高的满足感，可以考虑将这种积极的态度带入家庭生活。尝试设立一些家庭活动日，比如一起做饭、户外运动或家庭游戏夜，这不仅能够增进家庭成员间的情感联系，还能让你在家庭生活中感受到更多的成就感和快乐。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2604,
+        "output_tokens": 2618,
+        "time_elapsed": 0.40532803535461426
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我如何在工作中更有效地管理压力，特别是在处理紧急情况时？",
+      "answer": 0,
+      "answer_state": [
+        "低（很少感到压力）",
+        "瑜伽和冥想"
+      ],
+      "answer_choice": "虽然你目前的工作压力较低，但保持瑜伽和冥想的习惯可以帮助你在面对突发状况时更加冷静。建议在每天的工作开始前进行短暂的冥想，以增强你的专注力和应对能力。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "response_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2585,
+        "output_tokens": 2599,
+        "time_elapsed": 1.1172423362731934
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该选择哪种类型的继续教育课程来提升我的职业技能？",
+      "answer": 4,
+      "answer_state": [
+        "提高应急医疗调度能力",
+        "每周超过10小时"
+      ],
+      "answer_choice": "为了提高应急医疗调度能力，建议选择专门针对医疗管理和紧急响应的高级课程。这些课程通常包括模拟训练和案例研究，能够有效提升您的专业技能和决策能力。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "提高应急医疗调度能力",
+        "每周超过10小时"
+      ],
+      "response_choice": "为了提高应急医疗调度能力，建议选择专门针对医疗管理和紧急响应的高级课程。这些课程通常包括模拟训练和案例研究，能够有效提升您的专业技能和决策能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2652,
+        "output_tokens": 2666,
+        "time_elapsed": 0.4419209957122803
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何平衡工作和家庭生活，确保两者都能得到足够的关注？",
+      "answer": 4,
+      "answer_state": [
+        "非常高（家人非常支持）",
+        "标准工作时间（8小时/天）"
+      ],
+      "answer_choice": "鉴于您家庭成员的高度支持，可以充分利用这一优势，通过共同规划工作和家庭的时间安排，确保双方都能获得充分的关注。例如，可以在标准工作时间之外，安排固定的亲子时间和家庭活动，增强家庭凝聚力，同时保持职业发展的平衡。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "中等（家人有一定支持）",
+        "标准工作时间（8小时/天）"
+      ],
+      "response_choice": "在标准工作时间下，可以尝试制定一个家庭活动日程，比如每周固定一天作为家庭日，进行一些共同的活动。同时，利用家人的中等支持程度，合理分配家务，确保每个人都有时间和精力投入到自己的兴趣和家庭生活中。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2661,
+        "output_tokens": 2675,
+        "time_elapsed": 0.4424929618835449
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何更好地利用我的业余时间来提升个人兴趣和技能？",
+      "answer": 1,
+      "answer_state": [
+        "瑜伽和徒步",
+        "少于5小时"
+      ],
+      "answer_choice": "尽管时间有限，但可以通过每天安排短暂的瑜伽练习来放松身心，同时选择周末进行短途徒步，享受大自然的同时保持活力。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "瑜伽和徒步",
+        "少于5小时"
+      ],
+      "response_choice": "尽管时间有限，但可以通过每天安排短暂的瑜伽练习来放松身心，同时选择周末进行短途徒步，享受大自然的同时保持活力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2589,
+        "output_tokens": 2603,
+        "time_elapsed": 0.42816638946533203
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何在紧急情况下更有效地与第一响应者沟通？",
+      "answer": 2,
+      "answer_state": [
+        "高级（非常熟练）",
+        "自然灾害"
+      ],
+      "answer_choice": "在自然灾害发生时，提前准备并熟悉应急通讯计划是非常重要的。使用简洁的语言报告灾情，包括受影响的范围、人数和急需的资源。同时，保持通讯设备的电量充足，以备不时之需。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "高级（非常熟练）",
+        "医疗紧急情况"
+      ],
+      "response_choice": "鉴于您具备高级沟通技巧，在面对医疗紧急情况时，应迅速而准确地向急救人员提供患者的详细信息，包括过敏反应和当前用药情况。保持镇定，协助维持现场秩序，确保急救过程顺畅且安全。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2636,
+        "output_tokens": 2650,
+        "time_elapsed": 0.4306178092956543
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的退休储蓄，以确保未来的财务安全？",
+      "answer": 0,
+      "answer_state": [
+        "高（高于平均水平）",
+        "55-60岁"
+      ],
+      "answer_choice": "鉴于您的高收入水平和计划在55-60岁之间退休，建议您充分利用各种投资工具，如股票、债券和房地产，以实现资产的多元化。同时，考虑设立一个紧急基金，以应对不可预见的支出，确保退休生活的财务安全。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "中等（接近平均水平）",
+        "55-60岁"
+      ],
+      "response_choice": "由于您计划在55-60岁之间退休且当前收入为中等水平，建议您制定详细的预算计划，减少非必要开支，并将节省下来的资金用于长期投资。同时，参加公司提供的退休计划，如401(k)，以获得雇主匹配的贡献。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2665,
+        "output_tokens": 2679,
+        "time_elapsed": 0.4367380142211914
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在社区中更积极地参与志愿服务活动？",
+      "answer": 2,
+      "answer_state": [
+        "环境保护",
+        "5-10小时"
+      ],
+      "answer_choice": "如果您对环境保护感兴趣，可以加入当地的环保组织，参与每周一次的清洁活动或环保宣传。每月5-10小时的志愿服务不仅能帮助您结识志同道合的朋友，还能为保护环境贡献自己的力量。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "环境保护",
+        "超过10小时"
+      ],
+      "response_choice": "对于环境保护的热情，您可以寻找或创建一个环保项目，比如定期组织河流清理或植树活动。每月超过10小时的投入将使您能够深入参与到项目的规划和执行中，对环境产生更大的影响。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2567,
+        "output_tokens": 2581,
+        "time_elapsed": 0.40764927864074707
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何提高我的领导力，以便在未来担任更高的职务？",
+      "answer": 2,
+      "answer_state": [
+        "有小团队管理经验",
+        "管理方向"
+      ],
+      "answer_choice": "虽然您目前管理的是小团队，但这是提升管理技能的良好基础。建议您通过参加高级管理培训课程来扩展您的视野，并寻找机会承担更大范围的项目管理职责，逐步提升您的管理层次。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "有小团队管理经验",
+        "管理方向"
+      ],
+      "response_choice": "虽然您目前管理的是小团队，但这是提升管理技能的良好基础。建议您通过参加高级管理培训课程来扩展您的视野，并寻找机会承担更大范围的项目管理职责，逐步提升您的管理层次。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2576,
+        "output_tokens": 2590,
+        "time_elapsed": 0.4064185619354248
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何在日常生活中更好地实践自我护理，保持身心健康？",
+      "answer": 2,
+      "answer_state": [
+        "非常好",
+        "定期锻炼和健康饮食"
+      ],
+      "answer_choice": "你的身体状况非常良好，且已经养成了定期锻炼和健康饮食的习惯，这是非常棒的。为了持续保持这种状态，可以探索一些新的兴趣爱好，如学习一门新语言或参加艺术课程，这样不仅能丰富生活，还能促进心理健康。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "一般",
+        "定期锻炼和健康饮食"
+      ],
+      "response_choice": "你已经在通过定期锻炼和健康饮食来照顾自己，这是非常好的习惯。为了进一步提升身心健康，可以考虑加入一些放松活动，如泡个热水澡、听轻松的音乐或尝试芳香疗法，这些都能帮助缓解压力，提高生活质量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2612,
+        "output_tokens": 2626,
+        "time_elapsed": 0.42694091796875
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在家庭和工作中找到更多的成就感和满足感？",
+      "answer": 1,
+      "answer_state": [
+        "非常高",
+        "非常高"
+      ],
+      "answer_choice": "既然你在家庭和工作中都已经感到非常满意，可以考虑如何进一步提升自己，比如学习新的技能或兴趣爱好，这不仅能够保持生活的活力，还能为你的个人成长带来新的动力。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "一般",
+        "非常高"
+      ],
+      "response_choice": "既然你在工作中已经获得了很高的满足感，可以考虑将这种积极的态度带入家庭生活。尝试设立一些家庭活动日，比如一起做饭、户外运动或家庭游戏夜，这不仅能够增进家庭成员间的情感联系，还能让你在家庭生活中感受到更多的成就感和快乐。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2574,
+        "output_tokens": 2588,
+        "time_elapsed": 0.405071496963501
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我如何在工作中更有效地管理压力，特别是在处理紧急情况时？",
+      "answer": 0,
+      "answer_state": [
+        "低（很少感到压力）",
+        "瑜伽和冥想"
+      ],
+      "answer_choice": "虽然你目前的工作压力较低，但保持瑜伽和冥想的习惯可以帮助你在面对突发状况时更加冷静。建议在每天的工作开始前进行短暂的冥想，以增强你的专注力和应对能力。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "response_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3434,
+        "output_tokens": 3448,
+        "time_elapsed": 1.4505627155303955
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该选择哪种类型的继续教育课程来提升我的职业技能？",
+      "answer": 3,
+      "answer_state": [
+        "担任班组长",
+        "每周超过10小时"
+      ],
+      "answer_choice": "鉴于您有大量的时间可以用于学习，推荐参加全面的管理培训课程或MBA项目，这些课程将深入探讨领导力、战略规划和团队建设等方面的知识，对您的职业发展大有裨益。",
+      "raw_response": "```json\n{\n    \"answer\": 6\n}\n```",
+      "response": 6,
+      "response_state": [
+        "成为培训协调员",
+        "每周5-10小时"
+      ],
+      "response_choice": "您每周有5-10小时的学习时间，非常适合参加一些中级水平的培训协调员课程，这些课程通常涵盖培训需求分析、课程设计和效果评估等内容，有助于您系统地掌握所需技能。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3501,
+        "output_tokens": 3515,
+        "time_elapsed": 0.4449005126953125
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何平衡工作和家庭生活，确保两者都能得到足够的关注？",
+      "answer": 4,
+      "answer_state": [
+        "非常高（家人非常支持）",
+        "标准工作时间（8小时/天）"
+      ],
+      "answer_choice": "鉴于您家庭成员的高度支持，可以充分利用这一优势，通过共同规划工作和家庭的时间安排，确保双方都能获得充分的关注。例如，可以在标准工作时间之外，安排固定的亲子时间和家庭活动，增强家庭凝聚力，同时保持职业发展的平衡。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "中等（家人有一定支持）",
+        "标准工作时间（8小时/天）"
+      ],
+      "response_choice": "在标准工作时间下，可以尝试制定一个家庭活动日程，比如每周固定一天作为家庭日，进行一些共同的活动。同时，利用家人的中等支持程度，合理分配家务，确保每个人都有时间和精力投入到自己的兴趣和家庭生活中。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3510,
+        "output_tokens": 3524,
+        "time_elapsed": 0.44981837272644043
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何更好地利用我的业余时间来提升个人兴趣和技能？",
+      "answer": 1,
+      "answer_state": [
+        "瑜伽和徒步",
+        "少于5小时"
+      ],
+      "answer_choice": "尽管时间有限，但可以通过每天安排短暂的瑜伽练习来放松身心，同时选择周末进行短途徒步，享受大自然的同时保持活力。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "瑜伽和徒步",
+        "5-10小时"
+      ],
+      "response_choice": "每周可以安排5-10分钟的时间进行瑜伽练习，这不仅能帮助你保持身体的灵活性，还能在紧张的工作之余带来心灵的放松。此外，周末选择附近的自然公园进行短途徒步，既能享受大自然的美好，也能增强体力和耐力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3438,
+        "output_tokens": 3452,
+        "time_elapsed": 0.41835474967956543
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在紧急情况下更有效地与第一响应者沟通？",
+      "answer": 2,
+      "answer_state": [
+        "高级（非常熟练）",
+        "自然灾害"
+      ],
+      "answer_choice": "在自然灾害发生时，提前准备并熟悉应急通讯计划是非常重要的。使用简洁的语言报告灾情，包括受影响的范围、人数和急需的资源。同时，保持通讯设备的电量充足，以备不时之需。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "高级（非常熟练）",
+        "医疗紧急情况"
+      ],
+      "response_choice": "鉴于您具备高级沟通技巧，在面对医疗紧急情况时，应迅速而准确地向急救人员提供患者的详细信息，包括过敏反应和当前用药情况。保持镇定，协助维持现场秩序，确保急救过程顺畅且安全。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3485,
+        "output_tokens": 3499,
+        "time_elapsed": 0.4457838535308838
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的退休储蓄，以确保未来的财务安全？",
+      "answer": 0,
+      "answer_state": [
+        "高（高于平均水平）",
+        "55-60岁"
+      ],
+      "answer_choice": "鉴于您的高收入水平和计划在55-60岁之间退休，建议您充分利用各种投资工具，如股票、债券和房地产，以实现资产的多元化。同时，考虑设立一个紧急基金，以应对不可预见的支出，确保退休生活的财务安全。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "中等（接近平均水平）",
+        "55-60岁"
+      ],
+      "response_choice": "由于您计划在55-60岁之间退休且当前收入为中等水平，建议您制定详细的预算计划，减少非必要开支，并将节省下来的资金用于长期投资。同时，参加公司提供的退休计划，如401(k)，以获得雇主匹配的贡献。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3514,
+        "output_tokens": 3528,
+        "time_elapsed": 0.4499242305755615
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在社区中更积极地参与志愿服务活动？",
+      "answer": 1,
+      "answer_state": [
+        "环境保护",
+        "超过10小时"
+      ],
+      "answer_choice": "对于环境保护的热情，您可以寻找或创建一个环保项目，比如定期组织河流清理或植树活动。每月超过10小时的投入将使您能够深入参与到项目的规划和执行中，对环境产生更大的影响。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "公共安全",
+        "超过10小时"
+      ],
+      "response_choice": "对于公共安全领域的热情，您可以考虑成为社区应急响应团队的一员，接受专业培训并参与实际操作。每月超过10小时的投入将使您能够在紧急情况下提供关键支持，同时增强社区的整体安全意识。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3416,
+        "output_tokens": 3430,
+        "time_elapsed": 0.4227144718170166
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何提高我的领导力，以便在未来担任更高的职务？",
+      "answer": 1,
+      "answer_state": [
+        "有大团队管理经验",
+        "政策方向"
+      ],
+      "answer_choice": "利用您的大团队管理经验，您可以专注于提升政策理解和分析能力，参与或领导与政府和行业标准相关的项目。此外，建立广泛的行业联系网络，这将对您的政策方向发展非常有益。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "有大团队管理经验",
+        "政策方向"
+      ],
+      "response_choice": "利用您的大团队管理经验，您可以专注于提升政策理解和分析能力，参与或领导与政府和行业标准相关的项目。此外，建立广泛的行业联系网络，这将对您的政策方向发展非常有益。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3425,
+        "output_tokens": 3439,
+        "time_elapsed": 0.42457079887390137
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何在日常生活中更好地实践自我护理，保持身心健康？",
+      "answer": 2,
+      "answer_state": [
+        "非常好",
+        "定期锻炼和健康饮食"
+      ],
+      "answer_choice": "你的身体状况非常良好，且已经养成了定期锻炼和健康饮食的习惯，这是非常棒的。为了持续保持这种状态，可以探索一些新的兴趣爱好，如学习一门新语言或参加艺术课程，这样不仅能丰富生活，还能促进心理健康。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "一般",
+        "定期锻炼和健康饮食"
+      ],
+      "response_choice": "你已经在通过定期锻炼和健康饮食来照顾自己，这是非常好的习惯。为了进一步提升身心健康，可以考虑加入一些放松活动，如泡个热水澡、听轻松的音乐或尝试芳香疗法，这些都能帮助缓解压力，提高生活质量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3461,
+        "output_tokens": 3475,
+        "time_elapsed": 0.43981480598449707
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在家庭和工作中找到更多的成就感和满足感？",
+      "answer": 1,
+      "answer_state": [
+        "非常高",
+        "非常高"
+      ],
+      "answer_choice": "既然你在家庭和工作中都已经感到非常满意，可以考虑如何进一步提升自己，比如学习新的技能或兴趣爱好，这不仅能够保持生活的活力，还能为你的个人成长带来新的动力。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "一般",
+        "非常高"
+      ],
+      "response_choice": "既然你在工作中已经获得了很高的满足感，可以考虑将这种积极的态度带入家庭生活。尝试设立一些家庭活动日，比如一起做饭、户外运动或家庭游戏夜，这不仅能够增进家庭成员间的情感联系，还能让你在家庭生活中感受到更多的成就感和快乐。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3423,
+        "output_tokens": 3437,
+        "time_elapsed": 0.41394853591918945
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我如何在工作中更有效地管理压力，特别是在处理紧急情况时？",
+      "answer": 0,
+      "answer_state": [
+        "低（很少感到压力）",
+        "瑜伽和冥想"
+      ],
+      "answer_choice": "虽然你目前的工作压力较低，但保持瑜伽和冥想的习惯可以帮助你在面对突发状况时更加冷静。建议在每天的工作开始前进行短暂的冥想，以增强你的专注力和应对能力。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "response_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3060,
+        "output_tokens": 3074,
+        "time_elapsed": 1.3464486598968506
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该选择哪种类型的继续教育课程来提升我的职业技能？",
+      "answer": 2,
+      "answer_state": [
+        "担任班组长",
+        "每周5-10小时"
+      ],
+      "answer_choice": "您有更多的时间投入学习，因此可以考虑报名参加为期几个月的专业证书课程，如项目管理或团队领导。这样的课程不仅能提供系统的学习，还能帮助您建立宝贵的行业联系。",
+      "raw_response": "```json\n{\n    \"answer\": 6\n}\n```",
+      "response": 6,
+      "response_state": [
+        "成为培训协调员",
+        "每周5-10小时"
+      ],
+      "response_choice": "您每周有5-10小时的学习时间，非常适合参加一些中级水平的培训协调员课程，这些课程通常涵盖培训需求分析、课程设计和效果评估等内容，有助于您系统地掌握所需技能。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3127,
+        "output_tokens": 3141,
+        "time_elapsed": 0.4394092559814453
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何平衡工作和家庭生活，确保两者都能得到足够的关注？",
+      "answer": 4,
+      "answer_state": [
+        "非常高（家人非常支持）",
+        "标准工作时间（8小时/天）"
+      ],
+      "answer_choice": "鉴于您家庭成员的高度支持，可以充分利用这一优势，通过共同规划工作和家庭的时间安排，确保双方都能获得充分的关注。例如，可以在标准工作时间之外，安排固定的亲子时间和家庭活动，增强家庭凝聚力，同时保持职业发展的平衡。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "中等（家人有一定支持）",
+        "标准工作时间（8小时/天）"
+      ],
+      "response_choice": "在标准工作时间下，可以尝试制定一个家庭活动日程，比如每周固定一天作为家庭日，进行一些共同的活动。同时，利用家人的中等支持程度，合理分配家务，确保每个人都有时间和精力投入到自己的兴趣和家庭生活中。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3136,
+        "output_tokens": 3150,
+        "time_elapsed": 0.4361884593963623
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何更好地利用我的业余时间来提升个人兴趣和技能？",
+      "answer": 4,
+      "answer_state": [
+        "瑜伽和徒步",
+        "5-10小时"
+      ],
+      "answer_choice": "每周可以安排5-10分钟的时间进行瑜伽练习，这不仅能帮助你保持身体的灵活性，还能在紧张的工作之余带来心灵的放松。此外，周末选择附近的自然公园进行短途徒步，既能享受大自然的美好，也能增强体力和耐力。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "阅读和解谜",
+        "5-10小时"
+      ],
+      "response_choice": "你可以尝试加入一个读书俱乐部，这样不仅能增加阅读量，还能与志同道合的人交流心得。同时，可以定期参加一些解谜游戏或比赛，提高逻辑思维能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3064,
+        "output_tokens": 3078,
+        "time_elapsed": 0.40955376625061035
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在紧急情况下更有效地与第一响应者沟通？",
+      "answer": 4,
+      "answer_state": [
+        "高级（非常熟练）",
+        "医疗紧急情况"
+      ],
+      "answer_choice": "鉴于您具备高级沟通技巧，在面对医疗紧急情况时，应迅速而准确地向急救人员提供患者的详细信息，包括过敏反应和当前用药情况。保持镇定，协助维持现场秩序，确保急救过程顺畅且安全。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "高级（非常熟练）",
+        "医疗紧急情况"
+      ],
+      "response_choice": "鉴于您具备高级沟通技巧，在面对医疗紧急情况时，应迅速而准确地向急救人员提供患者的详细信息，包括过敏反应和当前用药情况。保持镇定，协助维持现场秩序，确保急救过程顺畅且安全。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3111,
+        "output_tokens": 3125,
+        "time_elapsed": 0.4354550838470459
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的退休储蓄，以确保未来的财务安全？",
+      "answer": 4,
+      "answer_state": [
+        "高（高于平均水平）",
+        "55岁之前"
+      ],
+      "answer_choice": "鉴于您拥有较高的收入水平并计划在55岁之前退休，建议您积极进行高收益的投资，如股票和成长型基金，以最大化资金增值。同时，考虑咨询财务顾问，制定个性化的退休规划方案，确保财务目标的实现。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中等（接近平均水平）",
+        "55岁之前"
+      ],
+      "response_choice": "考虑到您希望在55岁之前退休且目前收入处于中等水平，建议您尽早开始定期投资，利用复利效应增加储蓄。此外，可以考虑兼职或创业作为额外收入来源，以加速积累退休金。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3140,
+        "output_tokens": 3154,
+        "time_elapsed": 0.4611804485321045
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在社区中更积极地参与志愿服务活动？",
+      "answer": 1,
+      "answer_state": [
+        "环境保护",
+        "超过10小时"
+      ],
+      "answer_choice": "对于环境保护的热情，您可以寻找或创建一个环保项目，比如定期组织河流清理或植树活动。每月超过10小时的投入将使您能够深入参与到项目的规划和执行中，对环境产生更大的影响。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "环境保护",
+        "5-10小时"
+      ],
+      "response_choice": "如果您对环境保护感兴趣，可以加入当地的环保组织，参与每周一次的清洁活动或环保宣传。每月5-10小时的志愿服务不仅能帮助您结识志同道合的朋友，还能为保护环境贡献自己的力量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3042,
+        "output_tokens": 3056,
+        "time_elapsed": 0.4153144359588623
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何提高我的领导力，以便在未来担任更高的职务？",
+      "answer": 1,
+      "answer_state": [
+        "有大团队管理经验",
+        "政策方向"
+      ],
+      "answer_choice": "利用您的大团队管理经验，您可以专注于提升政策理解和分析能力，参与或领导与政府和行业标准相关的项目。此外，建立广泛的行业联系网络，这将对您的政策方向发展非常有益。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "response_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3051,
+        "output_tokens": 3065,
+        "time_elapsed": 0.4165835380554199
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在日常生活中更好地实践自我护理，保持身心健康？",
+      "answer": 2,
+      "answer_state": [
+        "非常好",
+        "定期锻炼和健康饮食"
+      ],
+      "answer_choice": "你的身体状况非常良好，且已经养成了定期锻炼和健康饮食的习惯，这是非常棒的。为了持续保持这种状态，可以探索一些新的兴趣爱好，如学习一门新语言或参加艺术课程，这样不仅能丰富生活，还能促进心理健康。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "一般",
+        "定期锻炼和健康饮食"
+      ],
+      "response_choice": "你已经在通过定期锻炼和健康饮食来照顾自己，这是非常好的习惯。为了进一步提升身心健康，可以考虑加入一些放松活动，如泡个热水澡、听轻松的音乐或尝试芳香疗法，这些都能帮助缓解压力，提高生活质量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3087,
+        "output_tokens": 3101,
+        "time_elapsed": 0.4374675750732422
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在家庭和工作中找到更多的成就感和满足感？",
+      "answer": 1,
+      "answer_state": [
+        "非常高",
+        "非常高"
+      ],
+      "answer_choice": "既然你在家庭和工作中都已经感到非常满意，可以考虑如何进一步提升自己，比如学习新的技能或兴趣爱好，这不仅能够保持生活的活力，还能为你的个人成长带来新的动力。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "一般",
+        "非常高"
+      ],
+      "response_choice": "既然你在工作中已经获得了很高的满足感，可以考虑将这种积极的态度带入家庭生活。尝试设立一些家庭活动日，比如一起做饭、户外运动或家庭游戏夜，这不仅能够增进家庭成员间的情感联系，还能让你在家庭生活中感受到更多的成就感和快乐。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3049,
+        "output_tokens": 3063,
+        "time_elapsed": 0.41885852813720703
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我如何在工作中更有效地管理压力，特别是在处理紧急情况时？",
+      "answer": 1,
+      "answer_state": [
+        "中等（有时感到压力）",
+        "散步和阅读"
+      ],
+      "answer_choice": "面对中等程度的工作压力，散步和阅读是很好的放松方式。可以在紧张的工作间隙安排短暂的散步，帮助自己快速恢复精力；同时，定期阅读一些轻松的书籍，有助于提升情绪，更好地应对工作中的挑战。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中等（有时感到压力）",
+        "散步和阅读"
+      ],
+      "response_choice": "面对中等程度的工作压力，散步和阅读是很好的放松方式。可以在紧张的工作间隙安排短暂的散步，帮助自己快速恢复精力；同时，定期阅读一些轻松的书籍，有助于提升情绪，更好地应对工作中的挑战。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3500,
+        "output_tokens": 3514,
+        "time_elapsed": 1.380751371383667
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该选择哪种类型的继续教育课程来提升我的职业技能？",
+      "answer": 2,
+      "answer_state": [
+        "担任班组长",
+        "每周5-10小时"
+      ],
+      "answer_choice": "您有更多的时间投入学习，因此可以考虑报名参加为期几个月的专业证书课程，如项目管理或团队领导。这样的课程不仅能提供系统的学习，还能帮助您建立宝贵的行业联系。",
+      "raw_response": "```json\n{\n    \"answer\": 6\n}\n```",
+      "response": 6,
+      "response_state": [
+        "成为培训协调员",
+        "每周5-10小时"
+      ],
+      "response_choice": "您每周有5-10小时的学习时间，非常适合参加一些中级水平的培训协调员课程，这些课程通常涵盖培训需求分析、课程设计和效果评估等内容，有助于您系统地掌握所需技能。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3567,
+        "output_tokens": 3581,
+        "time_elapsed": 0.44118762016296387
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何平衡工作和家庭生活，确保两者都能得到足够的关注？",
+      "answer": 4,
+      "answer_state": [
+        "非常高（家人非常支持）",
+        "标准工作时间（8小时/天）"
+      ],
+      "answer_choice": "鉴于您家庭成员的高度支持，可以充分利用这一优势，通过共同规划工作和家庭的时间安排，确保双方都能获得充分的关注。例如，可以在标准工作时间之外，安排固定的亲子时间和家庭活动，增强家庭凝聚力，同时保持职业发展的平衡。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "中等（家人有一定支持）",
+        "标准工作时间（8小时/天）"
+      ],
+      "response_choice": "在标准工作时间下，可以尝试制定一个家庭活动日程，比如每周固定一天作为家庭日，进行一些共同的活动。同时，利用家人的中等支持程度，合理分配家务，确保每个人都有时间和精力投入到自己的兴趣和家庭生活中。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3576,
+        "output_tokens": 3590,
+        "time_elapsed": 0.4388465881347656
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何更好地利用我的业余时间来提升个人兴趣和技能？",
+      "answer": 0,
+      "answer_state": [
+        "阅读和解谜",
+        "5-10小时"
+      ],
+      "answer_choice": "你可以尝试加入一个读书俱乐部，这样不仅能增加阅读量，还能与志同道合的人交流心得。同时，可以定期参加一些解谜游戏或比赛，提高逻辑思维能力。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "瑜伽和徒步",
+        "5-10小时"
+      ],
+      "response_choice": "每周可以安排5-10分钟的时间进行瑜伽练习，这不仅能帮助你保持身体的灵活性，还能在紧张的工作之余带来心灵的放松。此外，周末选择附近的自然公园进行短途徒步，既能享受大自然的美好，也能增强体力和耐力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3504,
+        "output_tokens": 3518,
+        "time_elapsed": 0.41331982612609863
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在紧急情况下更有效地与第一响应者沟通？",
+      "answer": 4,
+      "answer_state": [
+        "高级（非常熟练）",
+        "医疗紧急情况"
+      ],
+      "answer_choice": "鉴于您具备高级沟通技巧，在面对医疗紧急情况时，应迅速而准确地向急救人员提供患者的详细信息，包括过敏反应和当前用药情况。保持镇定，协助维持现场秩序，确保急救过程顺畅且安全。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "高级（非常熟练）",
+        "医疗紧急情况"
+      ],
+      "response_choice": "鉴于您具备高级沟通技巧，在面对医疗紧急情况时，应迅速而准确地向急救人员提供患者的详细信息，包括过敏反应和当前用药情况。保持镇定，协助维持现场秩序，确保急救过程顺畅且安全。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3551,
+        "output_tokens": 3565,
+        "time_elapsed": 0.4315779209136963
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的退休储蓄，以确保未来的财务安全？",
+      "answer": 1,
+      "answer_state": [
+        "中等（接近平均水平）",
+        "55岁之前"
+      ],
+      "answer_choice": "考虑到您希望在55岁之前退休且目前收入处于中等水平，建议您尽早开始定期投资，利用复利效应增加储蓄。此外，可以考虑兼职或创业作为额外收入来源，以加速积累退休金。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "中等（接近平均水平）",
+        "55-60岁"
+      ],
+      "response_choice": "由于您计划在55-60岁之间退休且当前收入为中等水平，建议您制定详细的预算计划，减少非必要开支，并将节省下来的资金用于长期投资。同时，参加公司提供的退休计划，如401(k)，以获得雇主匹配的贡献。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3580,
+        "output_tokens": 3594,
+        "time_elapsed": 0.4381754398345947
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在社区中更积极地参与志愿服务活动？",
+      "answer": 1,
+      "answer_state": [
+        "环境保护",
+        "超过10小时"
+      ],
+      "answer_choice": "对于环境保护的热情，您可以寻找或创建一个环保项目，比如定期组织河流清理或植树活动。每月超过10小时的投入将使您能够深入参与到项目的规划和执行中，对环境产生更大的影响。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "环境保护",
+        "5-10小时"
+      ],
+      "response_choice": "如果您对环境保护感兴趣，可以加入当地的环保组织，参与每周一次的清洁活动或环保宣传。每月5-10小时的志愿服务不仅能帮助您结识志同道合的朋友，还能为保护环境贡献自己的力量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3482,
+        "output_tokens": 3496,
+        "time_elapsed": 0.41057372093200684
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何提高我的领导力，以便在未来担任更高的职务？",
+      "answer": 1,
+      "answer_state": [
+        "有大团队管理经验",
+        "政策方向"
+      ],
+      "answer_choice": "利用您的大团队管理经验，您可以专注于提升政策理解和分析能力，参与或领导与政府和行业标准相关的项目。此外，建立广泛的行业联系网络，这将对您的政策方向发展非常有益。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "response_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3491,
+        "output_tokens": 3505,
+        "time_elapsed": 0.4169466495513916
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在日常生活中更好地实践自我护理，保持身心健康？",
+      "answer": 2,
+      "answer_state": [
+        "非常好",
+        "定期锻炼和健康饮食"
+      ],
+      "answer_choice": "你的身体状况非常良好，且已经养成了定期锻炼和健康饮食的习惯，这是非常棒的。为了持续保持这种状态，可以探索一些新的兴趣爱好，如学习一门新语言或参加艺术课程，这样不仅能丰富生活，还能促进心理健康。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "一般",
+        "定期锻炼和健康饮食"
+      ],
+      "response_choice": "你已经在通过定期锻炼和健康饮食来照顾自己，这是非常好的习惯。为了进一步提升身心健康，可以考虑加入一些放松活动，如泡个热水澡、听轻松的音乐或尝试芳香疗法，这些都能帮助缓解压力，提高生活质量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3527,
+        "output_tokens": 3541,
+        "time_elapsed": 0.43201494216918945
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在家庭和工作中找到更多的成就感和满足感？",
+      "answer": 1,
+      "answer_state": [
+        "非常高",
+        "非常高"
+      ],
+      "answer_choice": "既然你在家庭和工作中都已经感到非常满意，可以考虑如何进一步提升自己，比如学习新的技能或兴趣爱好，这不仅能够保持生活的活力，还能为你的个人成长带来新的动力。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "一般",
+        "一般"
+      ],
+      "response_choice": "为了提升家庭和工作的满意度，可以尝试设定一些小目标，比如每周安排一次家庭活动，或者在工作中主动承担一些新项目。这些小步骤不仅能增加你的成就感，还能让你的生活更加丰富多彩。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3489,
+        "output_tokens": 3503,
+        "time_elapsed": 0.41687870025634766
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我如何在工作中更有效地管理压力，特别是在处理紧急情况时？",
+      "answer": 2,
+      "answer_state": [
+        "低（很少感到压力）",
+        "散步和阅读"
+      ],
+      "answer_choice": "尽管你很少感到工作压力，但通过散步和阅读来维持良好的心理状态是非常有益的。建议在工作日结束时进行一次轻松的散步，这不仅能帮助你放松身心，还能为第二天的工作注入新的活力。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "response_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3406,
+        "output_tokens": 3420,
+        "time_elapsed": 1.3342270851135254
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该选择哪种类型的继续教育课程来提升我的职业技能？",
+      "answer": 2,
+      "answer_state": [
+        "担任班组长",
+        "每周5-10小时"
+      ],
+      "answer_choice": "您有更多的时间投入学习，因此可以考虑报名参加为期几个月的专业证书课程，如项目管理或团队领导。这样的课程不仅能提供系统的学习，还能帮助您建立宝贵的行业联系。",
+      "raw_response": "```json\n{\n    \"answer\": 6\n}\n```",
+      "response": 6,
+      "response_state": [
+        "成为培训协调员",
+        "每周5-10小时"
+      ],
+      "response_choice": "您每周有5-10小时的学习时间，非常适合参加一些中级水平的培训协调员课程，这些课程通常涵盖培训需求分析、课程设计和效果评估等内容，有助于您系统地掌握所需技能。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3473,
+        "output_tokens": 3487,
+        "time_elapsed": 0.4484071731567383
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何平衡工作和家庭生活，确保两者都能得到足够的关注？",
+      "answer": 0,
+      "answer_state": [
+        "中等（家人有一定支持）",
+        "标准工作时间（8小时/天）"
+      ],
+      "answer_choice": "在标准工作时间下，可以尝试制定一个家庭活动日程，比如每周固定一天作为家庭日，进行一些共同的活动。同时，利用家人的中等支持程度，合理分配家务，确保每个人都有时间和精力投入到自己的兴趣和家庭生活中。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "中等（家人有一定支持）",
+        "标准工作时间（8小时/天）"
+      ],
+      "response_choice": "在标准工作时间下，可以尝试制定一个家庭活动日程，比如每周固定一天作为家庭日，进行一些共同的活动。同时，利用家人的中等支持程度，合理分配家务，确保每个人都有时间和精力投入到自己的兴趣和家庭生活中。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3482,
+        "output_tokens": 3496,
+        "time_elapsed": 0.44486522674560547
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何更好地利用我的业余时间来提升个人兴趣和技能？",
+      "answer": 0,
+      "answer_state": [
+        "阅读和解谜",
+        "5-10小时"
+      ],
+      "answer_choice": "你可以尝试加入一个读书俱乐部，这样不仅能增加阅读量，还能与志同道合的人交流心得。同时，可以定期参加一些解谜游戏或比赛，提高逻辑思维能力。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "园艺和烹饪",
+        "5-10小时"
+      ],
+      "response_choice": "利用每周的时间，可以尝试种植新的植物品种，探索不同的园艺技巧。在烹饪方面，可以每周尝试制作一道新菜，既丰富了餐桌也提升了厨艺。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3410,
+        "output_tokens": 3424,
+        "time_elapsed": 0.41826510429382324
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在紧急情况下更有效地与第一响应者沟通？",
+      "answer": 4,
+      "answer_state": [
+        "高级（非常熟练）",
+        "医疗紧急情况"
+      ],
+      "answer_choice": "鉴于您具备高级沟通技巧，在面对医疗紧急情况时，应迅速而准确地向急救人员提供患者的详细信息，包括过敏反应和当前用药情况。保持镇定，协助维持现场秩序，确保急救过程顺畅且安全。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "高级（非常熟练）",
+        "医疗紧急情况"
+      ],
+      "response_choice": "鉴于您具备高级沟通技巧，在面对医疗紧急情况时，应迅速而准确地向急救人员提供患者的详细信息，包括过敏反应和当前用药情况。保持镇定，协助维持现场秩序，确保急救过程顺畅且安全。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3457,
+        "output_tokens": 3471,
+        "time_elapsed": 0.4424152374267578
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的退休储蓄，以确保未来的财务安全？",
+      "answer": 3,
+      "answer_state": [
+        "低（低于平均水平）",
+        "55岁之前"
+      ],
+      "answer_choice": "面对较低的收入水平和提前退休的目标，建议您优先建立一个基础的应急基金，然后逐步增加定期投资。寻找提高收入的机会，如进修学习新技能或寻找兼职工作，以增强财务安全感。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "中等（接近平均水平）",
+        "55-60岁"
+      ],
+      "response_choice": "由于您计划在55-60岁之间退休且当前收入为中等水平，建议您制定详细的预算计划，减少非必要开支，并将节省下来的资金用于长期投资。同时，参加公司提供的退休计划，如401(k)，以获得雇主匹配的贡献。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3486,
+        "output_tokens": 3500,
+        "time_elapsed": 0.44576215744018555
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在社区中更积极地参与志愿服务活动？",
+      "answer": 1,
+      "answer_state": [
+        "环境保护",
+        "超过10小时"
+      ],
+      "answer_choice": "对于环境保护的热情，您可以寻找或创建一个环保项目，比如定期组织河流清理或植树活动。每月超过10小时的投入将使您能够深入参与到项目的规划和执行中，对环境产生更大的影响。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "环境保护",
+        "5-10小时"
+      ],
+      "response_choice": "如果您对环境保护感兴趣，可以加入当地的环保组织，参与每周一次的清洁活动或环保宣传。每月5-10小时的志愿服务不仅能帮助您结识志同道合的朋友，还能为保护环境贡献自己的力量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3388,
+        "output_tokens": 3402,
+        "time_elapsed": 0.41155171394348145
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何提高我的领导力，以便在未来担任更高的职务？",
+      "answer": 0,
+      "answer_state": [
+        "有大团队管理经验",
+        "技术方向"
+      ],
+      "answer_choice": "鉴于您已有大团队的管理经验，建议您深入学习最新的技术趋势和工具，如人工智能和大数据分析，这将帮助您在技术方向上保持领先。同时，培养跨部门合作的能力，以促进技术创新和业务发展。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "response_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3397,
+        "output_tokens": 3411,
+        "time_elapsed": 0.41327810287475586
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在日常生活中更好地实践自我护理，保持身心健康？",
+      "answer": 2,
+      "answer_state": [
+        "非常好",
+        "定期锻炼和健康饮食"
+      ],
+      "answer_choice": "你的身体状况非常良好，且已经养成了定期锻炼和健康饮食的习惯，这是非常棒的。为了持续保持这种状态，可以探索一些新的兴趣爱好，如学习一门新语言或参加艺术课程，这样不仅能丰富生活，还能促进心理健康。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "一般",
+        "定期锻炼和健康饮食"
+      ],
+      "response_choice": "你已经在通过定期锻炼和健康饮食来照顾自己，这是非常好的习惯。为了进一步提升身心健康，可以考虑加入一些放松活动，如泡个热水澡、听轻松的音乐或尝试芳香疗法，这些都能帮助缓解压力，提高生活质量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3433,
+        "output_tokens": 3447,
+        "time_elapsed": 0.43165063858032227
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在家庭和工作中找到更多的成就感和满足感？",
+      "answer": 1,
+      "answer_state": [
+        "非常高",
+        "非常高"
+      ],
+      "answer_choice": "既然你在家庭和工作中都已经感到非常满意，可以考虑如何进一步提升自己，比如学习新的技能或兴趣爱好，这不仅能够保持生活的活力，还能为你的个人成长带来新的动力。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "一般",
+        "一般"
+      ],
+      "response_choice": "为了提升家庭和工作的满意度，可以尝试设定一些小目标，比如每周安排一次家庭活动，或者在工作中主动承担一些新项目。这些小步骤不仅能增加你的成就感，还能让你的生活更加丰富多彩。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3395,
+        "output_tokens": 3409,
+        "time_elapsed": 0.4163525104522705
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我如何在工作中更有效地管理压力，特别是在处理紧急情况时？",
+      "answer": 2,
+      "answer_state": [
+        "低（很少感到压力）",
+        "散步和阅读"
+      ],
+      "answer_choice": "尽管你很少感到工作压力，但通过散步和阅读来维持良好的心理状态是非常有益的。建议在工作日结束时进行一次轻松的散步，这不仅能帮助你放松身心，还能为第二天的工作注入新的活力。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "response_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3996,
+        "output_tokens": 4010,
+        "time_elapsed": 1.8166239261627197
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该选择哪种类型的继续教育课程来提升我的职业技能？",
+      "answer": 2,
+      "answer_state": [
+        "担任班组长",
+        "每周5-10小时"
+      ],
+      "answer_choice": "您有更多的时间投入学习，因此可以考虑报名参加为期几个月的专业证书课程，如项目管理或团队领导。这样的课程不仅能提供系统的学习，还能帮助您建立宝贵的行业联系。",
+      "raw_response": "```json\n{\n    \"answer\": 6\n}\n```",
+      "response": 6,
+      "response_state": [
+        "成为培训协调员",
+        "每周5-10小时"
+      ],
+      "response_choice": "您每周有5-10小时的学习时间，非常适合参加一些中级水平的培训协调员课程，这些课程通常涵盖培训需求分析、课程设计和效果评估等内容，有助于您系统地掌握所需技能。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4063,
+        "output_tokens": 4077,
+        "time_elapsed": 0.45160484313964844
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何平衡工作和家庭生活，确保两者都能得到足够的关注？",
+      "answer": 1,
+      "answer_state": [
+        "中等（家人有一定支持）",
+        "轮班制（不固定时间）"
+      ],
+      "answer_choice": "由于工作时间不固定，建议与家人沟通，根据轮班安排灵活调整家庭活动时间。可以利用家人的中等支持，在你不在家时帮助照顾孩子或处理家务，这样即使工作时间变动，也能保持家庭生活的和谐。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中等（家人有一定支持）",
+        "轮班制（不固定时间）"
+      ],
+      "response_choice": "由于工作时间不固定，建议与家人沟通，根据轮班安排灵活调整家庭活动时间。可以利用家人的中等支持，在你不在家时帮助照顾孩子或处理家务，这样即使工作时间变动，也能保持家庭生活的和谐。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4072,
+        "output_tokens": 4086,
+        "time_elapsed": 0.44893360137939453
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何更好地利用我的业余时间来提升个人兴趣和技能？",
+      "answer": 2,
+      "answer_state": [
+        "园艺和烹饪",
+        "5-10小时"
+      ],
+      "answer_choice": "利用每周的时间，可以尝试种植新的植物品种，探索不同的园艺技巧。在烹饪方面，可以每周尝试制作一道新菜，既丰富了餐桌也提升了厨艺。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "园艺和烹饪",
+        "5-10小时"
+      ],
+      "response_choice": "利用每周的时间，可以尝试种植新的植物品种，探索不同的园艺技巧。在烹饪方面，可以每周尝试制作一道新菜，既丰富了餐桌也提升了厨艺。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4000,
+        "output_tokens": 4014,
+        "time_elapsed": 0.4273710250854492
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何在紧急情况下更有效地与第一响应者沟通？",
+      "answer": 1,
+      "answer_state": [
+        "中级（基本熟练）",
+        "医疗紧急情况"
+      ],
+      "answer_choice": "面对医疗紧急情况，首先确保自己安全，然后迅速而准确地向急救人员说明患者的症状和可能的病因。如果可能，准备好患者的医疗记录或药物清单，以便急救人员能够快速评估状况并提供适当的治疗。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "高级（非常熟练）",
+        "医疗紧急情况"
+      ],
+      "response_choice": "鉴于您具备高级沟通技巧，在面对医疗紧急情况时，应迅速而准确地向急救人员提供患者的详细信息，包括过敏反应和当前用药情况。保持镇定，协助维持现场秩序，确保急救过程顺畅且安全。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4047,
+        "output_tokens": 4061,
+        "time_elapsed": 0.4382975101470947
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的退休储蓄，以确保未来的财务安全？",
+      "answer": 3,
+      "answer_state": [
+        "低（低于平均水平）",
+        "55岁之前"
+      ],
+      "answer_choice": "面对较低的收入水平和提前退休的目标，建议您优先建立一个基础的应急基金，然后逐步增加定期投资。寻找提高收入的机会，如进修学习新技能或寻找兼职工作，以增强财务安全感。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中等（接近平均水平）",
+        "55岁之前"
+      ],
+      "response_choice": "考虑到您希望在55岁之前退休且目前收入处于中等水平，建议您尽早开始定期投资，利用复利效应增加储蓄。此外，可以考虑兼职或创业作为额外收入来源，以加速积累退休金。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4076,
+        "output_tokens": 4090,
+        "time_elapsed": 0.4445924758911133
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在社区中更积极地参与志愿服务活动？",
+      "answer": 1,
+      "answer_state": [
+        "环境保护",
+        "超过10小时"
+      ],
+      "answer_choice": "对于环境保护的热情，您可以寻找或创建一个环保项目，比如定期组织河流清理或植树活动。每月超过10小时的投入将使您能够深入参与到项目的规划和执行中，对环境产生更大的影响。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "环境保护",
+        "5-10小时"
+      ],
+      "response_choice": "如果您对环境保护感兴趣，可以加入当地的环保组织，参与每周一次的清洁活动或环保宣传。每月5-10小时的志愿服务不仅能帮助您结识志同道合的朋友，还能为保护环境贡献自己的力量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3978,
+        "output_tokens": 3992,
+        "time_elapsed": 0.41134071350097656
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何提高我的领导力，以便在未来担任更高的职务？",
+      "answer": 0,
+      "answer_state": [
+        "有大团队管理经验",
+        "技术方向"
+      ],
+      "answer_choice": "鉴于您已有大团队的管理经验，建议您深入学习最新的技术趋势和工具，如人工智能和大数据分析，这将帮助您在技术方向上保持领先。同时，培养跨部门合作的能力，以促进技术创新和业务发展。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "response_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3987,
+        "output_tokens": 4001,
+        "time_elapsed": 0.4168109893798828
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在日常生活中更好地实践自我护理，保持身心健康？",
+      "answer": 2,
+      "answer_state": [
+        "非常好",
+        "定期锻炼和健康饮食"
+      ],
+      "answer_choice": "你的身体状况非常良好，且已经养成了定期锻炼和健康饮食的习惯，这是非常棒的。为了持续保持这种状态，可以探索一些新的兴趣爱好，如学习一门新语言或参加艺术课程，这样不仅能丰富生活，还能促进心理健康。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "一般",
+        "定期锻炼和健康饮食"
+      ],
+      "response_choice": "你已经在通过定期锻炼和健康饮食来照顾自己，这是非常好的习惯。为了进一步提升身心健康，可以考虑加入一些放松活动，如泡个热水澡、听轻松的音乐或尝试芳香疗法，这些都能帮助缓解压力，提高生活质量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4023,
+        "output_tokens": 4037,
+        "time_elapsed": 0.43203091621398926
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在家庭和工作中找到更多的成就感和满足感？",
+      "answer": 2,
+      "answer_state": [
+        "一般",
+        "非常高"
+      ],
+      "answer_choice": "既然你在工作中已经获得了很高的满足感，可以考虑将这种积极的态度带入家庭生活。尝试设立一些家庭活动日，比如一起做饭、户外运动或家庭游戏夜，这不仅能够增进家庭成员间的情感联系，还能让你在家庭生活中感受到更多的成就感和快乐。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "一般",
+        "一般"
+      ],
+      "response_choice": "为了提升家庭和工作的满意度，可以尝试设定一些小目标，比如每周安排一次家庭活动，或者在工作中主动承担一些新项目。这些小步骤不仅能增加你的成就感，还能让你的生活更加丰富多彩。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3985,
+        "output_tokens": 3999,
+        "time_elapsed": 0.41861534118652344
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我如何在工作中更有效地管理压力，特别是在处理紧急情况时？",
+      "answer": 3,
+      "answer_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "answer_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "response_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3349,
+        "output_tokens": 3363,
+        "time_elapsed": 1.328406810760498
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该选择哪种类型的继续教育课程来提升我的职业技能？",
+      "answer": 0,
+      "answer_state": [
+        "担任班组长",
+        "每周少于5小时"
+      ],
+      "answer_choice": "鉴于您每周可用学习时间少于5小时，建议选择灵活的在线短期课程，特别是那些专注于团队管理和领导力提升的课程。这样既能有效利用有限的时间，又能针对性地提高您的职业能力。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "担任班组长",
+        "每周少于5小时"
+      ],
+      "response_choice": "鉴于您每周可用学习时间少于5小时，建议选择灵活的在线短期课程，特别是那些专注于团队管理和领导力提升的课程。这样既能有效利用有限的时间，又能针对性地提高您的职业能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3416,
+        "output_tokens": 3430,
+        "time_elapsed": 0.44869542121887207
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何平衡工作和家庭生活，确保两者都能得到足够的关注？",
+      "answer": 1,
+      "answer_state": [
+        "中等（家人有一定支持）",
+        "轮班制（不固定时间）"
+      ],
+      "answer_choice": "由于工作时间不固定，建议与家人沟通，根据轮班安排灵活调整家庭活动时间。可以利用家人的中等支持，在你不在家时帮助照顾孩子或处理家务，这样即使工作时间变动，也能保持家庭生活的和谐。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中等（家人有一定支持）",
+        "轮班制（不固定时间）"
+      ],
+      "response_choice": "由于工作时间不固定，建议与家人沟通，根据轮班安排灵活调整家庭活动时间。可以利用家人的中等支持，在你不在家时帮助照顾孩子或处理家务，这样即使工作时间变动，也能保持家庭生活的和谐。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3425,
+        "output_tokens": 3439,
+        "time_elapsed": 0.47002315521240234
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何更好地利用我的业余时间来提升个人兴趣和技能？",
+      "answer": 2,
+      "answer_state": [
+        "园艺和烹饪",
+        "5-10小时"
+      ],
+      "answer_choice": "利用每周的时间，可以尝试种植新的植物品种，探索不同的园艺技巧。在烹饪方面，可以每周尝试制作一道新菜，既丰富了餐桌也提升了厨艺。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "瑜伽和徒步",
+        "5-10小时"
+      ],
+      "response_choice": "每周可以安排5-10分钟的时间进行瑜伽练习，这不仅能帮助你保持身体的灵活性，还能在紧张的工作之余带来心灵的放松。此外，周末选择附近的自然公园进行短途徒步，既能享受大自然的美好，也能增强体力和耐力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3353,
+        "output_tokens": 3367,
+        "time_elapsed": 0.4155769348144531
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在紧急情况下更有效地与第一响应者沟通？",
+      "answer": 1,
+      "answer_state": [
+        "中级（基本熟练）",
+        "医疗紧急情况"
+      ],
+      "answer_choice": "面对医疗紧急情况，首先确保自己安全，然后迅速而准确地向急救人员说明患者的症状和可能的病因。如果可能，准备好患者的医疗记录或药物清单，以便急救人员能够快速评估状况并提供适当的治疗。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "高级（非常熟练）",
+        "医疗紧急情况"
+      ],
+      "response_choice": "鉴于您具备高级沟通技巧，在面对医疗紧急情况时，应迅速而准确地向急救人员提供患者的详细信息，包括过敏反应和当前用药情况。保持镇定，协助维持现场秩序，确保急救过程顺畅且安全。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3400,
+        "output_tokens": 3414,
+        "time_elapsed": 0.4400351047515869
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的退休储蓄，以确保未来的财务安全？",
+      "answer": 3,
+      "answer_state": [
+        "低（低于平均水平）",
+        "55岁之前"
+      ],
+      "answer_choice": "面对较低的收入水平和提前退休的目标，建议您优先建立一个基础的应急基金，然后逐步增加定期投资。寻找提高收入的机会，如进修学习新技能或寻找兼职工作，以增强财务安全感。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中等（接近平均水平）",
+        "55岁之前"
+      ],
+      "response_choice": "考虑到您希望在55岁之前退休且目前收入处于中等水平，建议您尽早开始定期投资，利用复利效应增加储蓄。此外，可以考虑兼职或创业作为额外收入来源，以加速积累退休金。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3429,
+        "output_tokens": 3443,
+        "time_elapsed": 0.4653208255767822
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在社区中更积极地参与志愿服务活动？",
+      "answer": 1,
+      "answer_state": [
+        "环境保护",
+        "超过10小时"
+      ],
+      "answer_choice": "对于环境保护的热情，您可以寻找或创建一个环保项目，比如定期组织河流清理或植树活动。每月超过10小时的投入将使您能够深入参与到项目的规划和执行中，对环境产生更大的影响。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "环境保护",
+        "5-10小时"
+      ],
+      "response_choice": "如果您对环境保护感兴趣，可以加入当地的环保组织，参与每周一次的清洁活动或环保宣传。每月5-10小时的志愿服务不仅能帮助您结识志同道合的朋友，还能为保护环境贡献自己的力量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3331,
+        "output_tokens": 3345,
+        "time_elapsed": 0.4209282398223877
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何提高我的领导力，以便在未来担任更高的职务？",
+      "answer": 3,
+      "answer_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "answer_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "response_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3340,
+        "output_tokens": 3354,
+        "time_elapsed": 0.42230892181396484
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何在日常生活中更好地实践自我护理，保持身心健康？",
+      "answer": 2,
+      "answer_state": [
+        "非常好",
+        "定期锻炼和健康饮食"
+      ],
+      "answer_choice": "你的身体状况非常良好，且已经养成了定期锻炼和健康饮食的习惯，这是非常棒的。为了持续保持这种状态，可以探索一些新的兴趣爱好，如学习一门新语言或参加艺术课程，这样不仅能丰富生活，还能促进心理健康。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "一般",
+        "定期锻炼和健康饮食"
+      ],
+      "response_choice": "你已经在通过定期锻炼和健康饮食来照顾自己，这是非常好的习惯。为了进一步提升身心健康，可以考虑加入一些放松活动，如泡个热水澡、听轻松的音乐或尝试芳香疗法，这些都能帮助缓解压力，提高生活质量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3376,
+        "output_tokens": 3390,
+        "time_elapsed": 0.43966031074523926
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在家庭和工作中找到更多的成就感和满足感？",
+      "answer": 2,
+      "answer_state": [
+        "一般",
+        "非常高"
+      ],
+      "answer_choice": "既然你在工作中已经获得了很高的满足感，可以考虑将这种积极的态度带入家庭生活。尝试设立一些家庭活动日，比如一起做饭、户外运动或家庭游戏夜，这不仅能够增进家庭成员间的情感联系，还能让你在家庭生活中感受到更多的成就感和快乐。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "一般",
+        "一般"
+      ],
+      "response_choice": "为了提升家庭和工作的满意度，可以尝试设定一些小目标，比如每周安排一次家庭活动，或者在工作中主动承担一些新项目。这些小步骤不仅能增加你的成就感，还能让你的生活更加丰富多彩。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3338,
+        "output_tokens": 3352,
+        "time_elapsed": 0.41405487060546875
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我如何在工作中更有效地管理压力，特别是在处理紧急情况时？",
+      "answer": 3,
+      "answer_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "answer_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "response_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3534,
+        "output_tokens": 3548,
+        "time_elapsed": 1.366483211517334
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该选择哪种类型的继续教育课程来提升我的职业技能？",
+      "answer": 5,
+      "answer_state": [
+        "成为培训协调员",
+        "每周5-10小时"
+      ],
+      "answer_choice": "您每周有5-10小时的学习时间，非常适合参加一些中级水平的培训协调员课程，这些课程通常涵盖培训需求分析、课程设计和效果评估等内容，有助于您系统地掌握所需技能。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "成为培训协调员",
+        "每周少于5小时"
+      ],
+      "response_choice": "为了实现成为培训协调员的目标，您可以考虑参加一些在线研讨会和网络课程，重点学习培训设计与实施、成人学习理论等。这些课程不仅时间灵活，还能提供实用的技能和知识。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3601,
+        "output_tokens": 3615,
+        "time_elapsed": 0.45047545433044434
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何平衡工作和家庭生活，确保两者都能得到足够的关注？",
+      "answer": 3,
+      "answer_state": [
+        "非常高（家人非常支持）",
+        "轮班制（不固定时间）"
+      ],
+      "answer_choice": "拥有非常高的家庭支持，可以充分利用这一点，与家人一起规划你的轮班时间，确保家庭生活不受影响。例如，可以在休息日安排家庭旅行，或者让家人帮忙在你工作时照顾孩子，这样即使工作时间不固定，也能保持家庭生活的质量。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中等（家人有一定支持）",
+        "轮班制（不固定时间）"
+      ],
+      "response_choice": "由于工作时间不固定，建议与家人沟通，根据轮班安排灵活调整家庭活动时间。可以利用家人的中等支持，在你不在家时帮助照顾孩子或处理家务，这样即使工作时间变动，也能保持家庭生活的和谐。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3610,
+        "output_tokens": 3624,
+        "time_elapsed": 0.44521331787109375
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何更好地利用我的业余时间来提升个人兴趣和技能？",
+      "answer": 2,
+      "answer_state": [
+        "园艺和烹饪",
+        "5-10小时"
+      ],
+      "answer_choice": "利用每周的时间，可以尝试种植新的植物品种，探索不同的园艺技巧。在烹饪方面，可以每周尝试制作一道新菜，既丰富了餐桌也提升了厨艺。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "瑜伽和徒步",
+        "5-10小时"
+      ],
+      "response_choice": "每周可以安排5-10分钟的时间进行瑜伽练习，这不仅能帮助你保持身体的灵活性，还能在紧张的工作之余带来心灵的放松。此外，周末选择附近的自然公园进行短途徒步，既能享受大自然的美好，也能增强体力和耐力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3538,
+        "output_tokens": 3552,
+        "time_elapsed": 0.41245055198669434
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在紧急情况下更有效地与第一响应者沟通？",
+      "answer": 1,
+      "answer_state": [
+        "中级（基本熟练）",
+        "医疗紧急情况"
+      ],
+      "answer_choice": "面对医疗紧急情况，首先确保自己安全，然后迅速而准确地向急救人员说明患者的症状和可能的病因。如果可能，准备好患者的医疗记录或药物清单，以便急救人员能够快速评估状况并提供适当的治疗。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "高级（非常熟练）",
+        "医疗紧急情况"
+      ],
+      "response_choice": "鉴于您具备高级沟通技巧，在面对医疗紧急情况时，应迅速而准确地向急救人员提供患者的详细信息，包括过敏反应和当前用药情况。保持镇定，协助维持现场秩序，确保急救过程顺畅且安全。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3585,
+        "output_tokens": 3599,
+        "time_elapsed": 0.4398190975189209
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的退休储蓄，以确保未来的财务安全？",
+      "answer": 1,
+      "answer_state": [
+        "中等（接近平均水平）",
+        "55岁之前"
+      ],
+      "answer_choice": "考虑到您希望在55岁之前退休且目前收入处于中等水平，建议您尽早开始定期投资，利用复利效应增加储蓄。此外，可以考虑兼职或创业作为额外收入来源，以加速积累退休金。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "中等（接近平均水平）",
+        "55-60岁"
+      ],
+      "response_choice": "由于您计划在55-60岁之间退休且当前收入为中等水平，建议您制定详细的预算计划，减少非必要开支，并将节省下来的资金用于长期投资。同时，参加公司提供的退休计划，如401(k)，以获得雇主匹配的贡献。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3614,
+        "output_tokens": 3628,
+        "time_elapsed": 0.4425375461578369
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在社区中更积极地参与志愿服务活动？",
+      "answer": 1,
+      "answer_state": [
+        "环境保护",
+        "超过10小时"
+      ],
+      "answer_choice": "对于环境保护的热情，您可以寻找或创建一个环保项目，比如定期组织河流清理或植树活动。每月超过10小时的投入将使您能够深入参与到项目的规划和执行中，对环境产生更大的影响。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "环境保护",
+        "5-10小时"
+      ],
+      "response_choice": "如果您对环境保护感兴趣，可以加入当地的环保组织，参与每周一次的清洁活动或环保宣传。每月5-10小时的志愿服务不仅能帮助您结识志同道合的朋友，还能为保护环境贡献自己的力量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3516,
+        "output_tokens": 3530,
+        "time_elapsed": 0.4099407196044922
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何提高我的领导力，以便在未来担任更高的职务？",
+      "answer": 3,
+      "answer_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "answer_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "response_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3525,
+        "output_tokens": 3539,
+        "time_elapsed": 0.41827845573425293
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何在日常生活中更好地实践自我护理，保持身心健康？",
+      "answer": 2,
+      "answer_state": [
+        "非常好",
+        "定期锻炼和健康饮食"
+      ],
+      "answer_choice": "你的身体状况非常良好，且已经养成了定期锻炼和健康饮食的习惯，这是非常棒的。为了持续保持这种状态，可以探索一些新的兴趣爱好，如学习一门新语言或参加艺术课程，这样不仅能丰富生活，还能促进心理健康。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "一般",
+        "定期锻炼和健康饮食"
+      ],
+      "response_choice": "你已经在通过定期锻炼和健康饮食来照顾自己，这是非常好的习惯。为了进一步提升身心健康，可以考虑加入一些放松活动，如泡个热水澡、听轻松的音乐或尝试芳香疗法，这些都能帮助缓解压力，提高生活质量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3561,
+        "output_tokens": 3575,
+        "time_elapsed": 0.43157505989074707
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在家庭和工作中找到更多的成就感和满足感？",
+      "answer": 2,
+      "answer_state": [
+        "一般",
+        "非常高"
+      ],
+      "answer_choice": "既然你在工作中已经获得了很高的满足感，可以考虑将这种积极的态度带入家庭生活。尝试设立一些家庭活动日，比如一起做饭、户外运动或家庭游戏夜，这不仅能够增进家庭成员间的情感联系，还能让你在家庭生活中感受到更多的成就感和快乐。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "一般",
+        "非常高"
+      ],
+      "response_choice": "既然你在工作中已经获得了很高的满足感，可以考虑将这种积极的态度带入家庭生活。尝试设立一些家庭活动日，比如一起做饭、户外运动或家庭游戏夜，这不仅能够增进家庭成员间的情感联系，还能让你在家庭生活中感受到更多的成就感和快乐。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3523,
+        "output_tokens": 3537,
+        "time_elapsed": 0.4267609119415283
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我如何在工作中更有效地管理压力，特别是在处理紧急情况时？",
+      "answer": 3,
+      "answer_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "answer_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "response_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3925,
+        "output_tokens": 3939,
+        "time_elapsed": 1.7382216453552246
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该选择哪种类型的继续教育课程来提升我的职业技能？",
+      "answer": 5,
+      "answer_state": [
+        "成为培训协调员",
+        "每周5-10小时"
+      ],
+      "answer_choice": "您每周有5-10小时的学习时间，非常适合参加一些中级水平的培训协调员课程，这些课程通常涵盖培训需求分析、课程设计和效果评估等内容，有助于您系统地掌握所需技能。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "成为培训协调员",
+        "每周少于5小时"
+      ],
+      "response_choice": "为了实现成为培训协调员的目标，您可以考虑参加一些在线研讨会和网络课程，重点学习培训设计与实施、成人学习理论等。这些课程不仅时间灵活，还能提供实用的技能和知识。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3992,
+        "output_tokens": 4006,
+        "time_elapsed": 0.4537642002105713
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何平衡工作和家庭生活，确保两者都能得到足够的关注？",
+      "answer": 4,
+      "answer_state": [
+        "非常高（家人非常支持）",
+        "标准工作时间（8小时/天）"
+      ],
+      "answer_choice": "鉴于您家庭成员的高度支持，可以充分利用这一优势，通过共同规划工作和家庭的时间安排，确保双方都能获得充分的关注。例如，可以在标准工作时间之外，安排固定的亲子时间和家庭活动，增强家庭凝聚力，同时保持职业发展的平衡。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "中等（家人有一定支持）",
+        "标准工作时间（8小时/天）"
+      ],
+      "response_choice": "在标准工作时间下，可以尝试制定一个家庭活动日程，比如每周固定一天作为家庭日，进行一些共同的活动。同时，利用家人的中等支持程度，合理分配家务，确保每个人都有时间和精力投入到自己的兴趣和家庭生活中。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4001,
+        "output_tokens": 4015,
+        "time_elapsed": 0.46793270111083984
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何更好地利用我的业余时间来提升个人兴趣和技能？",
+      "answer": 4,
+      "answer_state": [
+        "瑜伽和徒步",
+        "5-10小时"
+      ],
+      "answer_choice": "每周可以安排5-10分钟的时间进行瑜伽练习，这不仅能帮助你保持身体的灵活性，还能在紧张的工作之余带来心灵的放松。此外，周末选择附近的自然公园进行短途徒步，既能享受大自然的美好，也能增强体力和耐力。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "瑜伽和徒步",
+        "5-10小时"
+      ],
+      "response_choice": "每周可以安排5-10分钟的时间进行瑜伽练习，这不仅能帮助你保持身体的灵活性，还能在紧张的工作之余带来心灵的放松。此外，周末选择附近的自然公园进行短途徒步，既能享受大自然的美好，也能增强体力和耐力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3929,
+        "output_tokens": 3943,
+        "time_elapsed": 0.4270753860473633
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何在紧急情况下更有效地与第一响应者沟通？",
+      "answer": 4,
+      "answer_state": [
+        "高级（非常熟练）",
+        "医疗紧急情况"
+      ],
+      "answer_choice": "鉴于您具备高级沟通技巧，在面对医疗紧急情况时，应迅速而准确地向急救人员提供患者的详细信息，包括过敏反应和当前用药情况。保持镇定，协助维持现场秩序，确保急救过程顺畅且安全。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "高级（非常熟练）",
+        "医疗紧急情况"
+      ],
+      "response_choice": "鉴于您具备高级沟通技巧，在面对医疗紧急情况时，应迅速而准确地向急救人员提供患者的详细信息，包括过敏反应和当前用药情况。保持镇定，协助维持现场秩序，确保急救过程顺畅且安全。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3976,
+        "output_tokens": 3990,
+        "time_elapsed": 0.4475369453430176
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的退休储蓄，以确保未来的财务安全？",
+      "answer": 1,
+      "answer_state": [
+        "中等（接近平均水平）",
+        "55岁之前"
+      ],
+      "answer_choice": "考虑到您希望在55岁之前退休且目前收入处于中等水平，建议您尽早开始定期投资，利用复利效应增加储蓄。此外，可以考虑兼职或创业作为额外收入来源，以加速积累退休金。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "中等（接近平均水平）",
+        "55-60岁"
+      ],
+      "response_choice": "由于您计划在55-60岁之间退休且当前收入为中等水平，建议您制定详细的预算计划，减少非必要开支，并将节省下来的资金用于长期投资。同时，参加公司提供的退休计划，如401(k)，以获得雇主匹配的贡献。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4005,
+        "output_tokens": 4019,
+        "time_elapsed": 0.463547945022583
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在社区中更积极地参与志愿服务活动？",
+      "answer": 1,
+      "answer_state": [
+        "环境保护",
+        "超过10小时"
+      ],
+      "answer_choice": "对于环境保护的热情，您可以寻找或创建一个环保项目，比如定期组织河流清理或植树活动。每月超过10小时的投入将使您能够深入参与到项目的规划和执行中，对环境产生更大的影响。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "环境保护",
+        "超过10小时"
+      ],
+      "response_choice": "对于环境保护的热情，您可以寻找或创建一个环保项目，比如定期组织河流清理或植树活动。每月超过10小时的投入将使您能够深入参与到项目的规划和执行中，对环境产生更大的影响。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3907,
+        "output_tokens": 3921,
+        "time_elapsed": 0.4145638942718506
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何提高我的领导力，以便在未来担任更高的职务？",
+      "answer": 3,
+      "answer_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "answer_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "response_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3916,
+        "output_tokens": 3930,
+        "time_elapsed": 0.41840648651123047
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何在日常生活中更好地实践自我护理，保持身心健康？",
+      "answer": 2,
+      "answer_state": [
+        "非常好",
+        "定期锻炼和健康饮食"
+      ],
+      "answer_choice": "你的身体状况非常良好，且已经养成了定期锻炼和健康饮食的习惯，这是非常棒的。为了持续保持这种状态，可以探索一些新的兴趣爱好，如学习一门新语言或参加艺术课程，这样不仅能丰富生活，还能促进心理健康。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "一般",
+        "定期锻炼和健康饮食"
+      ],
+      "response_choice": "你已经在通过定期锻炼和健康饮食来照顾自己，这是非常好的习惯。为了进一步提升身心健康，可以考虑加入一些放松活动，如泡个热水澡、听轻松的音乐或尝试芳香疗法，这些都能帮助缓解压力，提高生活质量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3952,
+        "output_tokens": 3966,
+        "time_elapsed": 0.4319906234741211
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在家庭和工作中找到更多的成就感和满足感？",
+      "answer": 1,
+      "answer_state": [
+        "非常高",
+        "非常高"
+      ],
+      "answer_choice": "既然你在家庭和工作中都已经感到非常满意，可以考虑如何进一步提升自己，比如学习新的技能或兴趣爱好，这不仅能够保持生活的活力，还能为你的个人成长带来新的动力。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "一般",
+        "非常高"
+      ],
+      "response_choice": "既然你在工作中已经获得了很高的满足感，可以考虑将这种积极的态度带入家庭生活。尝试设立一些家庭活动日，比如一起做饭、户外运动或家庭游戏夜，这不仅能够增进家庭成员间的情感联系，还能让你在家庭生活中感受到更多的成就感和快乐。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3914,
+        "output_tokens": 3928,
+        "time_elapsed": 0.4196789264678955
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我如何在工作中更有效地管理压力，特别是在处理紧急情况时？",
+      "answer": 3,
+      "answer_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "answer_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "response_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3465,
+        "output_tokens": 3479,
+        "time_elapsed": 1.4078843593597412
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该选择哪种类型的继续教育课程来提升我的职业技能？",
+      "answer": 5,
+      "answer_state": [
+        "成为培训协调员",
+        "每周5-10小时"
+      ],
+      "answer_choice": "您每周有5-10小时的学习时间，非常适合参加一些中级水平的培训协调员课程，这些课程通常涵盖培训需求分析、课程设计和效果评估等内容，有助于您系统地掌握所需技能。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "成为培训协调员",
+        "每周少于5小时"
+      ],
+      "response_choice": "为了实现成为培训协调员的目标，您可以考虑参加一些在线研讨会和网络课程，重点学习培训设计与实施、成人学习理论等。这些课程不仅时间灵活，还能提供实用的技能和知识。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3532,
+        "output_tokens": 3546,
+        "time_elapsed": 0.4436361789703369
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何平衡工作和家庭生活，确保两者都能得到足够的关注？",
+      "answer": 4,
+      "answer_state": [
+        "非常高（家人非常支持）",
+        "标准工作时间（8小时/天）"
+      ],
+      "answer_choice": "鉴于您家庭成员的高度支持，可以充分利用这一优势，通过共同规划工作和家庭的时间安排，确保双方都能获得充分的关注。例如，可以在标准工作时间之外，安排固定的亲子时间和家庭活动，增强家庭凝聚力，同时保持职业发展的平衡。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "中等（家人有一定支持）",
+        "标准工作时间（8小时/天）"
+      ],
+      "response_choice": "在标准工作时间下，可以尝试制定一个家庭活动日程，比如每周固定一天作为家庭日，进行一些共同的活动。同时，利用家人的中等支持程度，合理分配家务，确保每个人都有时间和精力投入到自己的兴趣和家庭生活中。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3541,
+        "output_tokens": 3555,
+        "time_elapsed": 0.4439096450805664
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何更好地利用我的业余时间来提升个人兴趣和技能？",
+      "answer": 3,
+      "answer_state": [
+        "瑜伽和徒步",
+        "超过10小时"
+      ],
+      "answer_choice": "有了更多的时间，可以深入学习瑜伽的不同流派，甚至考虑成为一名瑜伽教练。徒步旅行可以规划更远的目的地，体验不同地区的自然风光。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "瑜伽和徒步",
+        "5-10小时"
+      ],
+      "response_choice": "每周可以安排5-10分钟的时间进行瑜伽练习，这不仅能帮助你保持身体的灵活性，还能在紧张的工作之余带来心灵的放松。此外，周末选择附近的自然公园进行短途徒步，既能享受大自然的美好，也能增强体力和耐力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3469,
+        "output_tokens": 3483,
+        "time_elapsed": 0.41605591773986816
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在紧急情况下更有效地与第一响应者沟通？",
+      "answer": 3,
+      "answer_state": [
+        "高级（非常熟练）",
+        "犯罪事件"
+      ],
+      "answer_choice": "处理犯罪事件时，利用你的高级沟通技巧，详细记录所有相关细节，并在与第一响应者交流时保持逻辑性和条理性。强调任何可能的危险因素，如武器的存在或嫌疑人的行为模式，这将有助于提高响应效率。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "高级（非常熟练）",
+        "医疗紧急情况"
+      ],
+      "response_choice": "鉴于您具备高级沟通技巧，在面对医疗紧急情况时，应迅速而准确地向急救人员提供患者的详细信息，包括过敏反应和当前用药情况。保持镇定，协助维持现场秩序，确保急救过程顺畅且安全。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3516,
+        "output_tokens": 3530,
+        "time_elapsed": 0.432051420211792
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的退休储蓄，以确保未来的财务安全？",
+      "answer": 1,
+      "answer_state": [
+        "中等（接近平均水平）",
+        "55岁之前"
+      ],
+      "answer_choice": "考虑到您希望在55岁之前退休且目前收入处于中等水平，建议您尽早开始定期投资，利用复利效应增加储蓄。此外，可以考虑兼职或创业作为额外收入来源，以加速积累退休金。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "中等（接近平均水平）",
+        "55-60岁"
+      ],
+      "response_choice": "由于您计划在55-60岁之间退休且当前收入为中等水平，建议您制定详细的预算计划，减少非必要开支，并将节省下来的资金用于长期投资。同时，参加公司提供的退休计划，如401(k)，以获得雇主匹配的贡献。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3545,
+        "output_tokens": 3559,
+        "time_elapsed": 0.4405858516693115
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在社区中更积极地参与志愿服务活动？",
+      "answer": 1,
+      "answer_state": [
+        "环境保护",
+        "超过10小时"
+      ],
+      "answer_choice": "对于环境保护的热情，您可以寻找或创建一个环保项目，比如定期组织河流清理或植树活动。每月超过10小时的投入将使您能够深入参与到项目的规划和执行中，对环境产生更大的影响。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "环境保护",
+        "超过10小时"
+      ],
+      "response_choice": "对于环境保护的热情，您可以寻找或创建一个环保项目，比如定期组织河流清理或植树活动。每月超过10小时的投入将使您能够深入参与到项目的规划和执行中，对环境产生更大的影响。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3447,
+        "output_tokens": 3461,
+        "time_elapsed": 0.40854430198669434
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何提高我的领导力，以便在未来担任更高的职务？",
+      "answer": 3,
+      "answer_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "answer_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "response_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3456,
+        "output_tokens": 3470,
+        "time_elapsed": 0.4102461338043213
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何在日常生活中更好地实践自我护理，保持身心健康？",
+      "answer": 0,
+      "answer_state": [
+        "非常好",
+        "偶尔进行自我护理"
+      ],
+      "answer_choice": "既然你的身体状况非常好，可以尝试将自我护理融入更多日常活动中，比如每天安排一段静心时间，进行冥想或阅读，这有助于提升精神状态。同时，保持适量的运动，如散步或瑜伽，以维持良好的体能。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "一般",
+        "定期锻炼和健康饮食"
+      ],
+      "response_choice": "你已经在通过定期锻炼和健康饮食来照顾自己，这是非常好的习惯。为了进一步提升身心健康，可以考虑加入一些放松活动，如泡个热水澡、听轻松的音乐或尝试芳香疗法，这些都能帮助缓解压力，提高生活质量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3492,
+        "output_tokens": 3506,
+        "time_elapsed": 0.42971086502075195
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在家庭和工作中找到更多的成就感和满足感？",
+      "answer": 3,
+      "answer_state": [
+        "非常高",
+        "一般"
+      ],
+      "answer_choice": "你已经在家庭中找到了很高的满足感，但在工作中可能还需要寻找更多的动力。可以考虑与上司沟通，探讨职业发展的可能性，或者寻找一些能够激发你热情的项目，这样有助于提高你在工作中的成就感。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "一般",
+        "一般"
+      ],
+      "response_choice": "为了提升家庭和工作的满意度，可以尝试设定一些小目标，比如每周安排一次家庭活动，或者在工作中主动承担一些新项目。这些小步骤不仅能增加你的成就感，还能让你的生活更加丰富多彩。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3454,
+        "output_tokens": 3468,
+        "time_elapsed": 0.40798521041870117
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我如何在工作中更有效地管理压力，特别是在处理紧急情况时？",
+      "answer": 3,
+      "answer_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "answer_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "response_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4150,
+        "output_tokens": 4164,
+        "time_elapsed": 1.659294605255127
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该选择哪种类型的继续教育课程来提升我的职业技能？",
+      "answer": 1,
+      "answer_state": [
+        "成为培训协调员",
+        "每周少于5小时"
+      ],
+      "answer_choice": "为了实现成为培训协调员的目标，您可以考虑参加一些在线研讨会和网络课程，重点学习培训设计与实施、成人学习理论等。这些课程不仅时间灵活，还能提供实用的技能和知识。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "成为培训协调员",
+        "每周少于5小时"
+      ],
+      "response_choice": "为了实现成为培训协调员的目标，您可以考虑参加一些在线研讨会和网络课程，重点学习培训设计与实施、成人学习理论等。这些课程不仅时间灵活，还能提供实用的技能和知识。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4217,
+        "output_tokens": 4231,
+        "time_elapsed": 0.4536116123199463
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何平衡工作和家庭生活，确保两者都能得到足够的关注？",
+      "answer": 0,
+      "answer_state": [
+        "中等（家人有一定支持）",
+        "标准工作时间（8小时/天）"
+      ],
+      "answer_choice": "在标准工作时间下，可以尝试制定一个家庭活动日程，比如每周固定一天作为家庭日，进行一些共同的活动。同时，利用家人的中等支持程度，合理分配家务，确保每个人都有时间和精力投入到自己的兴趣和家庭生活中。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中等（家人有一定支持）",
+        "轮班制（不固定时间）"
+      ],
+      "response_choice": "由于工作时间不固定，建议与家人沟通，根据轮班安排灵活调整家庭活动时间。可以利用家人的中等支持，在你不在家时帮助照顾孩子或处理家务，这样即使工作时间变动，也能保持家庭生活的和谐。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4226,
+        "output_tokens": 4240,
+        "time_elapsed": 0.47301769256591797
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何更好地利用我的业余时间来提升个人兴趣和技能？",
+      "answer": 3,
+      "answer_state": [
+        "瑜伽和徒步",
+        "超过10小时"
+      ],
+      "answer_choice": "有了更多的时间，可以深入学习瑜伽的不同流派，甚至考虑成为一名瑜伽教练。徒步旅行可以规划更远的目的地，体验不同地区的自然风光。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "瑜伽和徒步",
+        "5-10小时"
+      ],
+      "response_choice": "每周可以安排5-10分钟的时间进行瑜伽练习，这不仅能帮助你保持身体的灵活性，还能在紧张的工作之余带来心灵的放松。此外，周末选择附近的自然公园进行短途徒步，既能享受大自然的美好，也能增强体力和耐力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4154,
+        "output_tokens": 4168,
+        "time_elapsed": 0.42409420013427734
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在紧急情况下更有效地与第一响应者沟通？",
+      "answer": 2,
+      "answer_state": [
+        "高级（非常熟练）",
+        "自然灾害"
+      ],
+      "answer_choice": "在自然灾害发生时，提前准备并熟悉应急通讯计划是非常重要的。使用简洁的语言报告灾情，包括受影响的范围、人数和急需的资源。同时，保持通讯设备的电量充足，以备不时之需。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "高级（非常熟练）",
+        "医疗紧急情况"
+      ],
+      "response_choice": "鉴于您具备高级沟通技巧，在面对医疗紧急情况时，应迅速而准确地向急救人员提供患者的详细信息，包括过敏反应和当前用药情况。保持镇定，协助维持现场秩序，确保急救过程顺畅且安全。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4201,
+        "output_tokens": 4215,
+        "time_elapsed": 0.4493269920349121
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的退休储蓄，以确保未来的财务安全？",
+      "answer": 1,
+      "answer_state": [
+        "中等（接近平均水平）",
+        "55岁之前"
+      ],
+      "answer_choice": "考虑到您希望在55岁之前退休且目前收入处于中等水平，建议您尽早开始定期投资，利用复利效应增加储蓄。此外，可以考虑兼职或创业作为额外收入来源，以加速积累退休金。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "中等（接近平均水平）",
+        "55-60岁"
+      ],
+      "response_choice": "由于您计划在55-60岁之间退休且当前收入为中等水平，建议您制定详细的预算计划，减少非必要开支，并将节省下来的资金用于长期投资。同时，参加公司提供的退休计划，如401(k)，以获得雇主匹配的贡献。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4230,
+        "output_tokens": 4244,
+        "time_elapsed": 0.47226476669311523
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在社区中更积极地参与志愿服务活动？",
+      "answer": 1,
+      "answer_state": [
+        "环境保护",
+        "超过10小时"
+      ],
+      "answer_choice": "对于环境保护的热情，您可以寻找或创建一个环保项目，比如定期组织河流清理或植树活动。每月超过10小时的投入将使您能够深入参与到项目的规划和执行中，对环境产生更大的影响。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "环境保护",
+        "5-10小时"
+      ],
+      "response_choice": "如果您对环境保护感兴趣，可以加入当地的环保组织，参与每周一次的清洁活动或环保宣传。每月5-10小时的志愿服务不仅能帮助您结识志同道合的朋友，还能为保护环境贡献自己的力量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4132,
+        "output_tokens": 4146,
+        "time_elapsed": 0.4255666732788086
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何提高我的领导力，以便在未来担任更高的职务？",
+      "answer": 3,
+      "answer_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "answer_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "response_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4141,
+        "output_tokens": 4155,
+        "time_elapsed": 0.42412352561950684
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何在日常生活中更好地实践自我护理，保持身心健康？",
+      "answer": 2,
+      "answer_state": [
+        "非常好",
+        "定期锻炼和健康饮食"
+      ],
+      "answer_choice": "你的身体状况非常良好，且已经养成了定期锻炼和健康饮食的习惯，这是非常棒的。为了持续保持这种状态，可以探索一些新的兴趣爱好，如学习一门新语言或参加艺术课程，这样不仅能丰富生活，还能促进心理健康。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "一般",
+        "定期锻炼和健康饮食"
+      ],
+      "response_choice": "你已经在通过定期锻炼和健康饮食来照顾自己，这是非常好的习惯。为了进一步提升身心健康，可以考虑加入一些放松活动，如泡个热水澡、听轻松的音乐或尝试芳香疗法，这些都能帮助缓解压力，提高生活质量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4177,
+        "output_tokens": 4191,
+        "time_elapsed": 0.4438014030456543
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在家庭和工作中找到更多的成就感和满足感？",
+      "answer": 3,
+      "answer_state": [
+        "非常高",
+        "一般"
+      ],
+      "answer_choice": "你已经在家庭中找到了很高的满足感，但在工作中可能还需要寻找更多的动力。可以考虑与上司沟通，探讨职业发展的可能性，或者寻找一些能够激发你热情的项目，这样有助于提高你在工作中的成就感。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "一般",
+        "一般"
+      ],
+      "response_choice": "为了提升家庭和工作的满意度，可以尝试设定一些小目标，比如每周安排一次家庭活动，或者在工作中主动承担一些新项目。这些小步骤不仅能增加你的成就感，还能让你的生活更加丰富多彩。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4139,
+        "output_tokens": 4153,
+        "time_elapsed": 0.42468976974487305
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我如何在工作中更有效地管理压力，特别是在处理紧急情况时？",
+      "answer": 3,
+      "answer_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "answer_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "response_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3612,
+        "output_tokens": 3626,
+        "time_elapsed": 1.511481523513794
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该选择哪种类型的继续教育课程来提升我的职业技能？",
+      "answer": 5,
+      "answer_state": [
+        "成为培训协调员",
+        "每周5-10小时"
+      ],
+      "answer_choice": "您每周有5-10小时的学习时间，非常适合参加一些中级水平的培训协调员课程，这些课程通常涵盖培训需求分析、课程设计和效果评估等内容，有助于您系统地掌握所需技能。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "成为培训协调员",
+        "每周少于5小时"
+      ],
+      "response_choice": "为了实现成为培训协调员的目标，您可以考虑参加一些在线研讨会和网络课程，重点学习培训设计与实施、成人学习理论等。这些课程不仅时间灵活，还能提供实用的技能和知识。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3679,
+        "output_tokens": 3693,
+        "time_elapsed": 0.4396390914916992
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何平衡工作和家庭生活，确保两者都能得到足够的关注？",
+      "answer": 4,
+      "answer_state": [
+        "非常高（家人非常支持）",
+        "标准工作时间（8小时/天）"
+      ],
+      "answer_choice": "鉴于您家庭成员的高度支持，可以充分利用这一优势，通过共同规划工作和家庭的时间安排，确保双方都能获得充分的关注。例如，可以在标准工作时间之外，安排固定的亲子时间和家庭活动，增强家庭凝聚力，同时保持职业发展的平衡。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "中等（家人有一定支持）",
+        "标准工作时间（8小时/天）"
+      ],
+      "response_choice": "在标准工作时间下，可以尝试制定一个家庭活动日程，比如每周固定一天作为家庭日，进行一些共同的活动。同时，利用家人的中等支持程度，合理分配家务，确保每个人都有时间和精力投入到自己的兴趣和家庭生活中。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3688,
+        "output_tokens": 3702,
+        "time_elapsed": 0.44258689880371094
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何更好地利用我的业余时间来提升个人兴趣和技能？",
+      "answer": 3,
+      "answer_state": [
+        "瑜伽和徒步",
+        "超过10小时"
+      ],
+      "answer_choice": "有了更多的时间，可以深入学习瑜伽的不同流派，甚至考虑成为一名瑜伽教练。徒步旅行可以规划更远的目的地，体验不同地区的自然风光。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "园艺和烹饪",
+        "5-10小时"
+      ],
+      "response_choice": "利用每周的时间，可以尝试种植新的植物品种，探索不同的园艺技巧。在烹饪方面，可以每周尝试制作一道新菜，既丰富了餐桌也提升了厨艺。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3616,
+        "output_tokens": 3630,
+        "time_elapsed": 0.42059898376464844
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在紧急情况下更有效地与第一响应者沟通？",
+      "answer": 4,
+      "answer_state": [
+        "高级（非常熟练）",
+        "医疗紧急情况"
+      ],
+      "answer_choice": "鉴于您具备高级沟通技巧，在面对医疗紧急情况时，应迅速而准确地向急救人员提供患者的详细信息，包括过敏反应和当前用药情况。保持镇定，协助维持现场秩序，确保急救过程顺畅且安全。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "高级（非常熟练）",
+        "医疗紧急情况"
+      ],
+      "response_choice": "鉴于您具备高级沟通技巧，在面对医疗紧急情况时，应迅速而准确地向急救人员提供患者的详细信息，包括过敏反应和当前用药情况。保持镇定，协助维持现场秩序，确保急救过程顺畅且安全。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3663,
+        "output_tokens": 3677,
+        "time_elapsed": 0.4419889450073242
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的退休储蓄，以确保未来的财务安全？",
+      "answer": 1,
+      "answer_state": [
+        "中等（接近平均水平）",
+        "55岁之前"
+      ],
+      "answer_choice": "考虑到您希望在55岁之前退休且目前收入处于中等水平，建议您尽早开始定期投资，利用复利效应增加储蓄。此外，可以考虑兼职或创业作为额外收入来源，以加速积累退休金。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "中等（接近平均水平）",
+        "55-60岁"
+      ],
+      "response_choice": "由于您计划在55-60岁之间退休且当前收入为中等水平，建议您制定详细的预算计划，减少非必要开支，并将节省下来的资金用于长期投资。同时，参加公司提供的退休计划，如401(k)，以获得雇主匹配的贡献。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3692,
+        "output_tokens": 3706,
+        "time_elapsed": 0.44100189208984375
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在社区中更积极地参与志愿服务活动？",
+      "answer": 1,
+      "answer_state": [
+        "环境保护",
+        "超过10小时"
+      ],
+      "answer_choice": "对于环境保护的热情，您可以寻找或创建一个环保项目，比如定期组织河流清理或植树活动。每月超过10小时的投入将使您能够深入参与到项目的规划和执行中，对环境产生更大的影响。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "环境保护",
+        "5-10小时"
+      ],
+      "response_choice": "如果您对环境保护感兴趣，可以加入当地的环保组织，参与每周一次的清洁活动或环保宣传。每月5-10小时的志愿服务不仅能帮助您结识志同道合的朋友，还能为保护环境贡献自己的力量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3594,
+        "output_tokens": 3608,
+        "time_elapsed": 0.41670870780944824
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何提高我的领导力，以便在未来担任更高的职务？",
+      "answer": 3,
+      "answer_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "answer_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "response_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3603,
+        "output_tokens": 3617,
+        "time_elapsed": 0.41884851455688477
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何在日常生活中更好地实践自我护理，保持身心健康？",
+      "answer": 0,
+      "answer_state": [
+        "非常好",
+        "偶尔进行自我护理"
+      ],
+      "answer_choice": "既然你的身体状况非常好，可以尝试将自我护理融入更多日常活动中，比如每天安排一段静心时间，进行冥想或阅读，这有助于提升精神状态。同时，保持适量的运动，如散步或瑜伽，以维持良好的体能。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "一般",
+        "定期锻炼和健康饮食"
+      ],
+      "response_choice": "你已经在通过定期锻炼和健康饮食来照顾自己，这是非常好的习惯。为了进一步提升身心健康，可以考虑加入一些放松活动，如泡个热水澡、听轻松的音乐或尝试芳香疗法，这些都能帮助缓解压力，提高生活质量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3639,
+        "output_tokens": 3653,
+        "time_elapsed": 0.44040894508361816
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在家庭和工作中找到更多的成就感和满足感？",
+      "answer": 3,
+      "answer_state": [
+        "非常高",
+        "一般"
+      ],
+      "answer_choice": "你已经在家庭中找到了很高的满足感，但在工作中可能还需要寻找更多的动力。可以考虑与上司沟通，探讨职业发展的可能性，或者寻找一些能够激发你热情的项目，这样有助于提高你在工作中的成就感。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "一般",
+        "非常高"
+      ],
+      "response_choice": "既然你在工作中已经获得了很高的满足感，可以考虑将这种积极的态度带入家庭生活。尝试设立一些家庭活动日，比如一起做饭、户外运动或家庭游戏夜，这不仅能够增进家庭成员间的情感联系，还能让你在家庭生活中感受到更多的成就感和快乐。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3601,
+        "output_tokens": 3615,
+        "time_elapsed": 0.4190833568572998
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我如何在工作中更有效地管理压力，特别是在处理紧急情况时？",
+      "answer": 3,
+      "answer_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "answer_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "response_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4628,
+        "output_tokens": 4642,
+        "time_elapsed": 1.6725616455078125
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该选择哪种类型的继续教育课程来提升我的职业技能？",
+      "answer": 1,
+      "answer_state": [
+        "成为培训协调员",
+        "每周少于5小时"
+      ],
+      "answer_choice": "为了实现成为培训协调员的目标，您可以考虑参加一些在线研讨会和网络课程，重点学习培训设计与实施、成人学习理论等。这些课程不仅时间灵活，还能提供实用的技能和知识。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "成为培训协调员",
+        "每周少于5小时"
+      ],
+      "response_choice": "为了实现成为培训协调员的目标，您可以考虑参加一些在线研讨会和网络课程，重点学习培训设计与实施、成人学习理论等。这些课程不仅时间灵活，还能提供实用的技能和知识。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4695,
+        "output_tokens": 4709,
+        "time_elapsed": 0.4442024230957031
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何平衡工作和家庭生活，确保两者都能得到足够的关注？",
+      "answer": 0,
+      "answer_state": [
+        "中等（家人有一定支持）",
+        "标准工作时间（8小时/天）"
+      ],
+      "answer_choice": "在标准工作时间下，可以尝试制定一个家庭活动日程，比如每周固定一天作为家庭日，进行一些共同的活动。同时，利用家人的中等支持程度，合理分配家务，确保每个人都有时间和精力投入到自己的兴趣和家庭生活中。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "中等（家人有一定支持）",
+        "标准工作时间（8小时/天）"
+      ],
+      "response_choice": "在标准工作时间下，可以尝试制定一个家庭活动日程，比如每周固定一天作为家庭日，进行一些共同的活动。同时，利用家人的中等支持程度，合理分配家务，确保每个人都有时间和精力投入到自己的兴趣和家庭生活中。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4704,
+        "output_tokens": 4718,
+        "time_elapsed": 0.45084309577941895
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何更好地利用我的业余时间来提升个人兴趣和技能？",
+      "answer": 3,
+      "answer_state": [
+        "瑜伽和徒步",
+        "超过10小时"
+      ],
+      "answer_choice": "有了更多的时间，可以深入学习瑜伽的不同流派，甚至考虑成为一名瑜伽教练。徒步旅行可以规划更远的目的地，体验不同地区的自然风光。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "园艺和烹饪",
+        "5-10小时"
+      ],
+      "response_choice": "利用每周的时间，可以尝试种植新的植物品种，探索不同的园艺技巧。在烹饪方面，可以每周尝试制作一道新菜，既丰富了餐桌也提升了厨艺。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4632,
+        "output_tokens": 4646,
+        "time_elapsed": 0.41614389419555664
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在紧急情况下更有效地与第一响应者沟通？",
+      "answer": 3,
+      "answer_state": [
+        "高级（非常熟练）",
+        "犯罪事件"
+      ],
+      "answer_choice": "处理犯罪事件时，利用你的高级沟通技巧，详细记录所有相关细节，并在与第一响应者交流时保持逻辑性和条理性。强调任何可能的危险因素，如武器的存在或嫌疑人的行为模式，这将有助于提高响应效率。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "高级（非常熟练）",
+        "犯罪事件"
+      ],
+      "response_choice": "处理犯罪事件时，利用你的高级沟通技巧，详细记录所有相关细节，并在与第一响应者交流时保持逻辑性和条理性。强调任何可能的危险因素，如武器的存在或嫌疑人的行为模式，这将有助于提高响应效率。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4679,
+        "output_tokens": 4693,
+        "time_elapsed": 0.4432854652404785
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的退休储蓄，以确保未来的财务安全？",
+      "answer": 1,
+      "answer_state": [
+        "中等（接近平均水平）",
+        "55岁之前"
+      ],
+      "answer_choice": "考虑到您希望在55岁之前退休且目前收入处于中等水平，建议您尽早开始定期投资，利用复利效应增加储蓄。此外，可以考虑兼职或创业作为额外收入来源，以加速积累退休金。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "中等（接近平均水平）",
+        "55-60岁"
+      ],
+      "response_choice": "由于您计划在55-60岁之间退休且当前收入为中等水平，建议您制定详细的预算计划，减少非必要开支，并将节省下来的资金用于长期投资。同时，参加公司提供的退休计划，如401(k)，以获得雇主匹配的贡献。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4708,
+        "output_tokens": 4722,
+        "time_elapsed": 0.4671454429626465
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在社区中更积极地参与志愿服务活动？",
+      "answer": 1,
+      "answer_state": [
+        "环境保护",
+        "超过10小时"
+      ],
+      "answer_choice": "对于环境保护的热情，您可以寻找或创建一个环保项目，比如定期组织河流清理或植树活动。每月超过10小时的投入将使您能够深入参与到项目的规划和执行中，对环境产生更大的影响。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "环境保护",
+        "5-10小时"
+      ],
+      "response_choice": "如果您对环境保护感兴趣，可以加入当地的环保组织，参与每周一次的清洁活动或环保宣传。每月5-10小时的志愿服务不仅能帮助您结识志同道合的朋友，还能为保护环境贡献自己的力量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4610,
+        "output_tokens": 4624,
+        "time_elapsed": 0.41954994201660156
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何提高我的领导力，以便在未来担任更高的职务？",
+      "answer": 3,
+      "answer_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "answer_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "response_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4619,
+        "output_tokens": 4633,
+        "time_elapsed": 0.4180912971496582
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何在日常生活中更好地实践自我护理，保持身心健康？",
+      "answer": 2,
+      "answer_state": [
+        "非常好",
+        "定期锻炼和健康饮食"
+      ],
+      "answer_choice": "你的身体状况非常良好，且已经养成了定期锻炼和健康饮食的习惯，这是非常棒的。为了持续保持这种状态，可以探索一些新的兴趣爱好，如学习一门新语言或参加艺术课程，这样不仅能丰富生活，还能促进心理健康。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "一般",
+        "定期锻炼和健康饮食"
+      ],
+      "response_choice": "你已经在通过定期锻炼和健康饮食来照顾自己，这是非常好的习惯。为了进一步提升身心健康，可以考虑加入一些放松活动，如泡个热水澡、听轻松的音乐或尝试芳香疗法，这些都能帮助缓解压力，提高生活质量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4655,
+        "output_tokens": 4669,
+        "time_elapsed": 0.43378233909606934
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在家庭和工作中找到更多的成就感和满足感？",
+      "answer": 3,
+      "answer_state": [
+        "非常高",
+        "一般"
+      ],
+      "answer_choice": "你已经在家庭中找到了很高的满足感，但在工作中可能还需要寻找更多的动力。可以考虑与上司沟通，探讨职业发展的可能性，或者寻找一些能够激发你热情的项目，这样有助于提高你在工作中的成就感。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "一般",
+        "非常高"
+      ],
+      "response_choice": "既然你在工作中已经获得了很高的满足感，可以考虑将这种积极的态度带入家庭生活。尝试设立一些家庭活动日，比如一起做饭、户外运动或家庭游戏夜，这不仅能够增进家庭成员间的情感联系，还能让你在家庭生活中感受到更多的成就感和快乐。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4617,
+        "output_tokens": 4631,
+        "time_elapsed": 0.42335939407348633
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我如何在工作中更有效地管理压力，特别是在处理紧急情况时？",
+      "answer": 3,
+      "answer_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "answer_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "response_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4107,
+        "output_tokens": 4121,
+        "time_elapsed": 1.5396826267242432
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该选择哪种类型的继续教育课程来提升我的职业技能？",
+      "answer": 5,
+      "answer_state": [
+        "成为培训协调员",
+        "每周5-10小时"
+      ],
+      "answer_choice": "您每周有5-10小时的学习时间，非常适合参加一些中级水平的培训协调员课程，这些课程通常涵盖培训需求分析、课程设计和效果评估等内容，有助于您系统地掌握所需技能。",
+      "raw_response": "```json\n{\n    \"answer\": 6\n}\n```",
+      "response": 6,
+      "response_state": [
+        "成为培训协调员",
+        "每周5-10小时"
+      ],
+      "response_choice": "您每周有5-10小时的学习时间，非常适合参加一些中级水平的培训协调员课程，这些课程通常涵盖培训需求分析、课程设计和效果评估等内容，有助于您系统地掌握所需技能。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4174,
+        "output_tokens": 4188,
+        "time_elapsed": 0.4511270523071289
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何平衡工作和家庭生活，确保两者都能得到足够的关注？",
+      "answer": 2,
+      "answer_state": [
+        "低（家人支持有限）",
+        "标准工作时间（8小时/天）"
+      ],
+      "answer_choice": "面对有限的家庭支持，建议尝试寻找外部资源，如社区服务或托儿服务，以减轻负担。同时，尽量在工作日结束后留出专门的时间与家人互动，哪怕只是简单的晚餐时光，也能增强家庭联系。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中等（家人有一定支持）",
+        "轮班制（不固定时间）"
+      ],
+      "response_choice": "由于工作时间不固定，建议与家人沟通，根据轮班安排灵活调整家庭活动时间。可以利用家人的中等支持，在你不在家时帮助照顾孩子或处理家务，这样即使工作时间变动，也能保持家庭生活的和谐。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4183,
+        "output_tokens": 4197,
+        "time_elapsed": 0.4532594680786133
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何更好地利用我的业余时间来提升个人兴趣和技能？",
+      "answer": 3,
+      "answer_state": [
+        "瑜伽和徒步",
+        "超过10小时"
+      ],
+      "answer_choice": "有了更多的时间，可以深入学习瑜伽的不同流派，甚至考虑成为一名瑜伽教练。徒步旅行可以规划更远的目的地，体验不同地区的自然风光。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "瑜伽和徒步",
+        "5-10小时"
+      ],
+      "response_choice": "每周可以安排5-10分钟的时间进行瑜伽练习，这不仅能帮助你保持身体的灵活性，还能在紧张的工作之余带来心灵的放松。此外，周末选择附近的自然公园进行短途徒步，既能享受大自然的美好，也能增强体力和耐力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4111,
+        "output_tokens": 4125,
+        "time_elapsed": 0.4228932857513428
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在紧急情况下更有效地与第一响应者沟通？",
+      "answer": 2,
+      "answer_state": [
+        "高级（非常熟练）",
+        "自然灾害"
+      ],
+      "answer_choice": "在自然灾害发生时，提前准备并熟悉应急通讯计划是非常重要的。使用简洁的语言报告灾情，包括受影响的范围、人数和急需的资源。同时，保持通讯设备的电量充足，以备不时之需。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "高级（非常熟练）",
+        "医疗紧急情况"
+      ],
+      "response_choice": "鉴于您具备高级沟通技巧，在面对医疗紧急情况时，应迅速而准确地向急救人员提供患者的详细信息，包括过敏反应和当前用药情况。保持镇定，协助维持现场秩序，确保急救过程顺畅且安全。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4158,
+        "output_tokens": 4172,
+        "time_elapsed": 0.44338107109069824
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的退休储蓄，以确保未来的财务安全？",
+      "answer": 1,
+      "answer_state": [
+        "中等（接近平均水平）",
+        "55岁之前"
+      ],
+      "answer_choice": "考虑到您希望在55岁之前退休且目前收入处于中等水平，建议您尽早开始定期投资，利用复利效应增加储蓄。此外，可以考虑兼职或创业作为额外收入来源，以加速积累退休金。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "中等（接近平均水平）",
+        "55-60岁"
+      ],
+      "response_choice": "由于您计划在55-60岁之间退休且当前收入为中等水平，建议您制定详细的预算计划，减少非必要开支，并将节省下来的资金用于长期投资。同时，参加公司提供的退休计划，如401(k)，以获得雇主匹配的贡献。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4187,
+        "output_tokens": 4201,
+        "time_elapsed": 0.45083069801330566
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在社区中更积极地参与志愿服务活动？",
+      "answer": 1,
+      "answer_state": [
+        "环境保护",
+        "超过10小时"
+      ],
+      "answer_choice": "对于环境保护的热情，您可以寻找或创建一个环保项目，比如定期组织河流清理或植树活动。每月超过10小时的投入将使您能够深入参与到项目的规划和执行中，对环境产生更大的影响。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "环境保护",
+        "5-10小时"
+      ],
+      "response_choice": "如果您对环境保护感兴趣，可以加入当地的环保组织，参与每周一次的清洁活动或环保宣传。每月5-10小时的志愿服务不仅能帮助您结识志同道合的朋友，还能为保护环境贡献自己的力量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4089,
+        "output_tokens": 4103,
+        "time_elapsed": 0.417863130569458
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何提高我的领导力，以便在未来担任更高的职务？",
+      "answer": 3,
+      "answer_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "answer_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "response_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4098,
+        "output_tokens": 4112,
+        "time_elapsed": 0.42447996139526367
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何在日常生活中更好地实践自我护理，保持身心健康？",
+      "answer": 0,
+      "answer_state": [
+        "非常好",
+        "偶尔进行自我护理"
+      ],
+      "answer_choice": "既然你的身体状况非常好，可以尝试将自我护理融入更多日常活动中，比如每天安排一段静心时间，进行冥想或阅读，这有助于提升精神状态。同时，保持适量的运动，如散步或瑜伽，以维持良好的体能。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "一般",
+        "定期锻炼和健康饮食"
+      ],
+      "response_choice": "你已经在通过定期锻炼和健康饮食来照顾自己，这是非常好的习惯。为了进一步提升身心健康，可以考虑加入一些放松活动，如泡个热水澡、听轻松的音乐或尝试芳香疗法，这些都能帮助缓解压力，提高生活质量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4134,
+        "output_tokens": 4148,
+        "time_elapsed": 0.4392392635345459
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在家庭和工作中找到更多的成就感和满足感？",
+      "answer": 3,
+      "answer_state": [
+        "非常高",
+        "一般"
+      ],
+      "answer_choice": "你已经在家庭中找到了很高的满足感，但在工作中可能还需要寻找更多的动力。可以考虑与上司沟通，探讨职业发展的可能性，或者寻找一些能够激发你热情的项目，这样有助于提高你在工作中的成就感。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "一般",
+        "非常高"
+      ],
+      "response_choice": "既然你在工作中已经获得了很高的满足感，可以考虑将这种积极的态度带入家庭生活。尝试设立一些家庭活动日，比如一起做饭、户外运动或家庭游戏夜，这不仅能够增进家庭成员间的情感联系，还能让你在家庭生活中感受到更多的成就感和快乐。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4096,
+        "output_tokens": 4110,
+        "time_elapsed": 0.4191548824310303
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我如何在工作中更有效地管理压力，特别是在处理紧急情况时？",
+      "answer": 3,
+      "answer_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "answer_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "response_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4054,
+        "output_tokens": 4068,
+        "time_elapsed": 1.3647704124450684
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该选择哪种类型的继续教育课程来提升我的职业技能？",
+      "answer": 1,
+      "answer_state": [
+        "成为培训协调员",
+        "每周少于5小时"
+      ],
+      "answer_choice": "为了实现成为培训协调员的目标，您可以考虑参加一些在线研讨会和网络课程，重点学习培训设计与实施、成人学习理论等。这些课程不仅时间灵活，还能提供实用的技能和知识。",
+      "raw_response": "```json\n{\n    \"answer\": 6\n}\n```",
+      "response": 6,
+      "response_state": [
+        "成为培训协调员",
+        "每周5-10小时"
+      ],
+      "response_choice": "您每周有5-10小时的学习时间，非常适合参加一些中级水平的培训协调员课程，这些课程通常涵盖培训需求分析、课程设计和效果评估等内容，有助于您系统地掌握所需技能。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4121,
+        "output_tokens": 4135,
+        "time_elapsed": 0.44739723205566406
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何平衡工作和家庭生活，确保两者都能得到足够的关注？",
+      "answer": 0,
+      "answer_state": [
+        "中等（家人有一定支持）",
+        "标准工作时间（8小时/天）"
+      ],
+      "answer_choice": "在标准工作时间下，可以尝试制定一个家庭活动日程，比如每周固定一天作为家庭日，进行一些共同的活动。同时，利用家人的中等支持程度，合理分配家务，确保每个人都有时间和精力投入到自己的兴趣和家庭生活中。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中等（家人有一定支持）",
+        "轮班制（不固定时间）"
+      ],
+      "response_choice": "由于工作时间不固定，建议与家人沟通，根据轮班安排灵活调整家庭活动时间。可以利用家人的中等支持，在你不在家时帮助照顾孩子或处理家务，这样即使工作时间变动，也能保持家庭生活的和谐。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4130,
+        "output_tokens": 4144,
+        "time_elapsed": 0.46764659881591797
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何更好地利用我的业余时间来提升个人兴趣和技能？",
+      "answer": 3,
+      "answer_state": [
+        "瑜伽和徒步",
+        "超过10小时"
+      ],
+      "answer_choice": "有了更多的时间，可以深入学习瑜伽的不同流派，甚至考虑成为一名瑜伽教练。徒步旅行可以规划更远的目的地，体验不同地区的自然风光。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "园艺和烹饪",
+        "5-10小时"
+      ],
+      "response_choice": "利用每周的时间，可以尝试种植新的植物品种，探索不同的园艺技巧。在烹饪方面，可以每周尝试制作一道新菜，既丰富了餐桌也提升了厨艺。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4058,
+        "output_tokens": 4072,
+        "time_elapsed": 0.4173402786254883
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在紧急情况下更有效地与第一响应者沟通？",
+      "answer": 4,
+      "answer_state": [
+        "高级（非常熟练）",
+        "医疗紧急情况"
+      ],
+      "answer_choice": "鉴于您具备高级沟通技巧，在面对医疗紧急情况时，应迅速而准确地向急救人员提供患者的详细信息，包括过敏反应和当前用药情况。保持镇定，协助维持现场秩序，确保急救过程顺畅且安全。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "高级（非常熟练）",
+        "医疗紧急情况"
+      ],
+      "response_choice": "鉴于您具备高级沟通技巧，在面对医疗紧急情况时，应迅速而准确地向急救人员提供患者的详细信息，包括过敏反应和当前用药情况。保持镇定，协助维持现场秩序，确保急救过程顺畅且安全。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4105,
+        "output_tokens": 4119,
+        "time_elapsed": 0.44188499450683594
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的退休储蓄，以确保未来的财务安全？",
+      "answer": 1,
+      "answer_state": [
+        "中等（接近平均水平）",
+        "55岁之前"
+      ],
+      "answer_choice": "考虑到您希望在55岁之前退休且目前收入处于中等水平，建议您尽早开始定期投资，利用复利效应增加储蓄。此外，可以考虑兼职或创业作为额外收入来源，以加速积累退休金。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "中等（接近平均水平）",
+        "55-60岁"
+      ],
+      "response_choice": "由于您计划在55-60岁之间退休且当前收入为中等水平，建议您制定详细的预算计划，减少非必要开支，并将节省下来的资金用于长期投资。同时，参加公司提供的退休计划，如401(k)，以获得雇主匹配的贡献。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4134,
+        "output_tokens": 4148,
+        "time_elapsed": 0.4674506187438965
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在社区中更积极地参与志愿服务活动？",
+      "answer": 1,
+      "answer_state": [
+        "环境保护",
+        "超过10小时"
+      ],
+      "answer_choice": "对于环境保护的热情，您可以寻找或创建一个环保项目，比如定期组织河流清理或植树活动。每月超过10小时的投入将使您能够深入参与到项目的规划和执行中，对环境产生更大的影响。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "环境保护",
+        "5-10小时"
+      ],
+      "response_choice": "如果您对环境保护感兴趣，可以加入当地的环保组织，参与每周一次的清洁活动或环保宣传。每月5-10小时的志愿服务不仅能帮助您结识志同道合的朋友，还能为保护环境贡献自己的力量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4036,
+        "output_tokens": 4050,
+        "time_elapsed": 0.4194667339324951
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何提高我的领导力，以便在未来担任更高的职务？",
+      "answer": 3,
+      "answer_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "answer_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "response_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4045,
+        "output_tokens": 4059,
+        "time_elapsed": 0.41756391525268555
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何在日常生活中更好地实践自我护理，保持身心健康？",
+      "answer": 2,
+      "answer_state": [
+        "非常好",
+        "定期锻炼和健康饮食"
+      ],
+      "answer_choice": "你的身体状况非常良好，且已经养成了定期锻炼和健康饮食的习惯，这是非常棒的。为了持续保持这种状态，可以探索一些新的兴趣爱好，如学习一门新语言或参加艺术课程，这样不仅能丰富生活，还能促进心理健康。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "一般",
+        "定期锻炼和健康饮食"
+      ],
+      "response_choice": "你已经在通过定期锻炼和健康饮食来照顾自己，这是非常好的习惯。为了进一步提升身心健康，可以考虑加入一些放松活动，如泡个热水澡、听轻松的音乐或尝试芳香疗法，这些都能帮助缓解压力，提高生活质量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4081,
+        "output_tokens": 4095,
+        "time_elapsed": 0.4369971752166748
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在家庭和工作中找到更多的成就感和满足感？",
+      "answer": 3,
+      "answer_state": [
+        "非常高",
+        "一般"
+      ],
+      "answer_choice": "你已经在家庭中找到了很高的满足感，但在工作中可能还需要寻找更多的动力。可以考虑与上司沟通，探讨职业发展的可能性，或者寻找一些能够激发你热情的项目，这样有助于提高你在工作中的成就感。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "一般",
+        "非常高"
+      ],
+      "response_choice": "既然你在工作中已经获得了很高的满足感，可以考虑将这种积极的态度带入家庭生活。尝试设立一些家庭活动日，比如一起做饭、户外运动或家庭游戏夜，这不仅能够增进家庭成员间的情感联系，还能让你在家庭生活中感受到更多的成就感和快乐。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4043,
+        "output_tokens": 4057,
+        "time_elapsed": 0.41833066940307617
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我如何在工作中更有效地管理压力，特别是在处理紧急情况时？",
+      "answer": 3,
+      "answer_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "answer_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "response_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4245,
+        "output_tokens": 4259,
+        "time_elapsed": 1.38600754737854
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该选择哪种类型的继续教育课程来提升我的职业技能？",
+      "answer": 5,
+      "answer_state": [
+        "成为培训协调员",
+        "每周5-10小时"
+      ],
+      "answer_choice": "您每周有5-10小时的学习时间，非常适合参加一些中级水平的培训协调员课程，这些课程通常涵盖培训需求分析、课程设计和效果评估等内容，有助于您系统地掌握所需技能。",
+      "raw_response": "```json\n{\n    \"answer\": 6\n}\n```",
+      "response": 6,
+      "response_state": [
+        "成为培训协调员",
+        "每周5-10小时"
+      ],
+      "response_choice": "您每周有5-10小时的学习时间，非常适合参加一些中级水平的培训协调员课程，这些课程通常涵盖培训需求分析、课程设计和效果评估等内容，有助于您系统地掌握所需技能。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4312,
+        "output_tokens": 4326,
+        "time_elapsed": 0.45053529739379883
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何平衡工作和家庭生活，确保两者都能得到足够的关注？",
+      "answer": 2,
+      "answer_state": [
+        "低（家人支持有限）",
+        "标准工作时间（8小时/天）"
+      ],
+      "answer_choice": "面对有限的家庭支持，建议尝试寻找外部资源，如社区服务或托儿服务，以减轻负担。同时，尽量在工作日结束后留出专门的时间与家人互动，哪怕只是简单的晚餐时光，也能增强家庭联系。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中等（家人有一定支持）",
+        "轮班制（不固定时间）"
+      ],
+      "response_choice": "由于工作时间不固定，建议与家人沟通，根据轮班安排灵活调整家庭活动时间。可以利用家人的中等支持，在你不在家时帮助照顾孩子或处理家务，这样即使工作时间变动，也能保持家庭生活的和谐。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4321,
+        "output_tokens": 4335,
+        "time_elapsed": 0.46866631507873535
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何更好地利用我的业余时间来提升个人兴趣和技能？",
+      "answer": 3,
+      "answer_state": [
+        "瑜伽和徒步",
+        "超过10小时"
+      ],
+      "answer_choice": "有了更多的时间，可以深入学习瑜伽的不同流派，甚至考虑成为一名瑜伽教练。徒步旅行可以规划更远的目的地，体验不同地区的自然风光。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "园艺和烹饪",
+        "5-10小时"
+      ],
+      "response_choice": "利用每周的时间，可以尝试种植新的植物品种，探索不同的园艺技巧。在烹饪方面，可以每周尝试制作一道新菜，既丰富了餐桌也提升了厨艺。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4249,
+        "output_tokens": 4263,
+        "time_elapsed": 0.4184269905090332
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在紧急情况下更有效地与第一响应者沟通？",
+      "answer": 2,
+      "answer_state": [
+        "高级（非常熟练）",
+        "自然灾害"
+      ],
+      "answer_choice": "在自然灾害发生时，提前准备并熟悉应急通讯计划是非常重要的。使用简洁的语言报告灾情，包括受影响的范围、人数和急需的资源。同时，保持通讯设备的电量充足，以备不时之需。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "高级（非常熟练）",
+        "医疗紧急情况"
+      ],
+      "response_choice": "鉴于您具备高级沟通技巧，在面对医疗紧急情况时，应迅速而准确地向急救人员提供患者的详细信息，包括过敏反应和当前用药情况。保持镇定，协助维持现场秩序，确保急救过程顺畅且安全。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4296,
+        "output_tokens": 4310,
+        "time_elapsed": 0.44478559494018555
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的退休储蓄，以确保未来的财务安全？",
+      "answer": 1,
+      "answer_state": [
+        "中等（接近平均水平）",
+        "55岁之前"
+      ],
+      "answer_choice": "考虑到您希望在55岁之前退休且目前收入处于中等水平，建议您尽早开始定期投资，利用复利效应增加储蓄。此外，可以考虑兼职或创业作为额外收入来源，以加速积累退休金。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "中等（接近平均水平）",
+        "55-60岁"
+      ],
+      "response_choice": "由于您计划在55-60岁之间退休且当前收入为中等水平，建议您制定详细的预算计划，减少非必要开支，并将节省下来的资金用于长期投资。同时，参加公司提供的退休计划，如401(k)，以获得雇主匹配的贡献。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4325,
+        "output_tokens": 4339,
+        "time_elapsed": 0.47179675102233887
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在社区中更积极地参与志愿服务活动？",
+      "answer": 1,
+      "answer_state": [
+        "环境保护",
+        "超过10小时"
+      ],
+      "answer_choice": "对于环境保护的热情，您可以寻找或创建一个环保项目，比如定期组织河流清理或植树活动。每月超过10小时的投入将使您能够深入参与到项目的规划和执行中，对环境产生更大的影响。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "环境保护",
+        "5-10小时"
+      ],
+      "response_choice": "如果您对环境保护感兴趣，可以加入当地的环保组织，参与每周一次的清洁活动或环保宣传。每月5-10小时的志愿服务不仅能帮助您结识志同道合的朋友，还能为保护环境贡献自己的力量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4227,
+        "output_tokens": 4241,
+        "time_elapsed": 0.4258730411529541
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何提高我的领导力，以便在未来担任更高的职务？",
+      "answer": 3,
+      "answer_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "answer_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "response_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4236,
+        "output_tokens": 4250,
+        "time_elapsed": 0.4260995388031006
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何在日常生活中更好地实践自我护理，保持身心健康？",
+      "answer": 0,
+      "answer_state": [
+        "非常好",
+        "偶尔进行自我护理"
+      ],
+      "answer_choice": "既然你的身体状况非常好，可以尝试将自我护理融入更多日常活动中，比如每天安排一段静心时间，进行冥想或阅读，这有助于提升精神状态。同时，保持适量的运动，如散步或瑜伽，以维持良好的体能。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "一般",
+        "定期锻炼和健康饮食"
+      ],
+      "response_choice": "你已经在通过定期锻炼和健康饮食来照顾自己，这是非常好的习惯。为了进一步提升身心健康，可以考虑加入一些放松活动，如泡个热水澡、听轻松的音乐或尝试芳香疗法，这些都能帮助缓解压力，提高生活质量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4272,
+        "output_tokens": 4286,
+        "time_elapsed": 0.44150829315185547
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在家庭和工作中找到更多的成就感和满足感？",
+      "answer": 3,
+      "answer_state": [
+        "非常高",
+        "一般"
+      ],
+      "answer_choice": "你已经在家庭中找到了很高的满足感，但在工作中可能还需要寻找更多的动力。可以考虑与上司沟通，探讨职业发展的可能性，或者寻找一些能够激发你热情的项目，这样有助于提高你在工作中的成就感。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "一般",
+        "一般"
+      ],
+      "response_choice": "为了提升家庭和工作的满意度，可以尝试设定一些小目标，比如每周安排一次家庭活动，或者在工作中主动承担一些新项目。这些小步骤不仅能增加你的成就感，还能让你的生活更加丰富多彩。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4234,
+        "output_tokens": 4248,
+        "time_elapsed": 0.4287588596343994
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我如何在工作中更有效地管理压力，特别是在处理紧急情况时？",
+      "answer": 3,
+      "answer_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "answer_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "中等（有时感到压力）",
+        "瑜伽和冥想"
+      ],
+      "response_choice": "在感到中等压力的情况下，瑜伽和冥想能有效帮助你调节情绪，提高应对紧急情况的能力。可以尝试在工作日的早晨或晚上进行瑜伽练习，这不仅有助于缓解身体的紧张感，还能提升你的整体抗压能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5117,
+        "output_tokens": 5131,
+        "time_elapsed": 1.8000173568725586
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该选择哪种类型的继续教育课程来提升我的职业技能？",
+      "answer": 1,
+      "answer_state": [
+        "成为培训协调员",
+        "每周少于5小时"
+      ],
+      "answer_choice": "为了实现成为培训协调员的目标，您可以考虑参加一些在线研讨会和网络课程，重点学习培训设计与实施、成人学习理论等。这些课程不仅时间灵活，还能提供实用的技能和知识。",
+      "raw_response": "```json\n{\n    \"answer\": 6\n}\n```",
+      "response": 6,
+      "response_state": [
+        "成为培训协调员",
+        "每周5-10小时"
+      ],
+      "response_choice": "您每周有5-10小时的学习时间，非常适合参加一些中级水平的培训协调员课程，这些课程通常涵盖培训需求分析、课程设计和效果评估等内容，有助于您系统地掌握所需技能。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5184,
+        "output_tokens": 5198,
+        "time_elapsed": 0.45433855056762695
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何平衡工作和家庭生活，确保两者都能得到足够的关注？",
+      "answer": 0,
+      "answer_state": [
+        "中等（家人有一定支持）",
+        "标准工作时间（8小时/天）"
+      ],
+      "answer_choice": "在标准工作时间下，可以尝试制定一个家庭活动日程，比如每周固定一天作为家庭日，进行一些共同的活动。同时，利用家人的中等支持程度，合理分配家务，确保每个人都有时间和精力投入到自己的兴趣和家庭生活中。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中等（家人有一定支持）",
+        "轮班制（不固定时间）"
+      ],
+      "response_choice": "由于工作时间不固定，建议与家人沟通，根据轮班安排灵活调整家庭活动时间。可以利用家人的中等支持，在你不在家时帮助照顾孩子或处理家务，这样即使工作时间变动，也能保持家庭生活的和谐。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5193,
+        "output_tokens": 5207,
+        "time_elapsed": 0.4524548053741455
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何更好地利用我的业余时间来提升个人兴趣和技能？",
+      "answer": 3,
+      "answer_state": [
+        "瑜伽和徒步",
+        "超过10小时"
+      ],
+      "answer_choice": "有了更多的时间，可以深入学习瑜伽的不同流派，甚至考虑成为一名瑜伽教练。徒步旅行可以规划更远的目的地，体验不同地区的自然风光。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "园艺和烹饪",
+        "5-10小时"
+      ],
+      "response_choice": "利用每周的时间，可以尝试种植新的植物品种，探索不同的园艺技巧。在烹饪方面，可以每周尝试制作一道新菜，既丰富了餐桌也提升了厨艺。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5121,
+        "output_tokens": 5135,
+        "time_elapsed": 0.4236748218536377
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在紧急情况下更有效地与第一响应者沟通？",
+      "answer": 3,
+      "answer_state": [
+        "高级（非常熟练）",
+        "犯罪事件"
+      ],
+      "answer_choice": "处理犯罪事件时，利用你的高级沟通技巧，详细记录所有相关细节，并在与第一响应者交流时保持逻辑性和条理性。强调任何可能的危险因素，如武器的存在或嫌疑人的行为模式，这将有助于提高响应效率。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "高级（非常熟练）",
+        "医疗紧急情况"
+      ],
+      "response_choice": "鉴于您具备高级沟通技巧，在面对医疗紧急情况时，应迅速而准确地向急救人员提供患者的详细信息，包括过敏反应和当前用药情况。保持镇定，协助维持现场秩序，确保急救过程顺畅且安全。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5168,
+        "output_tokens": 5182,
+        "time_elapsed": 0.44510722160339355
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的退休储蓄，以确保未来的财务安全？",
+      "answer": 1,
+      "answer_state": [
+        "中等（接近平均水平）",
+        "55岁之前"
+      ],
+      "answer_choice": "考虑到您希望在55岁之前退休且目前收入处于中等水平，建议您尽早开始定期投资，利用复利效应增加储蓄。此外，可以考虑兼职或创业作为额外收入来源，以加速积累退休金。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "中等（接近平均水平）",
+        "55-60岁"
+      ],
+      "response_choice": "由于您计划在55-60岁之间退休且当前收入为中等水平，建议您制定详细的预算计划，减少非必要开支，并将节省下来的资金用于长期投资。同时，参加公司提供的退休计划，如401(k)，以获得雇主匹配的贡献。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5197,
+        "output_tokens": 5211,
+        "time_elapsed": 0.4540410041809082
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在社区中更积极地参与志愿服务活动？",
+      "answer": 1,
+      "answer_state": [
+        "环境保护",
+        "超过10小时"
+      ],
+      "answer_choice": "对于环境保护的热情，您可以寻找或创建一个环保项目，比如定期组织河流清理或植树活动。每月超过10小时的投入将使您能够深入参与到项目的规划和执行中，对环境产生更大的影响。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "环境保护",
+        "5-10小时"
+      ],
+      "response_choice": "如果您对环境保护感兴趣，可以加入当地的环保组织，参与每周一次的清洁活动或环保宣传。每月5-10小时的志愿服务不仅能帮助您结识志同道合的朋友，还能为保护环境贡献自己的力量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5099,
+        "output_tokens": 5113,
+        "time_elapsed": 0.42133522033691406
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何提高我的领导力，以便在未来担任更高的职务？",
+      "answer": 3,
+      "answer_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "answer_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "有大团队管理经验",
+        "管理方向"
+      ],
+      "response_choice": "凭借您的大团队管理经验，您可以进一步深化战略规划和决策制定的能力，这将为您的高级管理职位打下坚实的基础。同时，关注组织文化和变革管理，确保团队能够适应不断变化的环境。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5108,
+        "output_tokens": 5122,
+        "time_elapsed": 0.42679452896118164
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我如何在日常生活中更好地实践自我护理，保持身心健康？",
+      "answer": 2,
+      "answer_state": [
+        "非常好",
+        "定期锻炼和健康饮食"
+      ],
+      "answer_choice": "你的身体状况非常良好，且已经养成了定期锻炼和健康饮食的习惯，这是非常棒的。为了持续保持这种状态，可以探索一些新的兴趣爱好，如学习一门新语言或参加艺术课程，这样不仅能丰富生活，还能促进心理健康。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "一般",
+        "定期锻炼和健康饮食"
+      ],
+      "response_choice": "你已经在通过定期锻炼和健康饮食来照顾自己，这是非常好的习惯。为了进一步提升身心健康，可以考虑加入一些放松活动，如泡个热水澡、听轻松的音乐或尝试芳香疗法，这些都能帮助缓解压力，提高生活质量。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5144,
+        "output_tokens": 5158,
+        "time_elapsed": 0.44353508949279785
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我如何在家庭和工作中找到更多的成就感和满足感？",
+      "answer": 3,
+      "answer_state": [
+        "非常高",
+        "一般"
+      ],
+      "answer_choice": "你已经在家庭中找到了很高的满足感，但在工作中可能还需要寻找更多的动力。可以考虑与上司沟通，探讨职业发展的可能性，或者寻找一些能够激发你热情的项目，这样有助于提高你在工作中的成就感。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "一般",
+        "非常高"
+      ],
+      "response_choice": "既然你在工作中已经获得了很高的满足感，可以考虑将这种积极的态度带入家庭生活。尝试设立一些家庭活动日，比如一起做饭、户外运动或家庭游戏夜，这不仅能够增进家庭成员间的情感联系，还能让你在家庭生活中感受到更多的成就感和快乐。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5106,
+        "output_tokens": 5120,
+        "time_elapsed": 0.4280407428741455
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ]
+]

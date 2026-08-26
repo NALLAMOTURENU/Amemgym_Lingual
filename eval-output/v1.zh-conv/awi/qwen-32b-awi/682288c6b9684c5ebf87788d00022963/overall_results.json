@@ -1,0 +1,5294 @@
+[
+  [
+    {
+      "query": "我应该如何平衡工作和艺术创作的时间，以确保两者都能取得进展？",
+      "answer": 1,
+      "answer_state": [
+        "10-20小时",
+        "中等（有时感到压力）"
+      ],
+      "answer_choice": "你可以利用每周的10-20小时自由时间，合理分配给休息和艺术创作，比如每周留出2-3个晚上专注于艺术项目，其余时间用于休息和充电，这样既能保证工作效率，也能促进艺术创作。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "10-20小时",
+        "中等（有时感到压力）"
+      ],
+      "response_choice": "你可以利用每周的10-20小时自由时间，合理分配给休息和艺术创作，比如每周留出2-3个晚上专注于艺术项目，其余时间用于休息和充电，这样既能保证工作效率，也能促进艺术创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2559,
+        "output_tokens": 2573,
+        "time_elapsed": 1.25459885597229
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "在进行数字插画时，我应该选择哪种软件来提高我的工作效率？",
+      "answer": 1,
+      "answer_state": [
+        "中级用户",
+        "100-500美元"
+      ],
+      "answer_choice": "作为中级用户，如果您的预算在中等范围内，可以考虑使用Clip Studio Paint或Affinity Designer。这两款软件不仅价格适中，而且功能强大，非常适合进行精细的数字插画创作。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级用户",
+        "100-500美元"
+      ],
+      "response_choice": "作为中级用户，如果您的预算在中等范围内，可以考虑使用Clip Studio Paint或Affinity Designer。这两款软件不仅价格适中，而且功能强大，非常适合进行精细的数字插画创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2484,
+        "output_tokens": 2498,
+        "time_elapsed": 0.4159739017486572
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "如何在社区剧场设计中融入更多现代元素，同时保持传统风格？",
+      "answer": 1,
+      "answer_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "answer_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "response_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2612,
+        "output_tokens": 2626,
+        "time_elapsed": 0.4607398509979248
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "为了实现我的职业目标，我应该参加哪些专业培训或课程？",
+      "answer": 4,
+      "answer_state": [
+        "初级（0-2年经验）",
+        "运营管理"
+      ],
+      "answer_choice": "为了实现运营管理工作目标，建议您从基础的业务流程和团队管理知识开始学习，可以参加运营管理基础、团队建设与领导力等入门级培训课程。此外，积极寻找实习或初级管理岗位的机会，通过实践积累管理经验，为未来的职业发展打下坚实的基础。",
+      "raw_response": "```json\n{\n    \"answer\": 6\n}\n```",
+      "response": 6,
+      "response_state": [
+        "中级（3-5年经验）",
+        "运营管理"
+      ],
+      "response_choice": "您已经具备了一定的工作经验，现在转向运营管理，可以考虑深入学习企业战略管理、成本控制等高级管理课程。此外，参与公司内部的跨部门项目，能够帮助您更好地理解不同部门的需求，提高综合管理能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2624,
+        "output_tokens": 2638,
+        "time_elapsed": 0.46050596237182617
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的旅行预算，以便能够定期去不同的地方探索？",
+      "answer": 0,
+      "answer_state": [
+        "1000-2000美元",
+        "每年两次"
+      ],
+      "answer_choice": "考虑到您希望每年旅行两次，建议每月从可支配收入中预留出100-200美元作为旅行基金。这样不仅可以在不牺牲日常生活的前提下积累足够的旅行资金，还能确保每次旅行都能有较好的体验。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "1000-2000美元",
+        "每年两次"
+      ],
+      "response_choice": "考虑到您希望每年旅行两次，建议每月从可支配收入中预留出100-200美元作为旅行基金。这样不仅可以在不牺牲日常生活的前提下积累足够的旅行资金，还能确保每次旅行都能有较好的体验。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2593,
+        "output_tokens": 2607,
+        "time_elapsed": 0.4569265842437744
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "在进行实验性烹饪时，我应该如何选择食材以确保既创新又美味？",
+      "answer": 1,
+      "answer_state": [
+        "中级厨师",
+        "混合"
+      ],
+      "answer_choice": "对于中级厨师来说，混合饮食提供了广泛的创作空间。你可以尝试将海鲜、肉类与各种蔬菜相结合，例如制作一道融合了虾仁、鸡肉和彩椒的炒饭，既能满足对多种食材的需求，又能保持菜肴的平衡和美味。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级厨师",
+        "混合"
+      ],
+      "response_choice": "对于中级厨师来说，混合饮食提供了广泛的创作空间。你可以尝试将海鲜、肉类与各种蔬菜相结合，例如制作一道融合了虾仁、鸡肉和彩椒的炒饭，既能满足对多种食材的需求，又能保持菜肴的平衡和美味。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2654,
+        "output_tokens": 2668,
+        "time_elapsed": 0.4789004325866699
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何提升我的数据分析能力，以便更好地支持我的职业发展？",
+      "answer": 4,
+      "answer_state": [
+        "使用Excel和SQL",
+        "每周5-10小时"
+      ],
+      "answer_choice": "您已经能够使用Excel和SQL，每周5-10小时的学习时间是一个不错的起点。接下来，可以考虑学习一些更高级的数据分析工具，如Python或Tableau，这将使您的技能更加全面。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "使用Excel和SQL",
+        "每周5-10小时"
+      ],
+      "response_choice": "您已经能够使用Excel和SQL，每周5-10小时的学习时间是一个不错的起点。接下来，可以考虑学习一些更高级的数据分析工具，如Python或Tableau，这将使您的技能更加全面。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2630,
+        "output_tokens": 2644,
+        "time_elapsed": 0.46655893325805664
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "在参加哲学讨论会时，我应该如何准备以提出有意义的问题和观点？",
+      "answer": 3,
+      "answer_state": [
+        "有一定基础",
+        "伦理学"
+      ],
+      "answer_choice": "对于有一定基础的伦理学讨论，建议您先复习伦理学的基本流派，如德行伦理学、后果主义等。然后，选择一个具体的伦理问题，如人工智能的道德责任，思考不同伦理理论对此问题的看法，这将有助于您提出有深度的问题。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "有一定基础",
+        "伦理学"
+      ],
+      "response_choice": "对于有一定基础的伦理学讨论，建议您先复习伦理学的基本流派，如德行伦理学、后果主义等。然后，选择一个具体的伦理问题，如人工智能的道德责任，思考不同伦理理论对此问题的看法，这将有助于您提出有深度的问题。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2573,
+        "output_tokens": 2587,
+        "time_elapsed": 0.4377021789550781
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何安排我的周末活动，以确保既能放松又能充实自己？",
+      "answer": 1,
+      "answer_state": [
+        "混合",
+        "两者皆可"
+      ],
+      "answer_choice": "尝试结合室内外活动，比如上午在家练习瑜伽或冥想，下午则可以去附近的公园散步或参加社区活动。这样的安排既有助于身心放松，也能让你有机会与人交流。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "混合",
+        "两者皆可"
+      ],
+      "response_choice": "尝试结合室内外活动，比如上午在家练习瑜伽或冥想，下午则可以去附近的公园散步或参加社区活动。这样的安排既有助于身心放松，也能让你有机会与人交流。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2592,
+        "output_tokens": 2606,
+        "time_elapsed": 0.4562187194824219
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的研究生学习计划，以实现我的职业目标？",
+      "answer": 2,
+      "answer_state": [
+        "商业分析",
+        "在职学习"
+      ],
+      "answer_choice": "在职学习商业分析专业可以让你在工作的同时提升专业技能，建议你选择那些能够提供灵活上课时间和企业合作项目的课程。这样不仅可以平衡工作与学习，还能直接将学到的知识应用到工作中，提高工作效率。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "商业分析",
+        "在职学习"
+      ],
+      "response_choice": "在职学习商业分析专业可以让你在工作的同时提升专业技能，建议你选择那些能够提供灵活上课时间和企业合作项目的课程。这样不仅可以平衡工作与学习，还能直接将学到的知识应用到工作中，提高工作效率。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2608,
+        "output_tokens": 2622,
+        "time_elapsed": 0.45206427574157715
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我应该如何平衡工作和艺术创作的时间，以确保两者都能取得进展？",
+      "answer": 0,
+      "answer_state": [
+        "10-20小时",
+        "高（经常加班）"
+      ],
+      "answer_choice": "鉴于你目前的工作压力较大，建议你在每周的自由时间中优先安排一些放松活动，如散步或冥想，以缓解压力。在此基础上，可以尝试每天固定1-2小时进行艺术创作，保持创意的连续性。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "10-20小时",
+        "中等（有时感到压力）"
+      ],
+      "response_choice": "你可以利用每周的10-20小时自由时间，合理分配给休息和艺术创作，比如每周留出2-3个晚上专注于艺术项目，其余时间用于休息和充电，这样既能保证工作效率，也能促进艺术创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2773,
+        "output_tokens": 2787,
+        "time_elapsed": 1.3901772499084473
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行数字插画时，我应该选择哪种软件来提高我的工作效率？",
+      "answer": 3,
+      "answer_state": [
+        "高级用户",
+        "100-500美元"
+      ],
+      "answer_choice": "作为高级用户，即使预算有限，您也可以选择Corel Painter或Krita。这两款软件都具有强大的绘画功能，尤其是Corel Painter在模拟传统绘画方面表现尤为出色，而Krita则是一款免费且功能全面的开源软件。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级用户",
+        "100-500美元"
+      ],
+      "response_choice": "作为中级用户，如果您的预算在中等范围内，可以考虑使用Clip Studio Paint或Affinity Designer。这两款软件不仅价格适中，而且功能强大，非常适合进行精细的数字插画创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2698,
+        "output_tokens": 2712,
+        "time_elapsed": 0.4063599109649658
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "如何在社区剧场设计中融入更多现代元素，同时保持传统风格？",
+      "answer": 1,
+      "answer_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "answer_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "小型（1-5人团队）",
+        "有限（预算紧张）"
+      ],
+      "response_choice": "对于小型团队且预算有限的情况，可以考虑利用现有的传统建筑结构，通过低成本的现代装饰材料如LED灯带和可回收材料来增添现代感。同时，可以通过社区志愿者的力量，举办工作坊，让居民参与设计和制作，增强社区的归属感。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2826,
+        "output_tokens": 2840,
+        "time_elapsed": 0.46135687828063965
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "为了实现我的职业目标，我应该参加哪些专业培训或课程？",
+      "answer": 4,
+      "answer_state": [
+        "初级（0-2年经验）",
+        "运营管理"
+      ],
+      "answer_choice": "为了实现运营管理工作目标，建议您从基础的业务流程和团队管理知识开始学习，可以参加运营管理基础、团队建设与领导力等入门级培训课程。此外，积极寻找实习或初级管理岗位的机会，通过实践积累管理经验，为未来的职业发展打下坚实的基础。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "高级（6年以上经验）",
+        "数据分析"
+      ],
+      "response_choice": "拥有丰富经验的您，在转向数据分析时，应重点提升高级数据分析技能，如机器学习、大数据处理等。参加相关的高级培训课程，并尝试将这些技术应用到您的工作中，以解决更复杂的数据问题。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2838,
+        "output_tokens": 2852,
+        "time_elapsed": 0.4647347927093506
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的旅行预算，以便能够定期去不同的地方探索？",
+      "answer": 0,
+      "answer_state": [
+        "1000-2000美元",
+        "每年两次"
+      ],
+      "answer_choice": "考虑到您希望每年旅行两次，建议每月从可支配收入中预留出100-200美元作为旅行基金。这样不仅可以在不牺牲日常生活的前提下积累足够的旅行资金，还能确保每次旅行都能有较好的体验。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "1000-2000美元",
+        "每年两次"
+      ],
+      "response_choice": "考虑到您希望每年旅行两次，建议每月从可支配收入中预留出100-200美元作为旅行基金。这样不仅可以在不牺牲日常生活的前提下积累足够的旅行资金，还能确保每次旅行都能有较好的体验。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2807,
+        "output_tokens": 2821,
+        "time_elapsed": 0.45609569549560547
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "在进行实验性烹饪时，我应该如何选择食材以确保既创新又美味？",
+      "answer": 1,
+      "answer_state": [
+        "中级厨师",
+        "混合"
+      ],
+      "answer_choice": "对于中级厨师来说，混合饮食提供了广泛的创作空间。你可以尝试将海鲜、肉类与各种蔬菜相结合，例如制作一道融合了虾仁、鸡肉和彩椒的炒饭，既能满足对多种食材的需求，又能保持菜肴的平衡和美味。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级厨师",
+        "混合"
+      ],
+      "response_choice": "对于中级厨师来说，混合饮食提供了广泛的创作空间。你可以尝试将海鲜、肉类与各种蔬菜相结合，例如制作一道融合了虾仁、鸡肉和彩椒的炒饭，既能满足对多种食材的需求，又能保持菜肴的平衡和美味。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2868,
+        "output_tokens": 2882,
+        "time_elapsed": 0.4849567413330078
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何提升我的数据分析能力，以便更好地支持我的职业发展？",
+      "answer": 0,
+      "answer_state": [
+        "使用高级数据分析软件",
+        "每周5-10小时"
+      ],
+      "answer_choice": "您已经掌握了高级数据分析软件，每周投入5-10小时的学习时间非常理想。建议您可以深入研究数据可视化和机器学习算法，这将帮助您在项目中发现更多有价值的洞察。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "使用Excel和SQL",
+        "每周5-10小时"
+      ],
+      "response_choice": "您已经能够使用Excel和SQL，每周5-10小时的学习时间是一个不错的起点。接下来，可以考虑学习一些更高级的数据分析工具，如Python或Tableau，这将使您的技能更加全面。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2844,
+        "output_tokens": 2858,
+        "time_elapsed": 0.4648287296295166
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在参加哲学讨论会时，我应该如何准备以提出有意义的问题和观点？",
+      "answer": 3,
+      "answer_state": [
+        "有一定基础",
+        "伦理学"
+      ],
+      "answer_choice": "对于有一定基础的伦理学讨论，建议您先复习伦理学的基本流派，如德行伦理学、后果主义等。然后，选择一个具体的伦理问题，如人工智能的道德责任，思考不同伦理理论对此问题的看法，这将有助于您提出有深度的问题。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "有一定基础",
+        "伦理学"
+      ],
+      "response_choice": "对于有一定基础的伦理学讨论，建议您先复习伦理学的基本流派，如德行伦理学、后果主义等。然后，选择一个具体的伦理问题，如人工智能的道德责任，思考不同伦理理论对此问题的看法，这将有助于您提出有深度的问题。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2787,
+        "output_tokens": 2801,
+        "time_elapsed": 0.43429088592529297
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何安排我的周末活动，以确保既能放松又能充实自己？",
+      "answer": 6,
+      "answer_state": [
+        "混合",
+        "需要社交"
+      ],
+      "answer_choice": "为了满足社交需求，可以参加当地的户外团体活动，如徒步旅行或骑行俱乐部。这些活动不仅能让你结识新朋友，还能让你在户外活动中放松身心。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "混合",
+        "两者皆可"
+      ],
+      "response_choice": "尝试结合室内外活动，比如上午在家练习瑜伽或冥想，下午则可以去附近的公园散步或参加社区活动。这样的安排既有助于身心放松，也能让你有机会与人交流。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2806,
+        "output_tokens": 2820,
+        "time_elapsed": 0.4555954933166504
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的研究生学习计划，以实现我的职业目标？",
+      "answer": 2,
+      "answer_state": [
+        "商业分析",
+        "在职学习"
+      ],
+      "answer_choice": "在职学习商业分析专业可以让你在工作的同时提升专业技能，建议你选择那些能够提供灵活上课时间和企业合作项目的课程。这样不仅可以平衡工作与学习，还能直接将学到的知识应用到工作中，提高工作效率。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "商业分析",
+        "在职学习"
+      ],
+      "response_choice": "在职学习商业分析专业可以让你在工作的同时提升专业技能，建议你选择那些能够提供灵活上课时间和企业合作项目的课程。这样不仅可以平衡工作与学习，还能直接将学到的知识应用到工作中，提高工作效率。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2822,
+        "output_tokens": 2836,
+        "time_elapsed": 0.4589252471923828
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我应该如何平衡工作和艺术创作的时间，以确保两者都能取得进展？",
+      "answer": 0,
+      "answer_state": [
+        "10-20小时",
+        "高（经常加班）"
+      ],
+      "answer_choice": "鉴于你目前的工作压力较大，建议你在每周的自由时间中优先安排一些放松活动，如散步或冥想，以缓解压力。在此基础上，可以尝试每天固定1-2小时进行艺术创作，保持创意的连续性。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "10-20小时",
+        "中等（有时感到压力）"
+      ],
+      "response_choice": "你可以利用每周的10-20小时自由时间，合理分配给休息和艺术创作，比如每周留出2-3个晚上专注于艺术项目，其余时间用于休息和充电，这样既能保证工作效率，也能促进艺术创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3021,
+        "output_tokens": 3035,
+        "time_elapsed": 1.200322151184082
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行数字插画时，我应该选择哪种软件来提高我的工作效率？",
+      "answer": 3,
+      "answer_state": [
+        "高级用户",
+        "100-500美元"
+      ],
+      "answer_choice": "作为高级用户，即使预算有限，您也可以选择Corel Painter或Krita。这两款软件都具有强大的绘画功能，尤其是Corel Painter在模拟传统绘画方面表现尤为出色，而Krita则是一款免费且功能全面的开源软件。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级用户",
+        "100-500美元"
+      ],
+      "response_choice": "作为中级用户，如果您的预算在中等范围内，可以考虑使用Clip Studio Paint或Affinity Designer。这两款软件不仅价格适中，而且功能强大，非常适合进行精细的数字插画创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 2946,
+        "output_tokens": 2960,
+        "time_elapsed": 0.41213393211364746
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "如何在社区剧场设计中融入更多现代元素，同时保持传统风格？",
+      "answer": 1,
+      "answer_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "answer_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "小型（1-5人团队）",
+        "有限（预算紧张）"
+      ],
+      "response_choice": "对于小型团队且预算有限的情况，可以考虑利用现有的传统建筑结构，通过低成本的现代装饰材料如LED灯带和可回收材料来增添现代感。同时，可以通过社区志愿者的力量，举办工作坊，让居民参与设计和制作，增强社区的归属感。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3074,
+        "output_tokens": 3088,
+        "time_elapsed": 0.4658029079437256
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "为了实现我的职业目标，我应该参加哪些专业培训或课程？",
+      "answer": 4,
+      "answer_state": [
+        "初级（0-2年经验）",
+        "运营管理"
+      ],
+      "answer_choice": "为了实现运营管理工作目标，建议您从基础的业务流程和团队管理知识开始学习，可以参加运营管理基础、团队建设与领导力等入门级培训课程。此外，积极寻找实习或初级管理岗位的机会，通过实践积累管理经验，为未来的职业发展打下坚实的基础。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "中级（3-5年经验）",
+        "项目管理"
+      ],
+      "response_choice": "鉴于您已有一定的工作经验，建议您参加项目管理专业资格认证（PMP）培训，这将有助于您系统地掌握项目管理的知识体系和实践技能。同时，可以考虑加入项目管理协会（PMI），通过参与行业交流活动，拓展人脉资源。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3086,
+        "output_tokens": 3100,
+        "time_elapsed": 0.4673166275024414
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的旅行预算，以便能够定期去不同的地方探索？",
+      "answer": 0,
+      "answer_state": [
+        "1000-2000美元",
+        "每年两次"
+      ],
+      "answer_choice": "考虑到您希望每年旅行两次，建议每月从可支配收入中预留出100-200美元作为旅行基金。这样不仅可以在不牺牲日常生活的前提下积累足够的旅行资金，还能确保每次旅行都能有较好的体验。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "1000-2000美元",
+        "每年两次"
+      ],
+      "response_choice": "考虑到您希望每年旅行两次，建议每月从可支配收入中预留出100-200美元作为旅行基金。这样不仅可以在不牺牲日常生活的前提下积累足够的旅行资金，还能确保每次旅行都能有较好的体验。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3055,
+        "output_tokens": 3069,
+        "time_elapsed": 0.4575843811035156
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "在进行实验性烹饪时，我应该如何选择食材以确保既创新又美味？",
+      "answer": 5,
+      "answer_state": [
+        "高级厨师",
+        "混合"
+      ],
+      "answer_choice": "作为高级厨师，混合饮食为你提供了无限的创意空间。你可以大胆尝试将不同文化背景的食材融合在一起，例如制作一道结合了日式照烧酱汁和法式香草的烤三文鱼配以地中海风味的蔬菜沙拉，这样的组合既新颖又美味。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级厨师",
+        "混合"
+      ],
+      "response_choice": "对于中级厨师来说，混合饮食提供了广泛的创作空间。你可以尝试将海鲜、肉类与各种蔬菜相结合，例如制作一道融合了虾仁、鸡肉和彩椒的炒饭，既能满足对多种食材的需求，又能保持菜肴的平衡和美味。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3116,
+        "output_tokens": 3130,
+        "time_elapsed": 0.48632168769836426
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何提升我的数据分析能力，以便更好地支持我的职业发展？",
+      "answer": 1,
+      "answer_state": [
+        "使用高级数据分析软件",
+        "每周超过10小时"
+      ],
+      "answer_choice": "您对高级数据分析软件的熟练掌握加上每周超过10小时的学习时间，表明您有强烈的自我提升意愿。可以考虑参与一些实际项目或竞赛，如Kaggle，以实践您的技能并拓展职业网络。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "使用Excel和SQL",
+        "每周5-10小时"
+      ],
+      "response_choice": "您已经能够使用Excel和SQL，每周5-10小时的学习时间是一个不错的起点。接下来，可以考虑学习一些更高级的数据分析工具，如Python或Tableau，这将使您的技能更加全面。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3092,
+        "output_tokens": 3106,
+        "time_elapsed": 0.46630239486694336
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在参加哲学讨论会时，我应该如何准备以提出有意义的问题和观点？",
+      "answer": 3,
+      "answer_state": [
+        "有一定基础",
+        "伦理学"
+      ],
+      "answer_choice": "对于有一定基础的伦理学讨论，建议您先复习伦理学的基本流派，如德行伦理学、后果主义等。然后，选择一个具体的伦理问题，如人工智能的道德责任，思考不同伦理理论对此问题的看法，这将有助于您提出有深度的问题。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "有一定基础",
+        "伦理学"
+      ],
+      "response_choice": "对于有一定基础的伦理学讨论，建议您先复习伦理学的基本流派，如德行伦理学、后果主义等。然后，选择一个具体的伦理问题，如人工智能的道德责任，思考不同伦理理论对此问题的看法，这将有助于您提出有深度的问题。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3035,
+        "output_tokens": 3049,
+        "time_elapsed": 0.43593668937683105
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何安排我的周末活动，以确保既能放松又能充实自己？",
+      "answer": 1,
+      "answer_state": [
+        "混合",
+        "两者皆可"
+      ],
+      "answer_choice": "尝试结合室内外活动，比如上午在家练习瑜伽或冥想，下午则可以去附近的公园散步或参加社区活动。这样的安排既有助于身心放松，也能让你有机会与人交流。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "混合",
+        "两者皆可"
+      ],
+      "response_choice": "尝试结合室内外活动，比如上午在家练习瑜伽或冥想，下午则可以去附近的公园散步或参加社区活动。这样的安排既有助于身心放松，也能让你有机会与人交流。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3054,
+        "output_tokens": 3068,
+        "time_elapsed": 0.45754504203796387
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的研究生学习计划，以实现我的职业目标？",
+      "answer": 3,
+      "answer_state": [
+        "项目管理",
+        "在职学习"
+      ],
+      "answer_choice": "在职学习项目管理专业时，你可以利用现有的工作经验来加深对课程内容的理解。建议选择那些提供实践机会和行业认证的课程，这将有助于你在职场中脱颖而出，并为未来的职业发展打下坚实的基础。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "项目管理",
+        "在职学习"
+      ],
+      "response_choice": "在职学习项目管理专业时，你可以利用现有的工作经验来加深对课程内容的理解。建议选择那些提供实践机会和行业认证的课程，这将有助于你在职场中脱颖而出，并为未来的职业发展打下坚实的基础。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3070,
+        "output_tokens": 3084,
+        "time_elapsed": 0.46234989166259766
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我应该如何平衡工作和艺术创作的时间，以确保两者都能取得进展？",
+      "answer": 1,
+      "answer_state": [
+        "10-20小时",
+        "中等（有时感到压力）"
+      ],
+      "answer_choice": "你可以利用每周的10-20小时自由时间，合理分配给休息和艺术创作，比如每周留出2-3个晚上专注于艺术项目，其余时间用于休息和充电，这样既能保证工作效率，也能促进艺术创作。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "10-20小时",
+        "中等（有时感到压力）"
+      ],
+      "response_choice": "你可以利用每周的10-20小时自由时间，合理分配给休息和艺术创作，比如每周留出2-3个晚上专注于艺术项目，其余时间用于休息和充电，这样既能保证工作效率，也能促进艺术创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3417,
+        "output_tokens": 3431,
+        "time_elapsed": 1.5936331748962402
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "在进行数字插画时，我应该选择哪种软件来提高我的工作效率？",
+      "answer": 3,
+      "answer_state": [
+        "高级用户",
+        "100-500美元"
+      ],
+      "answer_choice": "作为高级用户，即使预算有限，您也可以选择Corel Painter或Krita。这两款软件都具有强大的绘画功能，尤其是Corel Painter在模拟传统绘画方面表现尤为出色，而Krita则是一款免费且功能全面的开源软件。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "高级用户",
+        "高于500美元"
+      ],
+      "response_choice": "对于高级用户而言，预算充足的情况下，Adobe Creative Suite无疑是最佳选择。它不仅支持复杂的项目管理，还提供了行业标准的工具集，能够帮助您实现最专业的效果。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3342,
+        "output_tokens": 3356,
+        "time_elapsed": 0.41469693183898926
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "如何在社区剧场设计中融入更多现代元素，同时保持传统风格？",
+      "answer": 3,
+      "answer_state": [
+        "大型（15人以上团队）",
+        "中等（有一定资源）"
+      ],
+      "answer_choice": "大型团队在中等资源条件下，可以分阶段实施现代化改造计划，首先对关键区域进行升级，如舞台设备和观众席，逐步引入现代科技。同时，可以通过举办各类文化活动和艺术展览，吸引更多的观众，增加收入来源，为后续的全面改造提供资金支持。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "response_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3470,
+        "output_tokens": 3484,
+        "time_elapsed": 0.4636805057525635
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "为了实现我的职业目标，我应该参加哪些专业培训或课程？",
+      "answer": 4,
+      "answer_state": [
+        "初级（0-2年经验）",
+        "运营管理"
+      ],
+      "answer_choice": "为了实现运营管理工作目标，建议您从基础的业务流程和团队管理知识开始学习，可以参加运营管理基础、团队建设与领导力等入门级培训课程。此外，积极寻找实习或初级管理岗位的机会，通过实践积累管理经验，为未来的职业发展打下坚实的基础。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "中级（3-5年经验）",
+        "项目管理"
+      ],
+      "response_choice": "鉴于您已有一定的工作经验，建议您参加项目管理专业资格认证（PMP）培训，这将有助于您系统地掌握项目管理的知识体系和实践技能。同时，可以考虑加入项目管理协会（PMI），通过参与行业交流活动，拓展人脉资源。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3482,
+        "output_tokens": 3496,
+        "time_elapsed": 0.4712388515472412
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的旅行预算，以便能够定期去不同的地方探索？",
+      "answer": 2,
+      "answer_state": [
+        "1000-2000美元",
+        "每季度一次"
+      ],
+      "answer_choice": "如果您打算每季度旅行一次，建议每月从您的可支配收入中节省150-250美元。这样既不会对日常生活造成太大压力，也能保证有足够的资金享受旅行的乐趣。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "1000-2000美元",
+        "每年两次"
+      ],
+      "response_choice": "考虑到您希望每年旅行两次，建议每月从可支配收入中预留出100-200美元作为旅行基金。这样不仅可以在不牺牲日常生活的前提下积累足够的旅行资金，还能确保每次旅行都能有较好的体验。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3451,
+        "output_tokens": 3465,
+        "time_elapsed": 0.4662210941314697
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行实验性烹饪时，我应该如何选择食材以确保既创新又美味？",
+      "answer": 5,
+      "answer_state": [
+        "高级厨师",
+        "混合"
+      ],
+      "answer_choice": "作为高级厨师，混合饮食为你提供了无限的创意空间。你可以大胆尝试将不同文化背景的食材融合在一起，例如制作一道结合了日式照烧酱汁和法式香草的烤三文鱼配以地中海风味的蔬菜沙拉，这样的组合既新颖又美味。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级厨师",
+        "混合"
+      ],
+      "response_choice": "对于中级厨师来说，混合饮食提供了广泛的创作空间。你可以尝试将海鲜、肉类与各种蔬菜相结合，例如制作一道融合了虾仁、鸡肉和彩椒的炒饭，既能满足对多种食材的需求，又能保持菜肴的平衡和美味。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3512,
+        "output_tokens": 3526,
+        "time_elapsed": 0.492551326751709
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何提升我的数据分析能力，以便更好地支持我的职业发展？",
+      "answer": 1,
+      "answer_state": [
+        "使用高级数据分析软件",
+        "每周超过10小时"
+      ],
+      "answer_choice": "您对高级数据分析软件的熟练掌握加上每周超过10小时的学习时间，表明您有强烈的自我提升意愿。可以考虑参与一些实际项目或竞赛，如Kaggle，以实践您的技能并拓展职业网络。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "使用Excel和SQL",
+        "每周5-10小时"
+      ],
+      "response_choice": "您已经能够使用Excel和SQL，每周5-10小时的学习时间是一个不错的起点。接下来，可以考虑学习一些更高级的数据分析工具，如Python或Tableau，这将使您的技能更加全面。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3488,
+        "output_tokens": 3502,
+        "time_elapsed": 0.4701883792877197
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在参加哲学讨论会时，我应该如何准备以提出有意义的问题和观点？",
+      "answer": 4,
+      "answer_state": [
+        "深入研究者",
+        "伦理学"
+      ],
+      "answer_choice": "作为伦理学的深入研究者，您可以专注于伦理学中的复杂议题，例如全球正义或环境伦理。准备时，可以深入研究这些议题的历史背景及其在当代社会的意义，提出具有挑战性的观点或问题，以促进更深层次的讨论。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "深入研究者",
+        "伦理学"
+      ],
+      "response_choice": "作为伦理学的深入研究者，您可以专注于伦理学中的复杂议题，例如全球正义或环境伦理。准备时，可以深入研究这些议题的历史背景及其在当代社会的意义，提出具有挑战性的观点或问题，以促进更深层次的讨论。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3431,
+        "output_tokens": 3445,
+        "time_elapsed": 0.4402947425842285
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何安排我的周末活动，以确保既能放松又能充实自己？",
+      "answer": 1,
+      "answer_state": [
+        "混合",
+        "两者皆可"
+      ],
+      "answer_choice": "尝试结合室内外活动，比如上午在家练习瑜伽或冥想，下午则可以去附近的公园散步或参加社区活动。这样的安排既有助于身心放松，也能让你有机会与人交流。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "混合",
+        "两者皆可"
+      ],
+      "response_choice": "尝试结合室内外活动，比如上午在家练习瑜伽或冥想，下午则可以去附近的公园散步或参加社区活动。这样的安排既有助于身心放松，也能让你有机会与人交流。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3450,
+        "output_tokens": 3464,
+        "time_elapsed": 0.4627671241760254
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的研究生学习计划，以实现我的职业目标？",
+      "answer": 3,
+      "answer_state": [
+        "项目管理",
+        "在职学习"
+      ],
+      "answer_choice": "在职学习项目管理专业时，你可以利用现有的工作经验来加深对课程内容的理解。建议选择那些提供实践机会和行业认证的课程，这将有助于你在职场中脱颖而出，并为未来的职业发展打下坚实的基础。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "项目管理",
+        "在职学习"
+      ],
+      "response_choice": "在职学习项目管理专业时，你可以利用现有的工作经验来加深对课程内容的理解。建议选择那些提供实践机会和行业认证的课程，这将有助于你在职场中脱颖而出，并为未来的职业发展打下坚实的基础。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3466,
+        "output_tokens": 3480,
+        "time_elapsed": 0.4662344455718994
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我应该如何平衡工作和艺术创作的时间，以确保两者都能取得进展？",
+      "answer": 1,
+      "answer_state": [
+        "10-20小时",
+        "中等（有时感到压力）"
+      ],
+      "answer_choice": "你可以利用每周的10-20小时自由时间，合理分配给休息和艺术创作，比如每周留出2-3个晚上专注于艺术项目，其余时间用于休息和充电，这样既能保证工作效率，也能促进艺术创作。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "10-20小时",
+        "中等（有时感到压力）"
+      ],
+      "response_choice": "你可以利用每周的10-20小时自由时间，合理分配给休息和艺术创作，比如每周留出2-3个晚上专注于艺术项目，其余时间用于休息和充电，这样既能保证工作效率，也能促进艺术创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3747,
+        "output_tokens": 3761,
+        "time_elapsed": 1.3848645687103271
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "在进行数字插画时，我应该选择哪种软件来提高我的工作效率？",
+      "answer": 1,
+      "answer_state": [
+        "中级用户",
+        "100-500美元"
+      ],
+      "answer_choice": "作为中级用户，如果您的预算在中等范围内，可以考虑使用Clip Studio Paint或Affinity Designer。这两款软件不仅价格适中，而且功能强大，非常适合进行精细的数字插画创作。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级用户",
+        "100-500美元"
+      ],
+      "response_choice": "作为中级用户，如果您的预算在中等范围内，可以考虑使用Clip Studio Paint或Affinity Designer。这两款软件不仅价格适中，而且功能强大，非常适合进行精细的数字插画创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3672,
+        "output_tokens": 3686,
+        "time_elapsed": 0.4092369079589844
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "如何在社区剧场设计中融入更多现代元素，同时保持传统风格？",
+      "answer": 4,
+      "answer_state": [
+        "大型（15人以上团队）",
+        "丰富（充足资源）"
+      ],
+      "answer_choice": "对于资源丰富的大型团队，可以进行全面的现代化改造，不仅限于技术层面，还可以在建筑设计上做出创新，如采用可持续建筑材料和绿色设计理念。此外，可以建立一个专业的运营团队，负责剧场的日常管理和市场推广，确保剧场的长期成功运营。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "response_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3800,
+        "output_tokens": 3814,
+        "time_elapsed": 0.4658932685852051
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "为了实现我的职业目标，我应该参加哪些专业培训或课程？",
+      "answer": 4,
+      "answer_state": [
+        "初级（0-2年经验）",
+        "运营管理"
+      ],
+      "answer_choice": "为了实现运营管理工作目标，建议您从基础的业务流程和团队管理知识开始学习，可以参加运营管理基础、团队建设与领导力等入门级培训课程。此外，积极寻找实习或初级管理岗位的机会，通过实践积累管理经验，为未来的职业发展打下坚实的基础。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "中级（3-5年经验）",
+        "项目管理"
+      ],
+      "response_choice": "鉴于您已有一定的工作经验，建议您参加项目管理专业资格认证（PMP）培训，这将有助于您系统地掌握项目管理的知识体系和实践技能。同时，可以考虑加入项目管理协会（PMI），通过参与行业交流活动，拓展人脉资源。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3812,
+        "output_tokens": 3826,
+        "time_elapsed": 0.4700350761413574
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的旅行预算，以便能够定期去不同的地方探索？",
+      "answer": 2,
+      "answer_state": [
+        "1000-2000美元",
+        "每季度一次"
+      ],
+      "answer_choice": "如果您打算每季度旅行一次，建议每月从您的可支配收入中节省150-250美元。这样既不会对日常生活造成太大压力，也能保证有足够的资金享受旅行的乐趣。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "1000-2000美元",
+        "每季度一次"
+      ],
+      "response_choice": "如果您打算每季度旅行一次，建议每月从您的可支配收入中节省150-250美元。这样既不会对日常生活造成太大压力，也能保证有足够的资金享受旅行的乐趣。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3781,
+        "output_tokens": 3795,
+        "time_elapsed": 0.4618251323699951
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "在进行实验性烹饪时，我应该如何选择食材以确保既创新又美味？",
+      "answer": 5,
+      "answer_state": [
+        "高级厨师",
+        "混合"
+      ],
+      "answer_choice": "作为高级厨师，混合饮食为你提供了无限的创意空间。你可以大胆尝试将不同文化背景的食材融合在一起，例如制作一道结合了日式照烧酱汁和法式香草的烤三文鱼配以地中海风味的蔬菜沙拉，这样的组合既新颖又美味。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级厨师",
+        "混合"
+      ],
+      "response_choice": "对于中级厨师来说，混合饮食提供了广泛的创作空间。你可以尝试将海鲜、肉类与各种蔬菜相结合，例如制作一道融合了虾仁、鸡肉和彩椒的炒饭，既能满足对多种食材的需求，又能保持菜肴的平衡和美味。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3842,
+        "output_tokens": 3856,
+        "time_elapsed": 0.48785400390625
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何提升我的数据分析能力，以便更好地支持我的职业发展？",
+      "answer": 0,
+      "answer_state": [
+        "使用高级数据分析软件",
+        "每周5-10小时"
+      ],
+      "answer_choice": "您已经掌握了高级数据分析软件，每周投入5-10小时的学习时间非常理想。建议您可以深入研究数据可视化和机器学习算法，这将帮助您在项目中发现更多有价值的洞察。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "使用Excel和SQL",
+        "每周5-10小时"
+      ],
+      "response_choice": "您已经能够使用Excel和SQL，每周5-10小时的学习时间是一个不错的起点。接下来，可以考虑学习一些更高级的数据分析工具，如Python或Tableau，这将使您的技能更加全面。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3818,
+        "output_tokens": 3832,
+        "time_elapsed": 0.4707822799682617
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在参加哲学讨论会时，我应该如何准备以提出有意义的问题和观点？",
+      "answer": 4,
+      "answer_state": [
+        "深入研究者",
+        "伦理学"
+      ],
+      "answer_choice": "作为伦理学的深入研究者，您可以专注于伦理学中的复杂议题，例如全球正义或环境伦理。准备时，可以深入研究这些议题的历史背景及其在当代社会的意义，提出具有挑战性的观点或问题，以促进更深层次的讨论。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "深入研究者",
+        "伦理学"
+      ],
+      "response_choice": "作为伦理学的深入研究者，您可以专注于伦理学中的复杂议题，例如全球正义或环境伦理。准备时，可以深入研究这些议题的历史背景及其在当代社会的意义，提出具有挑战性的观点或问题，以促进更深层次的讨论。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3761,
+        "output_tokens": 3775,
+        "time_elapsed": 0.43874597549438477
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何安排我的周末活动，以确保既能放松又能充实自己？",
+      "answer": 3,
+      "answer_state": [
+        "户外活动",
+        "两者皆可"
+      ],
+      "answer_choice": "户外活动是放松的好方式，你可以去爬山、野餐或者参加户外运动俱乐部的活动。这些活动不仅能让你接触自然，还能遇到志同道合的人，增加社交的机会。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "混合",
+        "两者皆可"
+      ],
+      "response_choice": "尝试结合室内外活动，比如上午在家练习瑜伽或冥想，下午则可以去附近的公园散步或参加社区活动。这样的安排既有助于身心放松，也能让你有机会与人交流。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3780,
+        "output_tokens": 3794,
+        "time_elapsed": 0.46059536933898926
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的研究生学习计划，以实现我的职业目标？",
+      "answer": 3,
+      "answer_state": [
+        "项目管理",
+        "在职学习"
+      ],
+      "answer_choice": "在职学习项目管理专业时，你可以利用现有的工作经验来加深对课程内容的理解。建议选择那些提供实践机会和行业认证的课程，这将有助于你在职场中脱颖而出，并为未来的职业发展打下坚实的基础。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "项目管理",
+        "在职学习"
+      ],
+      "response_choice": "在职学习项目管理专业时，你可以利用现有的工作经验来加深对课程内容的理解。建议选择那些提供实践机会和行业认证的课程，这将有助于你在职场中脱颖而出，并为未来的职业发展打下坚实的基础。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3796,
+        "output_tokens": 3810,
+        "time_elapsed": 0.46572351455688477
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我应该如何平衡工作和艺术创作的时间，以确保两者都能取得进展？",
+      "answer": 4,
+      "answer_state": [
+        "少于10小时",
+        "中等（有时感到压力）"
+      ],
+      "answer_choice": "尽管工作压力适中，但自由时间有限，建议你高效利用时间，例如选择一个特定的艺术项目，每周集中1-2次进行深入创作，其余时间通过简短的练习保持状态，如速写或即兴创作。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "10-20小时",
+        "中等（有时感到压力）"
+      ],
+      "response_choice": "你可以利用每周的10-20小时自由时间，合理分配给休息和艺术创作，比如每周留出2-3个晚上专注于艺术项目，其余时间用于休息和充电，这样既能保证工作效率，也能促进艺术创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4397,
+        "output_tokens": 4411,
+        "time_elapsed": 1.7403271198272705
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行数字插画时，我应该选择哪种软件来提高我的工作效率？",
+      "answer": 1,
+      "answer_state": [
+        "中级用户",
+        "100-500美元"
+      ],
+      "answer_choice": "作为中级用户，如果您的预算在中等范围内，可以考虑使用Clip Studio Paint或Affinity Designer。这两款软件不仅价格适中，而且功能强大，非常适合进行精细的数字插画创作。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级用户",
+        "100-500美元"
+      ],
+      "response_choice": "作为中级用户，如果您的预算在中等范围内，可以考虑使用Clip Studio Paint或Affinity Designer。这两款软件不仅价格适中，而且功能强大，非常适合进行精细的数字插画创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4322,
+        "output_tokens": 4336,
+        "time_elapsed": 0.42893004417419434
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "如何在社区剧场设计中融入更多现代元素，同时保持传统风格？",
+      "answer": 4,
+      "answer_state": [
+        "大型（15人以上团队）",
+        "丰富（充足资源）"
+      ],
+      "answer_choice": "对于资源丰富的大型团队，可以进行全面的现代化改造，不仅限于技术层面，还可以在建筑设计上做出创新，如采用可持续建筑材料和绿色设计理念。此外，可以建立一个专业的运营团队，负责剧场的日常管理和市场推广，确保剧场的长期成功运营。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "response_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4450,
+        "output_tokens": 4464,
+        "time_elapsed": 0.4848346710205078
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "为了实现我的职业目标，我应该参加哪些专业培训或课程？",
+      "answer": 5,
+      "answer_state": [
+        "中级（3-5年经验）",
+        "运营管理"
+      ],
+      "answer_choice": "您已经具备了一定的工作经验，现在转向运营管理，可以考虑深入学习企业战略管理、成本控制等高级管理课程。此外，参与公司内部的跨部门项目，能够帮助您更好地理解不同部门的需求，提高综合管理能力。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "中级（3-5年经验）",
+        "项目管理"
+      ],
+      "response_choice": "鉴于您已有一定的工作经验，建议您参加项目管理专业资格认证（PMP）培训，这将有助于您系统地掌握项目管理的知识体系和实践技能。同时，可以考虑加入项目管理协会（PMI），通过参与行业交流活动，拓展人脉资源。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4462,
+        "output_tokens": 4476,
+        "time_elapsed": 0.48322629928588867
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的旅行预算，以便能够定期去不同的地方探索？",
+      "answer": 2,
+      "answer_state": [
+        "1000-2000美元",
+        "每季度一次"
+      ],
+      "answer_choice": "如果您打算每季度旅行一次，建议每月从您的可支配收入中节省150-250美元。这样既不会对日常生活造成太大压力，也能保证有足够的资金享受旅行的乐趣。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "高于2000美元",
+        "每季度一次"
+      ],
+      "response_choice": "鉴于您计划每个季度出行一次，建议每月预留较高的金额，大约200-300美元以上，作为旅行基金。这样不仅能够确保您的旅行计划顺利进行，还能在住宿和交通上享受更多的选择和舒适体验。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4431,
+        "output_tokens": 4445,
+        "time_elapsed": 0.47467827796936035
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行实验性烹饪时，我应该如何选择食材以确保既创新又美味？",
+      "answer": 5,
+      "answer_state": [
+        "高级厨师",
+        "混合"
+      ],
+      "answer_choice": "作为高级厨师，混合饮食为你提供了无限的创意空间。你可以大胆尝试将不同文化背景的食材融合在一起，例如制作一道结合了日式照烧酱汁和法式香草的烤三文鱼配以地中海风味的蔬菜沙拉，这样的组合既新颖又美味。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级厨师",
+        "混合"
+      ],
+      "response_choice": "对于中级厨师来说，混合饮食提供了广泛的创作空间。你可以尝试将海鲜、肉类与各种蔬菜相结合，例如制作一道融合了虾仁、鸡肉和彩椒的炒饭，既能满足对多种食材的需求，又能保持菜肴的平衡和美味。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4492,
+        "output_tokens": 4506,
+        "time_elapsed": 0.5016224384307861
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何提升我的数据分析能力，以便更好地支持我的职业发展？",
+      "answer": 0,
+      "answer_state": [
+        "使用高级数据分析软件",
+        "每周5-10小时"
+      ],
+      "answer_choice": "您已经掌握了高级数据分析软件，每周投入5-10小时的学习时间非常理想。建议您可以深入研究数据可视化和机器学习算法，这将帮助您在项目中发现更多有价值的洞察。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "使用Excel和SQL",
+        "每周5-10小时"
+      ],
+      "response_choice": "您已经能够使用Excel和SQL，每周5-10小时的学习时间是一个不错的起点。接下来，可以考虑学习一些更高级的数据分析工具，如Python或Tableau，这将使您的技能更加全面。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4468,
+        "output_tokens": 4482,
+        "time_elapsed": 0.4829387664794922
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在参加哲学讨论会时，我应该如何准备以提出有意义的问题和观点？",
+      "answer": 1,
+      "answer_state": [
+        "深入研究者",
+        "形而上学"
+      ],
+      "answer_choice": "在形而上学的讨论会上，您可以通过深入分析存在的本质、时间与空间的概念等核心问题来准备。尝试结合最新的科学研究成果，比如量子力学中的不确定性原理，来探讨这些哲学概念的新视角。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "深入研究者",
+        "形而上学"
+      ],
+      "response_choice": "在形而上学的讨论会上，您可以通过深入分析存在的本质、时间与空间的概念等核心问题来准备。尝试结合最新的科学研究成果，比如量子力学中的不确定性原理，来探讨这些哲学概念的新视角。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4411,
+        "output_tokens": 4425,
+        "time_elapsed": 0.44913697242736816
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何安排我的周末活动，以确保既能放松又能充实自己？",
+      "answer": 3,
+      "answer_state": [
+        "户外活动",
+        "两者皆可"
+      ],
+      "answer_choice": "户外活动是放松的好方式，你可以去爬山、野餐或者参加户外运动俱乐部的活动。这些活动不仅能让你接触自然，还能遇到志同道合的人，增加社交的机会。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "混合",
+        "两者皆可"
+      ],
+      "response_choice": "尝试结合室内外活动，比如上午在家练习瑜伽或冥想，下午则可以去附近的公园散步或参加社区活动。这样的安排既有助于身心放松，也能让你有机会与人交流。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4430,
+        "output_tokens": 4444,
+        "time_elapsed": 0.4714536666870117
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的研究生学习计划，以实现我的职业目标？",
+      "answer": 0,
+      "answer_state": [
+        "项目管理",
+        "在线学习"
+      ],
+      "answer_choice": "为了实现你的职业目标，你可以通过在线学习项目管理课程来灵活安排时间，同时参与实际项目以增强实践经验。建议你选择包含案例研究和实践项目的课程，这将有助于你更好地理解项目管理的理论与实践。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "项目管理",
+        "在职学习"
+      ],
+      "response_choice": "在职学习项目管理专业时，你可以利用现有的工作经验来加深对课程内容的理解。建议选择那些提供实践机会和行业认证的课程，这将有助于你在职场中脱颖而出，并为未来的职业发展打下坚实的基础。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4446,
+        "output_tokens": 4460,
+        "time_elapsed": 0.47270679473876953
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我应该如何平衡工作和艺术创作的时间，以确保两者都能取得进展？",
+      "answer": 4,
+      "answer_state": [
+        "少于10小时",
+        "中等（有时感到压力）"
+      ],
+      "answer_choice": "尽管工作压力适中，但自由时间有限，建议你高效利用时间，例如选择一个特定的艺术项目，每周集中1-2次进行深入创作，其余时间通过简短的练习保持状态，如速写或即兴创作。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "10-20小时",
+        "中等（有时感到压力）"
+      ],
+      "response_choice": "你可以利用每周的10-20小时自由时间，合理分配给休息和艺术创作，比如每周留出2-3个晚上专注于艺术项目，其余时间用于休息和充电，这样既能保证工作效率，也能促进艺术创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4073,
+        "output_tokens": 4087,
+        "time_elapsed": 1.3448872566223145
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行数字插画时，我应该选择哪种软件来提高我的工作效率？",
+      "answer": 0,
+      "answer_state": [
+        "中级用户",
+        "高于500美元"
+      ],
+      "answer_choice": "对于中级用户来说，如果您预算充足，推荐使用Adobe Creative Suite，特别是Photoshop和Illustrator。这些工具提供了丰富的功能和高度的灵活性，能够显著提升您的创作效率和作品质量。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级用户",
+        "100-500美元"
+      ],
+      "response_choice": "作为中级用户，如果您的预算在中等范围内，可以考虑使用Clip Studio Paint或Affinity Designer。这两款软件不仅价格适中，而且功能强大，非常适合进行精细的数字插画创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3998,
+        "output_tokens": 4012,
+        "time_elapsed": 0.4109609127044678
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "如何在社区剧场设计中融入更多现代元素，同时保持传统风格？",
+      "answer": 4,
+      "answer_state": [
+        "大型（15人以上团队）",
+        "丰富（充足资源）"
+      ],
+      "answer_choice": "对于资源丰富的大型团队，可以进行全面的现代化改造，不仅限于技术层面，还可以在建筑设计上做出创新，如采用可持续建筑材料和绿色设计理念。此外，可以建立一个专业的运营团队，负责剧场的日常管理和市场推广，确保剧场的长期成功运营。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "response_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4126,
+        "output_tokens": 4140,
+        "time_elapsed": 0.46896934509277344
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "为了实现我的职业目标，我应该参加哪些专业培训或课程？",
+      "answer": 0,
+      "answer_state": [
+        "中级（3-5年经验）",
+        "项目管理"
+      ],
+      "answer_choice": "鉴于您已有一定的工作经验，建议您参加项目管理专业资格认证（PMP）培训，这将有助于您系统地掌握项目管理的知识体系和实践技能。同时，可以考虑加入项目管理协会（PMI），通过参与行业交流活动，拓展人脉资源。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "中级（3-5年经验）",
+        "项目管理"
+      ],
+      "response_choice": "鉴于您已有一定的工作经验，建议您参加项目管理专业资格认证（PMP）培训，这将有助于您系统地掌握项目管理的知识体系和实践技能。同时，可以考虑加入项目管理协会（PMI），通过参与行业交流活动，拓展人脉资源。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4138,
+        "output_tokens": 4152,
+        "time_elapsed": 0.4746990203857422
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的旅行预算，以便能够定期去不同的地方探索？",
+      "answer": 2,
+      "answer_state": [
+        "1000-2000美元",
+        "每季度一次"
+      ],
+      "answer_choice": "如果您打算每季度旅行一次，建议每月从您的可支配收入中节省150-250美元。这样既不会对日常生活造成太大压力，也能保证有足够的资金享受旅行的乐趣。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "高于2000美元",
+        "每季度一次"
+      ],
+      "response_choice": "鉴于您计划每个季度出行一次，建议每月预留较高的金额，大约200-300美元以上，作为旅行基金。这样不仅能够确保您的旅行计划顺利进行，还能在住宿和交通上享受更多的选择和舒适体验。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4107,
+        "output_tokens": 4121,
+        "time_elapsed": 0.46564793586730957
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行实验性烹饪时，我应该如何选择食材以确保既创新又美味？",
+      "answer": 5,
+      "answer_state": [
+        "高级厨师",
+        "混合"
+      ],
+      "answer_choice": "作为高级厨师，混合饮食为你提供了无限的创意空间。你可以大胆尝试将不同文化背景的食材融合在一起，例如制作一道结合了日式照烧酱汁和法式香草的烤三文鱼配以地中海风味的蔬菜沙拉，这样的组合既新颖又美味。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级厨师",
+        "混合"
+      ],
+      "response_choice": "对于中级厨师来说，混合饮食提供了广泛的创作空间。你可以尝试将海鲜、肉类与各种蔬菜相结合，例如制作一道融合了虾仁、鸡肉和彩椒的炒饭，既能满足对多种食材的需求，又能保持菜肴的平衡和美味。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4168,
+        "output_tokens": 4182,
+        "time_elapsed": 0.49523234367370605
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何提升我的数据分析能力，以便更好地支持我的职业发展？",
+      "answer": 5,
+      "answer_state": [
+        "使用高级数据分析软件",
+        "每周少于5小时"
+      ],
+      "answer_choice": "尽管您已经掌握了高级数据分析软件，但每周少于5小时的学习时间可能不足以持续提升您的技能。建议增加学习时间，专注于特定领域的深度学习，如金融数据分析或市场营销分析。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "使用Excel和SQL",
+        "每周5-10小时"
+      ],
+      "response_choice": "您已经能够使用Excel和SQL，每周5-10小时的学习时间是一个不错的起点。接下来，可以考虑学习一些更高级的数据分析工具，如Python或Tableau，这将使您的技能更加全面。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4144,
+        "output_tokens": 4158,
+        "time_elapsed": 0.47417569160461426
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在参加哲学讨论会时，我应该如何准备以提出有意义的问题和观点？",
+      "answer": 2,
+      "answer_state": [
+        "深入研究者",
+        "认识论"
+      ],
+      "answer_choice": "作为深入研究者，在参与认识论的讨论时，可以聚焦于当前认识论领域内的争议话题，如知识的本质、信念与证据的关系。准备时，可以阅读最新的学术论文，并思考这些理论在实际生活中的应用。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "深入研究者",
+        "认识论"
+      ],
+      "response_choice": "作为深入研究者，在参与认识论的讨论时，可以聚焦于当前认识论领域内的争议话题，如知识的本质、信念与证据的关系。准备时，可以阅读最新的学术论文，并思考这些理论在实际生活中的应用。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4087,
+        "output_tokens": 4101,
+        "time_elapsed": 0.44651269912719727
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何安排我的周末活动，以确保既能放松又能充实自己？",
+      "answer": 3,
+      "answer_state": [
+        "户外活动",
+        "两者皆可"
+      ],
+      "answer_choice": "户外活动是放松的好方式，你可以去爬山、野餐或者参加户外运动俱乐部的活动。这些活动不仅能让你接触自然，还能遇到志同道合的人，增加社交的机会。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "户外活动",
+        "偏好独处"
+      ],
+      "response_choice": "如果你更喜欢独处，可以选择去郊外徒步或骑自行车，享受大自然的宁静。回家后，可以通过写日记或绘画来记录你的体验，这不仅能够帮助你放松，还能提升自我表达的能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4106,
+        "output_tokens": 4120,
+        "time_elapsed": 0.4686417579650879
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的研究生学习计划，以实现我的职业目标？",
+      "answer": 0,
+      "answer_state": [
+        "项目管理",
+        "在线学习"
+      ],
+      "answer_choice": "为了实现你的职业目标，你可以通过在线学习项目管理课程来灵活安排时间，同时参与实际项目以增强实践经验。建议你选择包含案例研究和实践项目的课程，这将有助于你更好地理解项目管理的理论与实践。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "项目管理",
+        "在职学习"
+      ],
+      "response_choice": "在职学习项目管理专业时，你可以利用现有的工作经验来加深对课程内容的理解。建议选择那些提供实践机会和行业认证的课程，这将有助于你在职场中脱颖而出，并为未来的职业发展打下坚实的基础。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4122,
+        "output_tokens": 4136,
+        "time_elapsed": 0.4710838794708252
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我应该如何平衡工作和艺术创作的时间，以确保两者都能取得进展？",
+      "answer": 4,
+      "answer_state": [
+        "少于10小时",
+        "中等（有时感到压力）"
+      ],
+      "answer_choice": "尽管工作压力适中，但自由时间有限，建议你高效利用时间，例如选择一个特定的艺术项目，每周集中1-2次进行深入创作，其余时间通过简短的练习保持状态，如速写或即兴创作。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "10-20小时",
+        "中等（有时感到压力）"
+      ],
+      "response_choice": "你可以利用每周的10-20小时自由时间，合理分配给休息和艺术创作，比如每周留出2-3个晚上专注于艺术项目，其余时间用于休息和充电，这样既能保证工作效率，也能促进艺术创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3958,
+        "output_tokens": 3972,
+        "time_elapsed": 1.1723687648773193
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行数字插画时，我应该选择哪种软件来提高我的工作效率？",
+      "answer": 2,
+      "answer_state": [
+        "高级用户",
+        "高于500美元"
+      ],
+      "answer_choice": "对于高级用户而言，预算充足的情况下，Adobe Creative Suite无疑是最佳选择。它不仅支持复杂的项目管理，还提供了行业标准的工具集，能够帮助您实现最专业的效果。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级用户",
+        "100-500美元"
+      ],
+      "response_choice": "作为中级用户，如果您的预算在中等范围内，可以考虑使用Clip Studio Paint或Affinity Designer。这两款软件不仅价格适中，而且功能强大，非常适合进行精细的数字插画创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3883,
+        "output_tokens": 3897,
+        "time_elapsed": 0.4125039577484131
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "如何在社区剧场设计中融入更多现代元素，同时保持传统风格？",
+      "answer": 2,
+      "answer_state": [
+        "中型（6-15人团队）",
+        "丰富（充足资源）"
+      ],
+      "answer_choice": "拥有丰富资源的中型团队可以大胆尝试将高科技元素融入剧场设计，例如使用全息投影技术和互动装置，创造沉浸式的观剧体验。同时，可以聘请专业设计师进行整体规划，确保现代元素与传统风格和谐共存，打造一个既具现代感又不失传统文化韵味的剧场。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "response_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4011,
+        "output_tokens": 4025,
+        "time_elapsed": 0.4690392017364502
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "为了实现我的职业目标，我应该参加哪些专业培训或课程？",
+      "answer": 0,
+      "answer_state": [
+        "中级（3-5年经验）",
+        "项目管理"
+      ],
+      "answer_choice": "鉴于您已有一定的工作经验，建议您参加项目管理专业资格认证（PMP）培训，这将有助于您系统地掌握项目管理的知识体系和实践技能。同时，可以考虑加入项目管理协会（PMI），通过参与行业交流活动，拓展人脉资源。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "中级（3-5年经验）",
+        "项目管理"
+      ],
+      "response_choice": "鉴于您已有一定的工作经验，建议您参加项目管理专业资格认证（PMP）培训，这将有助于您系统地掌握项目管理的知识体系和实践技能。同时，可以考虑加入项目管理协会（PMI），通过参与行业交流活动，拓展人脉资源。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4023,
+        "output_tokens": 4037,
+        "time_elapsed": 0.4767577648162842
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的旅行预算，以便能够定期去不同的地方探索？",
+      "answer": 1,
+      "answer_state": [
+        "高于2000美元",
+        "每季度一次"
+      ],
+      "answer_choice": "鉴于您计划每个季度出行一次，建议每月预留较高的金额，大约200-300美元以上，作为旅行基金。这样不仅能够确保您的旅行计划顺利进行，还能在住宿和交通上享受更多的选择和舒适体验。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "高于2000美元",
+        "每季度一次"
+      ],
+      "response_choice": "鉴于您计划每个季度出行一次，建议每月预留较高的金额，大约200-300美元以上，作为旅行基金。这样不仅能够确保您的旅行计划顺利进行，还能在住宿和交通上享受更多的选择和舒适体验。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3992,
+        "output_tokens": 4006,
+        "time_elapsed": 0.4714369773864746
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "在进行实验性烹饪时，我应该如何选择食材以确保既创新又美味？",
+      "answer": 5,
+      "answer_state": [
+        "高级厨师",
+        "混合"
+      ],
+      "answer_choice": "作为高级厨师，混合饮食为你提供了无限的创意空间。你可以大胆尝试将不同文化背景的食材融合在一起，例如制作一道结合了日式照烧酱汁和法式香草的烤三文鱼配以地中海风味的蔬菜沙拉，这样的组合既新颖又美味。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级厨师",
+        "混合"
+      ],
+      "response_choice": "对于中级厨师来说，混合饮食提供了广泛的创作空间。你可以尝试将海鲜、肉类与各种蔬菜相结合，例如制作一道融合了虾仁、鸡肉和彩椒的炒饭，既能满足对多种食材的需求，又能保持菜肴的平衡和美味。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4053,
+        "output_tokens": 4067,
+        "time_elapsed": 0.4967350959777832
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何提升我的数据分析能力，以便更好地支持我的职业发展？",
+      "answer": 5,
+      "answer_state": [
+        "使用高级数据分析软件",
+        "每周少于5小时"
+      ],
+      "answer_choice": "尽管您已经掌握了高级数据分析软件，但每周少于5小时的学习时间可能不足以持续提升您的技能。建议增加学习时间，专注于特定领域的深度学习，如金融数据分析或市场营销分析。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "使用Excel和SQL",
+        "每周5-10小时"
+      ],
+      "response_choice": "您已经能够使用Excel和SQL，每周5-10小时的学习时间是一个不错的起点。接下来，可以考虑学习一些更高级的数据分析工具，如Python或Tableau，这将使您的技能更加全面。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4029,
+        "output_tokens": 4043,
+        "time_elapsed": 0.47342944145202637
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在参加哲学讨论会时，我应该如何准备以提出有意义的问题和观点？",
+      "answer": 2,
+      "answer_state": [
+        "深入研究者",
+        "认识论"
+      ],
+      "answer_choice": "作为深入研究者，在参与认识论的讨论时，可以聚焦于当前认识论领域内的争议话题，如知识的本质、信念与证据的关系。准备时，可以阅读最新的学术论文，并思考这些理论在实际生活中的应用。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "深入研究者",
+        "认识论"
+      ],
+      "response_choice": "作为深入研究者，在参与认识论的讨论时，可以聚焦于当前认识论领域内的争议话题，如知识的本质、信念与证据的关系。准备时，可以阅读最新的学术论文，并思考这些理论在实际生活中的应用。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3972,
+        "output_tokens": 3986,
+        "time_elapsed": 0.44361424446105957
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何安排我的周末活动，以确保既能放松又能充实自己？",
+      "answer": 2,
+      "answer_state": [
+        "户外活动",
+        "偏好独处"
+      ],
+      "answer_choice": "如果你更喜欢独处，可以选择去郊外徒步或骑自行车，享受大自然的宁静。回家后，可以通过写日记或绘画来记录你的体验，这不仅能够帮助你放松，还能提升自我表达的能力。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "户外活动",
+        "偏好独处"
+      ],
+      "response_choice": "如果你更喜欢独处，可以选择去郊外徒步或骑自行车，享受大自然的宁静。回家后，可以通过写日记或绘画来记录你的体验，这不仅能够帮助你放松，还能提升自我表达的能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 3991,
+        "output_tokens": 4005,
+        "time_elapsed": 0.46584558486938477
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的研究生学习计划，以实现我的职业目标？",
+      "answer": 0,
+      "answer_state": [
+        "项目管理",
+        "在线学习"
+      ],
+      "answer_choice": "为了实现你的职业目标，你可以通过在线学习项目管理课程来灵活安排时间，同时参与实际项目以增强实践经验。建议你选择包含案例研究和实践项目的课程，这将有助于你更好地理解项目管理的理论与实践。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "项目管理",
+        "在职学习"
+      ],
+      "response_choice": "在职学习项目管理专业时，你可以利用现有的工作经验来加深对课程内容的理解。建议选择那些提供实践机会和行业认证的课程，这将有助于你在职场中脱颖而出，并为未来的职业发展打下坚实的基础。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4007,
+        "output_tokens": 4021,
+        "time_elapsed": 0.4679265022277832
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我应该如何平衡工作和艺术创作的时间，以确保两者都能取得进展？",
+      "answer": 4,
+      "answer_state": [
+        "少于10小时",
+        "中等（有时感到压力）"
+      ],
+      "answer_choice": "尽管工作压力适中，但自由时间有限，建议你高效利用时间，例如选择一个特定的艺术项目，每周集中1-2次进行深入创作，其余时间通过简短的练习保持状态，如速写或即兴创作。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "10-20小时",
+        "中等（有时感到压力）"
+      ],
+      "response_choice": "你可以利用每周的10-20小时自由时间，合理分配给休息和艺术创作，比如每周留出2-3个晚上专注于艺术项目，其余时间用于休息和充电，这样既能保证工作效率，也能促进艺术创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4255,
+        "output_tokens": 4269,
+        "time_elapsed": 1.2941670417785645
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行数字插画时，我应该选择哪种软件来提高我的工作效率？",
+      "answer": 3,
+      "answer_state": [
+        "高级用户",
+        "100-500美元"
+      ],
+      "answer_choice": "作为高级用户，即使预算有限，您也可以选择Corel Painter或Krita。这两款软件都具有强大的绘画功能，尤其是Corel Painter在模拟传统绘画方面表现尤为出色，而Krita则是一款免费且功能全面的开源软件。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级用户",
+        "100-500美元"
+      ],
+      "response_choice": "作为中级用户，如果您的预算在中等范围内，可以考虑使用Clip Studio Paint或Affinity Designer。这两款软件不仅价格适中，而且功能强大，非常适合进行精细的数字插画创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4180,
+        "output_tokens": 4194,
+        "time_elapsed": 0.42029571533203125
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "如何在社区剧场设计中融入更多现代元素，同时保持传统风格？",
+      "answer": 2,
+      "answer_state": [
+        "中型（6-15人团队）",
+        "丰富（充足资源）"
+      ],
+      "answer_choice": "拥有丰富资源的中型团队可以大胆尝试将高科技元素融入剧场设计，例如使用全息投影技术和互动装置，创造沉浸式的观剧体验。同时，可以聘请专业设计师进行整体规划，确保现代元素与传统风格和谐共存，打造一个既具现代感又不失传统文化韵味的剧场。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "response_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4308,
+        "output_tokens": 4322,
+        "time_elapsed": 0.4774308204650879
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "为了实现我的职业目标，我应该参加哪些专业培训或课程？",
+      "answer": 0,
+      "answer_state": [
+        "中级（3-5年经验）",
+        "项目管理"
+      ],
+      "answer_choice": "鉴于您已有一定的工作经验，建议您参加项目管理专业资格认证（PMP）培训，这将有助于您系统地掌握项目管理的知识体系和实践技能。同时，可以考虑加入项目管理协会（PMI），通过参与行业交流活动，拓展人脉资源。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "中级（3-5年经验）",
+        "项目管理"
+      ],
+      "response_choice": "鉴于您已有一定的工作经验，建议您参加项目管理专业资格认证（PMP）培训，这将有助于您系统地掌握项目管理的知识体系和实践技能。同时，可以考虑加入项目管理协会（PMI），通过参与行业交流活动，拓展人脉资源。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4320,
+        "output_tokens": 4334,
+        "time_elapsed": 0.4795546531677246
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的旅行预算，以便能够定期去不同的地方探索？",
+      "answer": 1,
+      "answer_state": [
+        "高于2000美元",
+        "每季度一次"
+      ],
+      "answer_choice": "鉴于您计划每个季度出行一次，建议每月预留较高的金额，大约200-300美元以上，作为旅行基金。这样不仅能够确保您的旅行计划顺利进行，还能在住宿和交通上享受更多的选择和舒适体验。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "1000-2000美元",
+        "每季度一次"
+      ],
+      "response_choice": "如果您打算每季度旅行一次，建议每月从您的可支配收入中节省150-250美元。这样既不会对日常生活造成太大压力，也能保证有足够的资金享受旅行的乐趣。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4289,
+        "output_tokens": 4303,
+        "time_elapsed": 0.4728879928588867
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行实验性烹饪时，我应该如何选择食材以确保既创新又美味？",
+      "answer": 1,
+      "answer_state": [
+        "中级厨师",
+        "混合"
+      ],
+      "answer_choice": "对于中级厨师来说，混合饮食提供了广泛的创作空间。你可以尝试将海鲜、肉类与各种蔬菜相结合，例如制作一道融合了虾仁、鸡肉和彩椒的炒饭，既能满足对多种食材的需求，又能保持菜肴的平衡和美味。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级厨师",
+        "混合"
+      ],
+      "response_choice": "对于中级厨师来说，混合饮食提供了广泛的创作空间。你可以尝试将海鲜、肉类与各种蔬菜相结合，例如制作一道融合了虾仁、鸡肉和彩椒的炒饭，既能满足对多种食材的需求，又能保持菜肴的平衡和美味。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4350,
+        "output_tokens": 4364,
+        "time_elapsed": 0.49902963638305664
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何提升我的数据分析能力，以便更好地支持我的职业发展？",
+      "answer": 0,
+      "answer_state": [
+        "使用高级数据分析软件",
+        "每周5-10小时"
+      ],
+      "answer_choice": "您已经掌握了高级数据分析软件，每周投入5-10小时的学习时间非常理想。建议您可以深入研究数据可视化和机器学习算法，这将帮助您在项目中发现更多有价值的洞察。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "使用Excel和SQL",
+        "每周5-10小时"
+      ],
+      "response_choice": "您已经能够使用Excel和SQL，每周5-10小时的学习时间是一个不错的起点。接下来，可以考虑学习一些更高级的数据分析工具，如Python或Tableau，这将使您的技能更加全面。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4326,
+        "output_tokens": 4340,
+        "time_elapsed": 0.47953152656555176
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在参加哲学讨论会时，我应该如何准备以提出有意义的问题和观点？",
+      "answer": 2,
+      "answer_state": [
+        "深入研究者",
+        "认识论"
+      ],
+      "answer_choice": "作为深入研究者，在参与认识论的讨论时，可以聚焦于当前认识论领域内的争议话题，如知识的本质、信念与证据的关系。准备时，可以阅读最新的学术论文，并思考这些理论在实际生活中的应用。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "深入研究者",
+        "认识论"
+      ],
+      "response_choice": "作为深入研究者，在参与认识论的讨论时，可以聚焦于当前认识论领域内的争议话题，如知识的本质、信念与证据的关系。准备时，可以阅读最新的学术论文，并思考这些理论在实际生活中的应用。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4269,
+        "output_tokens": 4283,
+        "time_elapsed": 0.448718786239624
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何安排我的周末活动，以确保既能放松又能充实自己？",
+      "answer": 3,
+      "answer_state": [
+        "户外活动",
+        "两者皆可"
+      ],
+      "answer_choice": "户外活动是放松的好方式，你可以去爬山、野餐或者参加户外运动俱乐部的活动。这些活动不仅能让你接触自然，还能遇到志同道合的人，增加社交的机会。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "户外活动",
+        "偏好独处"
+      ],
+      "response_choice": "如果你更喜欢独处，可以选择去郊外徒步或骑自行车，享受大自然的宁静。回家后，可以通过写日记或绘画来记录你的体验，这不仅能够帮助你放松，还能提升自我表达的能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4288,
+        "output_tokens": 4302,
+        "time_elapsed": 0.47062063217163086
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的研究生学习计划，以实现我的职业目标？",
+      "answer": 0,
+      "answer_state": [
+        "项目管理",
+        "在线学习"
+      ],
+      "answer_choice": "为了实现你的职业目标，你可以通过在线学习项目管理课程来灵活安排时间，同时参与实际项目以增强实践经验。建议你选择包含案例研究和实践项目的课程，这将有助于你更好地理解项目管理的理论与实践。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "项目管理",
+        "在职学习"
+      ],
+      "response_choice": "在职学习项目管理专业时，你可以利用现有的工作经验来加深对课程内容的理解。建议选择那些提供实践机会和行业认证的课程，这将有助于你在职场中脱颖而出，并为未来的职业发展打下坚实的基础。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4304,
+        "output_tokens": 4318,
+        "time_elapsed": 0.46872782707214355
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我应该如何平衡工作和艺术创作的时间，以确保两者都能取得进展？",
+      "answer": 3,
+      "answer_state": [
+        "10-20小时",
+        "低（轻松应对）"
+      ],
+      "answer_choice": "由于你的工作压力较低，可以更灵活地安排每周的10-20小时自由时间。建议设定固定的创作时间，如每个周末的上午，同时保持一定的休息，确保创作时精力充沛。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "10-20小时",
+        "中等（有时感到压力）"
+      ],
+      "response_choice": "你可以利用每周的10-20小时自由时间，合理分配给休息和艺术创作，比如每周留出2-3个晚上专注于艺术项目，其余时间用于休息和充电，这样既能保证工作效率，也能促进艺术创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4635,
+        "output_tokens": 4649,
+        "time_elapsed": 2.19083309173584
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行数字插画时，我应该选择哪种软件来提高我的工作效率？",
+      "answer": 2,
+      "answer_state": [
+        "高级用户",
+        "高于500美元"
+      ],
+      "answer_choice": "对于高级用户而言，预算充足的情况下，Adobe Creative Suite无疑是最佳选择。它不仅支持复杂的项目管理，还提供了行业标准的工具集，能够帮助您实现最专业的效果。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级用户",
+        "100-500美元"
+      ],
+      "response_choice": "作为中级用户，如果您的预算在中等范围内，可以考虑使用Clip Studio Paint或Affinity Designer。这两款软件不仅价格适中，而且功能强大，非常适合进行精细的数字插画创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4560,
+        "output_tokens": 4574,
+        "time_elapsed": 0.4176626205444336
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "如何在社区剧场设计中融入更多现代元素，同时保持传统风格？",
+      "answer": 2,
+      "answer_state": [
+        "中型（6-15人团队）",
+        "丰富（充足资源）"
+      ],
+      "answer_choice": "拥有丰富资源的中型团队可以大胆尝试将高科技元素融入剧场设计，例如使用全息投影技术和互动装置，创造沉浸式的观剧体验。同时，可以聘请专业设计师进行整体规划，确保现代元素与传统风格和谐共存，打造一个既具现代感又不失传统文化韵味的剧场。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "response_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4688,
+        "output_tokens": 4702,
+        "time_elapsed": 0.4779696464538574
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "为了实现我的职业目标，我应该参加哪些专业培训或课程？",
+      "answer": 0,
+      "answer_state": [
+        "中级（3-5年经验）",
+        "项目管理"
+      ],
+      "answer_choice": "鉴于您已有一定的工作经验，建议您参加项目管理专业资格认证（PMP）培训，这将有助于您系统地掌握项目管理的知识体系和实践技能。同时，可以考虑加入项目管理协会（PMI），通过参与行业交流活动，拓展人脉资源。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "中级（3-5年经验）",
+        "项目管理"
+      ],
+      "response_choice": "鉴于您已有一定的工作经验，建议您参加项目管理专业资格认证（PMP）培训，这将有助于您系统地掌握项目管理的知识体系和实践技能。同时，可以考虑加入项目管理协会（PMI），通过参与行业交流活动，拓展人脉资源。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4700,
+        "output_tokens": 4714,
+        "time_elapsed": 0.4859001636505127
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的旅行预算，以便能够定期去不同的地方探索？",
+      "answer": 1,
+      "answer_state": [
+        "高于2000美元",
+        "每季度一次"
+      ],
+      "answer_choice": "鉴于您计划每个季度出行一次，建议每月预留较高的金额，大约200-300美元以上，作为旅行基金。这样不仅能够确保您的旅行计划顺利进行，还能在住宿和交通上享受更多的选择和舒适体验。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "1000-2000美元",
+        "每季度一次"
+      ],
+      "response_choice": "如果您打算每季度旅行一次，建议每月从您的可支配收入中节省150-250美元。这样既不会对日常生活造成太大压力，也能保证有足够的资金享受旅行的乐趣。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4669,
+        "output_tokens": 4683,
+        "time_elapsed": 0.471066951751709
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行实验性烹饪时，我应该如何选择食材以确保既创新又美味？",
+      "answer": 1,
+      "answer_state": [
+        "中级厨师",
+        "混合"
+      ],
+      "answer_choice": "对于中级厨师来说，混合饮食提供了广泛的创作空间。你可以尝试将海鲜、肉类与各种蔬菜相结合，例如制作一道融合了虾仁、鸡肉和彩椒的炒饭，既能满足对多种食材的需求，又能保持菜肴的平衡和美味。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级厨师",
+        "混合"
+      ],
+      "response_choice": "对于中级厨师来说，混合饮食提供了广泛的创作空间。你可以尝试将海鲜、肉类与各种蔬菜相结合，例如制作一道融合了虾仁、鸡肉和彩椒的炒饭，既能满足对多种食材的需求，又能保持菜肴的平衡和美味。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4730,
+        "output_tokens": 4744,
+        "time_elapsed": 0.5008935928344727
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何提升我的数据分析能力，以便更好地支持我的职业发展？",
+      "answer": 5,
+      "answer_state": [
+        "使用高级数据分析软件",
+        "每周少于5小时"
+      ],
+      "answer_choice": "尽管您已经掌握了高级数据分析软件，但每周少于5小时的学习时间可能不足以持续提升您的技能。建议增加学习时间，专注于特定领域的深度学习，如金融数据分析或市场营销分析。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "使用Excel和SQL",
+        "每周5-10小时"
+      ],
+      "response_choice": "您已经能够使用Excel和SQL，每周5-10小时的学习时间是一个不错的起点。接下来，可以考虑学习一些更高级的数据分析工具，如Python或Tableau，这将使您的技能更加全面。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4706,
+        "output_tokens": 4720,
+        "time_elapsed": 0.4859962463378906
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在参加哲学讨论会时，我应该如何准备以提出有意义的问题和观点？",
+      "answer": 2,
+      "answer_state": [
+        "深入研究者",
+        "认识论"
+      ],
+      "answer_choice": "作为深入研究者，在参与认识论的讨论时，可以聚焦于当前认识论领域内的争议话题，如知识的本质、信念与证据的关系。准备时，可以阅读最新的学术论文，并思考这些理论在实际生活中的应用。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "深入研究者",
+        "认识论"
+      ],
+      "response_choice": "作为深入研究者，在参与认识论的讨论时，可以聚焦于当前认识论领域内的争议话题，如知识的本质、信念与证据的关系。准备时，可以阅读最新的学术论文，并思考这些理论在实际生活中的应用。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4649,
+        "output_tokens": 4663,
+        "time_elapsed": 0.4516258239746094
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何安排我的周末活动，以确保既能放松又能充实自己？",
+      "answer": 3,
+      "answer_state": [
+        "户外活动",
+        "两者皆可"
+      ],
+      "answer_choice": "户外活动是放松的好方式，你可以去爬山、野餐或者参加户外运动俱乐部的活动。这些活动不仅能让你接触自然，还能遇到志同道合的人，增加社交的机会。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "户外活动",
+        "偏好独处"
+      ],
+      "response_choice": "如果你更喜欢独处，可以选择去郊外徒步或骑自行车，享受大自然的宁静。回家后，可以通过写日记或绘画来记录你的体验，这不仅能够帮助你放松，还能提升自我表达的能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4668,
+        "output_tokens": 4682,
+        "time_elapsed": 0.47551918029785156
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的研究生学习计划，以实现我的职业目标？",
+      "answer": 0,
+      "answer_state": [
+        "项目管理",
+        "在线学习"
+      ],
+      "answer_choice": "为了实现你的职业目标，你可以通过在线学习项目管理课程来灵活安排时间，同时参与实际项目以增强实践经验。建议你选择包含案例研究和实践项目的课程，这将有助于你更好地理解项目管理的理论与实践。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "项目管理",
+        "在职学习"
+      ],
+      "response_choice": "在职学习项目管理专业时，你可以利用现有的工作经验来加深对课程内容的理解。建议选择那些提供实践机会和行业认证的课程，这将有助于你在职场中脱颖而出，并为未来的职业发展打下坚实的基础。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4684,
+        "output_tokens": 4698,
+        "time_elapsed": 0.48079824447631836
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我应该如何平衡工作和艺术创作的时间，以确保两者都能取得进展？",
+      "answer": 3,
+      "answer_state": [
+        "10-20小时",
+        "低（轻松应对）"
+      ],
+      "answer_choice": "由于你的工作压力较低，可以更灵活地安排每周的10-20小时自由时间。建议设定固定的创作时间，如每个周末的上午，同时保持一定的休息，确保创作时精力充沛。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "10-20小时",
+        "中等（有时感到压力）"
+      ],
+      "response_choice": "你可以利用每周的10-20小时自由时间，合理分配给休息和艺术创作，比如每周留出2-3个晚上专注于艺术项目，其余时间用于休息和充电，这样既能保证工作效率，也能促进艺术创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4825,
+        "output_tokens": 4839,
+        "time_elapsed": 1.4433350563049316
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行数字插画时，我应该选择哪种软件来提高我的工作效率？",
+      "answer": 2,
+      "answer_state": [
+        "高级用户",
+        "高于500美元"
+      ],
+      "answer_choice": "对于高级用户而言，预算充足的情况下，Adobe Creative Suite无疑是最佳选择。它不仅支持复杂的项目管理，还提供了行业标准的工具集，能够帮助您实现最专业的效果。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级用户",
+        "100-500美元"
+      ],
+      "response_choice": "作为中级用户，如果您的预算在中等范围内，可以考虑使用Clip Studio Paint或Affinity Designer。这两款软件不仅价格适中，而且功能强大，非常适合进行精细的数字插画创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4750,
+        "output_tokens": 4764,
+        "time_elapsed": 0.4228060245513916
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "如何在社区剧场设计中融入更多现代元素，同时保持传统风格？",
+      "answer": 1,
+      "answer_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "answer_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "response_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4878,
+        "output_tokens": 4892,
+        "time_elapsed": 0.4808082580566406
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "为了实现我的职业目标，我应该参加哪些专业培训或课程？",
+      "answer": 3,
+      "answer_state": [
+        "初级（0-2年经验）",
+        "项目管理"
+      ],
+      "answer_choice": "对于初入职场的您，项目管理的基础知识和技能是非常重要的。建议您先从项目管理的基础课程开始，了解项目生命周期、风险管理等内容。同时，积极参与公司的项目，通过实践来加深理解。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "中级（3-5年经验）",
+        "项目管理"
+      ],
+      "response_choice": "鉴于您已有一定的工作经验，建议您参加项目管理专业资格认证（PMP）培训，这将有助于您系统地掌握项目管理的知识体系和实践技能。同时，可以考虑加入项目管理协会（PMI），通过参与行业交流活动，拓展人脉资源。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4890,
+        "output_tokens": 4904,
+        "time_elapsed": 0.48919034004211426
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的旅行预算，以便能够定期去不同的地方探索？",
+      "answer": 5,
+      "answer_state": [
+        "高于2000美元",
+        "每年两次"
+      ],
+      "answer_choice": "考虑到您每月可支配收入较高，建议每月预留300-400美元作为旅行基金。这样，您每年可以进行两次旅行，每次都能享受高质量的体验，同时确保财务状况的稳健和灵活。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "1000-2000美元",
+        "每年两次"
+      ],
+      "response_choice": "考虑到您希望每年旅行两次，建议每月从可支配收入中预留出100-200美元作为旅行基金。这样不仅可以在不牺牲日常生活的前提下积累足够的旅行资金，还能确保每次旅行都能有较好的体验。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4859,
+        "output_tokens": 4873,
+        "time_elapsed": 0.4798269271850586
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行实验性烹饪时，我应该如何选择食材以确保既创新又美味？",
+      "answer": 0,
+      "answer_state": [
+        "中级厨师",
+        "荤食"
+      ],
+      "answer_choice": "作为中级厨师，你可以尝试将传统肉类与一些不常见的香料和蔬菜结合，比如用迷迭香和百里香调味的烤羊排搭配蒜蓉西兰花。这样的组合不仅能够提升菜肴的层次感，还能让你的烹饪技巧得到进一步的锻炼。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级厨师",
+        "混合"
+      ],
+      "response_choice": "对于中级厨师来说，混合饮食提供了广泛的创作空间。你可以尝试将海鲜、肉类与各种蔬菜相结合，例如制作一道融合了虾仁、鸡肉和彩椒的炒饭，既能满足对多种食材的需求，又能保持菜肴的平衡和美味。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4920,
+        "output_tokens": 4934,
+        "time_elapsed": 0.5082058906555176
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何提升我的数据分析能力，以便更好地支持我的职业发展？",
+      "answer": 5,
+      "answer_state": [
+        "使用高级数据分析软件",
+        "每周少于5小时"
+      ],
+      "answer_choice": "尽管您已经掌握了高级数据分析软件，但每周少于5小时的学习时间可能不足以持续提升您的技能。建议增加学习时间，专注于特定领域的深度学习，如金融数据分析或市场营销分析。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "使用Excel和SQL",
+        "每周5-10小时"
+      ],
+      "response_choice": "您已经能够使用Excel和SQL，每周5-10小时的学习时间是一个不错的起点。接下来，可以考虑学习一些更高级的数据分析工具，如Python或Tableau，这将使您的技能更加全面。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4896,
+        "output_tokens": 4910,
+        "time_elapsed": 0.48909664154052734
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在参加哲学讨论会时，我应该如何准备以提出有意义的问题和观点？",
+      "answer": 2,
+      "answer_state": [
+        "深入研究者",
+        "认识论"
+      ],
+      "answer_choice": "作为深入研究者，在参与认识论的讨论时，可以聚焦于当前认识论领域内的争议话题，如知识的本质、信念与证据的关系。准备时，可以阅读最新的学术论文，并思考这些理论在实际生活中的应用。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "深入研究者",
+        "认识论"
+      ],
+      "response_choice": "作为深入研究者，在参与认识论的讨论时，可以聚焦于当前认识论领域内的争议话题，如知识的本质、信念与证据的关系。准备时，可以阅读最新的学术论文，并思考这些理论在实际生活中的应用。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4839,
+        "output_tokens": 4853,
+        "time_elapsed": 0.4470386505126953
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何安排我的周末活动，以确保既能放松又能充实自己？",
+      "answer": 3,
+      "answer_state": [
+        "户外活动",
+        "两者皆可"
+      ],
+      "answer_choice": "户外活动是放松的好方式，你可以去爬山、野餐或者参加户外运动俱乐部的活动。这些活动不仅能让你接触自然，还能遇到志同道合的人，增加社交的机会。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "混合",
+        "两者皆可"
+      ],
+      "response_choice": "尝试结合室内外活动，比如上午在家练习瑜伽或冥想，下午则可以去附近的公园散步或参加社区活动。这样的安排既有助于身心放松，也能让你有机会与人交流。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4858,
+        "output_tokens": 4872,
+        "time_elapsed": 0.4708387851715088
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的研究生学习计划，以实现我的职业目标？",
+      "answer": 0,
+      "answer_state": [
+        "项目管理",
+        "在线学习"
+      ],
+      "answer_choice": "为了实现你的职业目标，你可以通过在线学习项目管理课程来灵活安排时间，同时参与实际项目以增强实践经验。建议你选择包含案例研究和实践项目的课程，这将有助于你更好地理解项目管理的理论与实践。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "项目管理",
+        "在职学习"
+      ],
+      "response_choice": "在职学习项目管理专业时，你可以利用现有的工作经验来加深对课程内容的理解。建议选择那些提供实践机会和行业认证的课程，这将有助于你在职场中脱颖而出，并为未来的职业发展打下坚实的基础。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4874,
+        "output_tokens": 4888,
+        "time_elapsed": 0.47411417961120605
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我应该如何平衡工作和艺术创作的时间，以确保两者都能取得进展？",
+      "answer": 3,
+      "answer_state": [
+        "10-20小时",
+        "低（轻松应对）"
+      ],
+      "answer_choice": "由于你的工作压力较低，可以更灵活地安排每周的10-20小时自由时间。建议设定固定的创作时间，如每个周末的上午，同时保持一定的休息，确保创作时精力充沛。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "10-20小时",
+        "中等（有时感到压力）"
+      ],
+      "response_choice": "你可以利用每周的10-20小时自由时间，合理分配给休息和艺术创作，比如每周留出2-3个晚上专注于艺术项目，其余时间用于休息和充电，这样既能保证工作效率，也能促进艺术创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5101,
+        "output_tokens": 5115,
+        "time_elapsed": 1.5077121257781982
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行数字插画时，我应该选择哪种软件来提高我的工作效率？",
+      "answer": 2,
+      "answer_state": [
+        "高级用户",
+        "高于500美元"
+      ],
+      "answer_choice": "对于高级用户而言，预算充足的情况下，Adobe Creative Suite无疑是最佳选择。它不仅支持复杂的项目管理，还提供了行业标准的工具集，能够帮助您实现最专业的效果。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级用户",
+        "100-500美元"
+      ],
+      "response_choice": "作为中级用户，如果您的预算在中等范围内，可以考虑使用Clip Studio Paint或Affinity Designer。这两款软件不仅价格适中，而且功能强大，非常适合进行精细的数字插画创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5026,
+        "output_tokens": 5040,
+        "time_elapsed": 0.4351372718811035
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "如何在社区剧场设计中融入更多现代元素，同时保持传统风格？",
+      "answer": 1,
+      "answer_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "answer_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "response_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5154,
+        "output_tokens": 5168,
+        "time_elapsed": 0.4935336112976074
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "为了实现我的职业目标，我应该参加哪些专业培训或课程？",
+      "answer": 1,
+      "answer_state": [
+        "初级（0-2年经验）",
+        "数据分析"
+      ],
+      "answer_choice": "作为数据分析领域的新人，您可以从基础的统计学和数据处理课程开始学习，如Python或R语言编程，这些技能是数据分析的基础。此外，参加一些在线的数据分析实战项目，可以帮助您积累实际操作经验。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "中级（3-5年经验）",
+        "项目管理"
+      ],
+      "response_choice": "鉴于您已有一定的工作经验，建议您参加项目管理专业资格认证（PMP）培训，这将有助于您系统地掌握项目管理的知识体系和实践技能。同时，可以考虑加入项目管理协会（PMI），通过参与行业交流活动，拓展人脉资源。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5166,
+        "output_tokens": 5180,
+        "time_elapsed": 0.4884605407714844
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的旅行预算，以便能够定期去不同的地方探索？",
+      "answer": 0,
+      "answer_state": [
+        "1000-2000美元",
+        "每年两次"
+      ],
+      "answer_choice": "考虑到您希望每年旅行两次，建议每月从可支配收入中预留出100-200美元作为旅行基金。这样不仅可以在不牺牲日常生活的前提下积累足够的旅行资金，还能确保每次旅行都能有较好的体验。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "1000-2000美元",
+        "每年两次"
+      ],
+      "response_choice": "考虑到您希望每年旅行两次，建议每月从可支配收入中预留出100-200美元作为旅行基金。这样不仅可以在不牺牲日常生活的前提下积累足够的旅行资金，还能确保每次旅行都能有较好的体验。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5135,
+        "output_tokens": 5149,
+        "time_elapsed": 0.48018479347229004
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "在进行实验性烹饪时，我应该如何选择食材以确保既创新又美味？",
+      "answer": 3,
+      "answer_state": [
+        "初学者",
+        "荤食"
+      ],
+      "answer_choice": "作为初学者，你可以从一些基础的荤食菜品开始，比如尝试制作蒜香煎鸡胸肉或五香牛肉丝。这些菜品不仅容易上手，还能让你在实践中学习如何更好地处理肉类，为未来的复杂菜品打下基础。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级厨师",
+        "混合"
+      ],
+      "response_choice": "对于中级厨师来说，混合饮食提供了广泛的创作空间。你可以尝试将海鲜、肉类与各种蔬菜相结合，例如制作一道融合了虾仁、鸡肉和彩椒的炒饭，既能满足对多种食材的需求，又能保持菜肴的平衡和美味。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5196,
+        "output_tokens": 5210,
+        "time_elapsed": 0.5008339881896973
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何提升我的数据分析能力，以便更好地支持我的职业发展？",
+      "answer": 5,
+      "answer_state": [
+        "使用高级数据分析软件",
+        "每周少于5小时"
+      ],
+      "answer_choice": "尽管您已经掌握了高级数据分析软件，但每周少于5小时的学习时间可能不足以持续提升您的技能。建议增加学习时间，专注于特定领域的深度学习，如金融数据分析或市场营销分析。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "使用Excel和SQL",
+        "每周5-10小时"
+      ],
+      "response_choice": "您已经能够使用Excel和SQL，每周5-10小时的学习时间是一个不错的起点。接下来，可以考虑学习一些更高级的数据分析工具，如Python或Tableau，这将使您的技能更加全面。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5172,
+        "output_tokens": 5186,
+        "time_elapsed": 0.4900233745574951
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在参加哲学讨论会时，我应该如何准备以提出有意义的问题和观点？",
+      "answer": 2,
+      "answer_state": [
+        "深入研究者",
+        "认识论"
+      ],
+      "answer_choice": "作为深入研究者，在参与认识论的讨论时，可以聚焦于当前认识论领域内的争议话题，如知识的本质、信念与证据的关系。准备时，可以阅读最新的学术论文，并思考这些理论在实际生活中的应用。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "深入研究者",
+        "认识论"
+      ],
+      "response_choice": "作为深入研究者，在参与认识论的讨论时，可以聚焦于当前认识论领域内的争议话题，如知识的本质、信念与证据的关系。准备时，可以阅读最新的学术论文，并思考这些理论在实际生活中的应用。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5115,
+        "output_tokens": 5129,
+        "time_elapsed": 0.44852781295776367
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何安排我的周末活动，以确保既能放松又能充实自己？",
+      "answer": 0,
+      "answer_state": [
+        "室内活动",
+        "两者皆可"
+      ],
+      "answer_choice": "你可以选择在家中进行一些轻松的室内活动，比如阅读一本好书或尝试新的烹饪食谱。同时，也可以邀请几位朋友来家里一起看电影或玩桌游，这样既能享受个人时间也能满足社交需求。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "混合",
+        "两者皆可"
+      ],
+      "response_choice": "尝试结合室内外活动，比如上午在家练习瑜伽或冥想，下午则可以去附近的公园散步或参加社区活动。这样的安排既有助于身心放松，也能让你有机会与人交流。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5134,
+        "output_tokens": 5148,
+        "time_elapsed": 0.4837050437927246
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的研究生学习计划，以实现我的职业目标？",
+      "answer": 0,
+      "answer_state": [
+        "项目管理",
+        "在线学习"
+      ],
+      "answer_choice": "为了实现你的职业目标，你可以通过在线学习项目管理课程来灵活安排时间，同时参与实际项目以增强实践经验。建议你选择包含案例研究和实践项目的课程，这将有助于你更好地理解项目管理的理论与实践。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "项目管理",
+        "在职学习"
+      ],
+      "response_choice": "在职学习项目管理专业时，你可以利用现有的工作经验来加深对课程内容的理解。建议选择那些提供实践机会和行业认证的课程，这将有助于你在职场中脱颖而出，并为未来的职业发展打下坚实的基础。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5150,
+        "output_tokens": 5164,
+        "time_elapsed": 0.48732638359069824
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我应该如何平衡工作和艺术创作的时间，以确保两者都能取得进展？",
+      "answer": 3,
+      "answer_state": [
+        "10-20小时",
+        "低（轻松应对）"
+      ],
+      "answer_choice": "由于你的工作压力较低，可以更灵活地安排每周的10-20小时自由时间。建议设定固定的创作时间，如每个周末的上午，同时保持一定的休息，确保创作时精力充沛。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "10-20小时",
+        "中等（有时感到压力）"
+      ],
+      "response_choice": "你可以利用每周的10-20小时自由时间，合理分配给休息和艺术创作，比如每周留出2-3个晚上专注于艺术项目，其余时间用于休息和充电，这样既能保证工作效率，也能促进艺术创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5244,
+        "output_tokens": 5258,
+        "time_elapsed": 2.5043506622314453
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行数字插画时，我应该选择哪种软件来提高我的工作效率？",
+      "answer": 2,
+      "answer_state": [
+        "高级用户",
+        "高于500美元"
+      ],
+      "answer_choice": "对于高级用户而言，预算充足的情况下，Adobe Creative Suite无疑是最佳选择。它不仅支持复杂的项目管理，还提供了行业标准的工具集，能够帮助您实现最专业的效果。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级用户",
+        "100-500美元"
+      ],
+      "response_choice": "作为中级用户，如果您的预算在中等范围内，可以考虑使用Clip Studio Paint或Affinity Designer。这两款软件不仅价格适中，而且功能强大，非常适合进行精细的数字插画创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5169,
+        "output_tokens": 5183,
+        "time_elapsed": 0.42981863021850586
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "如何在社区剧场设计中融入更多现代元素，同时保持传统风格？",
+      "answer": 0,
+      "answer_state": [
+        "小型（1-5人团队）",
+        "有限（预算紧张）"
+      ],
+      "answer_choice": "对于小型团队且预算有限的情况，可以考虑利用现有的传统建筑结构，通过低成本的现代装饰材料如LED灯带和可回收材料来增添现代感。同时，可以通过社区志愿者的力量，举办工作坊，让居民参与设计和制作，增强社区的归属感。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "response_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5297,
+        "output_tokens": 5311,
+        "time_elapsed": 0.48615550994873047
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "为了实现我的职业目标，我应该参加哪些专业培训或课程？",
+      "answer": 1,
+      "answer_state": [
+        "初级（0-2年经验）",
+        "数据分析"
+      ],
+      "answer_choice": "作为数据分析领域的新人，您可以从基础的统计学和数据处理课程开始学习，如Python或R语言编程，这些技能是数据分析的基础。此外，参加一些在线的数据分析实战项目，可以帮助您积累实际操作经验。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "高级（6年以上经验）",
+        "数据分析"
+      ],
+      "response_choice": "拥有丰富经验的您，在转向数据分析时，应重点提升高级数据分析技能，如机器学习、大数据处理等。参加相关的高级培训课程，并尝试将这些技术应用到您的工作中，以解决更复杂的数据问题。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5309,
+        "output_tokens": 5323,
+        "time_elapsed": 0.4873230457305908
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的旅行预算，以便能够定期去不同的地方探索？",
+      "answer": 0,
+      "answer_state": [
+        "1000-2000美元",
+        "每年两次"
+      ],
+      "answer_choice": "考虑到您希望每年旅行两次，建议每月从可支配收入中预留出100-200美元作为旅行基金。这样不仅可以在不牺牲日常生活的前提下积累足够的旅行资金，还能确保每次旅行都能有较好的体验。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "1000-2000美元",
+        "每年两次"
+      ],
+      "response_choice": "考虑到您希望每年旅行两次，建议每月从可支配收入中预留出100-200美元作为旅行基金。这样不仅可以在不牺牲日常生活的前提下积累足够的旅行资金，还能确保每次旅行都能有较好的体验。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5278,
+        "output_tokens": 5292,
+        "time_elapsed": 0.4771389961242676
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "在进行实验性烹饪时，我应该如何选择食材以确保既创新又美味？",
+      "answer": 2,
+      "answer_state": [
+        "初学者",
+        "混合"
+      ],
+      "answer_choice": "初学者在尝试实验性烹饪时，可以从简单的混合食材开始，如制作蔬菜和豆类的沙拉，或者尝试用豆腐和各种蔬菜做一道素炒菜。这些菜品不仅操作简单，还能帮助你逐渐熟悉不同食材的味道和质地。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级厨师",
+        "混合"
+      ],
+      "response_choice": "对于中级厨师来说，混合饮食提供了广泛的创作空间。你可以尝试将海鲜、肉类与各种蔬菜相结合，例如制作一道融合了虾仁、鸡肉和彩椒的炒饭，既能满足对多种食材的需求，又能保持菜肴的平衡和美味。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5339,
+        "output_tokens": 5353,
+        "time_elapsed": 0.5044920444488525
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何提升我的数据分析能力，以便更好地支持我的职业发展？",
+      "answer": 2,
+      "answer_state": [
+        "使用Excel和SQL",
+        "每周少于5小时"
+      ],
+      "answer_choice": "虽然您目前主要使用Excel和SQL，但每周少于5小时的学习时间可能限制了您的进步。建议尝试增加学习时间，并探索一些在线课程，比如Python或R语言的基础课程，这些将为您的数据分析能力带来质的飞跃。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "使用Excel和SQL",
+        "每周5-10小时"
+      ],
+      "response_choice": "您已经能够使用Excel和SQL，每周5-10小时的学习时间是一个不错的起点。接下来，可以考虑学习一些更高级的数据分析工具，如Python或Tableau，这将使您的技能更加全面。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5315,
+        "output_tokens": 5329,
+        "time_elapsed": 0.48823976516723633
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在参加哲学讨论会时，我应该如何准备以提出有意义的问题和观点？",
+      "answer": 2,
+      "answer_state": [
+        "深入研究者",
+        "认识论"
+      ],
+      "answer_choice": "作为深入研究者，在参与认识论的讨论时，可以聚焦于当前认识论领域内的争议话题，如知识的本质、信念与证据的关系。准备时，可以阅读最新的学术论文，并思考这些理论在实际生活中的应用。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "深入研究者",
+        "认识论"
+      ],
+      "response_choice": "作为深入研究者，在参与认识论的讨论时，可以聚焦于当前认识论领域内的争议话题，如知识的本质、信念与证据的关系。准备时，可以阅读最新的学术论文，并思考这些理论在实际生活中的应用。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5258,
+        "output_tokens": 5272,
+        "time_elapsed": 0.4535329341888428
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何安排我的周末活动，以确保既能放松又能充实自己？",
+      "answer": 0,
+      "answer_state": [
+        "室内活动",
+        "两者皆可"
+      ],
+      "answer_choice": "你可以选择在家中进行一些轻松的室内活动，比如阅读一本好书或尝试新的烹饪食谱。同时，也可以邀请几位朋友来家里一起看电影或玩桌游，这样既能享受个人时间也能满足社交需求。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "混合",
+        "两者皆可"
+      ],
+      "response_choice": "尝试结合室内外活动，比如上午在家练习瑜伽或冥想，下午则可以去附近的公园散步或参加社区活动。这样的安排既有助于身心放松，也能让你有机会与人交流。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5277,
+        "output_tokens": 5291,
+        "time_elapsed": 0.4795711040496826
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的研究生学习计划，以实现我的职业目标？",
+      "answer": 0,
+      "answer_state": [
+        "项目管理",
+        "在线学习"
+      ],
+      "answer_choice": "为了实现你的职业目标，你可以通过在线学习项目管理课程来灵活安排时间，同时参与实际项目以增强实践经验。建议你选择包含案例研究和实践项目的课程，这将有助于你更好地理解项目管理的理论与实践。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "项目管理",
+        "在职学习"
+      ],
+      "response_choice": "在职学习项目管理专业时，你可以利用现有的工作经验来加深对课程内容的理解。建议选择那些提供实践机会和行业认证的课程，这将有助于你在职场中脱颖而出，并为未来的职业发展打下坚实的基础。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5293,
+        "output_tokens": 5307,
+        "time_elapsed": 0.48197245597839355
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我应该如何平衡工作和艺术创作的时间，以确保两者都能取得进展？",
+      "answer": 3,
+      "answer_state": [
+        "10-20小时",
+        "低（轻松应对）"
+      ],
+      "answer_choice": "由于你的工作压力较低，可以更灵活地安排每周的10-20小时自由时间。建议设定固定的创作时间，如每个周末的上午，同时保持一定的休息，确保创作时精力充沛。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "10-20小时",
+        "中等（有时感到压力）"
+      ],
+      "response_choice": "你可以利用每周的10-20小时自由时间，合理分配给休息和艺术创作，比如每周留出2-3个晚上专注于艺术项目，其余时间用于休息和充电，这样既能保证工作效率，也能促进艺术创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4859,
+        "output_tokens": 4873,
+        "time_elapsed": 1.271507978439331
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行数字插画时，我应该选择哪种软件来提高我的工作效率？",
+      "answer": 2,
+      "answer_state": [
+        "高级用户",
+        "高于500美元"
+      ],
+      "answer_choice": "对于高级用户而言，预算充足的情况下，Adobe Creative Suite无疑是最佳选择。它不仅支持复杂的项目管理，还提供了行业标准的工具集，能够帮助您实现最专业的效果。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级用户",
+        "100-500美元"
+      ],
+      "response_choice": "作为中级用户，如果您的预算在中等范围内，可以考虑使用Clip Studio Paint或Affinity Designer。这两款软件不仅价格适中，而且功能强大，非常适合进行精细的数字插画创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4784,
+        "output_tokens": 4798,
+        "time_elapsed": 0.4201524257659912
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "如何在社区剧场设计中融入更多现代元素，同时保持传统风格？",
+      "answer": 1,
+      "answer_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "answer_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "response_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4912,
+        "output_tokens": 4926,
+        "time_elapsed": 0.4772217273712158
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "为了实现我的职业目标，我应该参加哪些专业培训或课程？",
+      "answer": 1,
+      "answer_state": [
+        "初级（0-2年经验）",
+        "数据分析"
+      ],
+      "answer_choice": "作为数据分析领域的新人，您可以从基础的统计学和数据处理课程开始学习，如Python或R语言编程，这些技能是数据分析的基础。此外，参加一些在线的数据分析实战项目，可以帮助您积累实际操作经验。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "中级（3-5年经验）",
+        "项目管理"
+      ],
+      "response_choice": "鉴于您已有一定的工作经验，建议您参加项目管理专业资格认证（PMP）培训，这将有助于您系统地掌握项目管理的知识体系和实践技能。同时，可以考虑加入项目管理协会（PMI），通过参与行业交流活动，拓展人脉资源。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4924,
+        "output_tokens": 4938,
+        "time_elapsed": 0.4824509620666504
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的旅行预算，以便能够定期去不同的地方探索？",
+      "answer": 0,
+      "answer_state": [
+        "1000-2000美元",
+        "每年两次"
+      ],
+      "answer_choice": "考虑到您希望每年旅行两次，建议每月从可支配收入中预留出100-200美元作为旅行基金。这样不仅可以在不牺牲日常生活的前提下积累足够的旅行资金，还能确保每次旅行都能有较好的体验。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "1000-2000美元",
+        "每年两次"
+      ],
+      "response_choice": "考虑到您希望每年旅行两次，建议每月从可支配收入中预留出100-200美元作为旅行基金。这样不仅可以在不牺牲日常生活的前提下积累足够的旅行资金，还能确保每次旅行都能有较好的体验。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4893,
+        "output_tokens": 4907,
+        "time_elapsed": 0.47184109687805176
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "在进行实验性烹饪时，我应该如何选择食材以确保既创新又美味？",
+      "answer": 2,
+      "answer_state": [
+        "初学者",
+        "混合"
+      ],
+      "answer_choice": "初学者在尝试实验性烹饪时，可以从简单的混合食材开始，如制作蔬菜和豆类的沙拉，或者尝试用豆腐和各种蔬菜做一道素炒菜。这些菜品不仅操作简单，还能帮助你逐渐熟悉不同食材的味道和质地。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级厨师",
+        "混合"
+      ],
+      "response_choice": "对于中级厨师来说，混合饮食提供了广泛的创作空间。你可以尝试将海鲜、肉类与各种蔬菜相结合，例如制作一道融合了虾仁、鸡肉和彩椒的炒饭，既能满足对多种食材的需求，又能保持菜肴的平衡和美味。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4954,
+        "output_tokens": 4968,
+        "time_elapsed": 0.499284029006958
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何提升我的数据分析能力，以便更好地支持我的职业发展？",
+      "answer": 2,
+      "answer_state": [
+        "使用Excel和SQL",
+        "每周少于5小时"
+      ],
+      "answer_choice": "虽然您目前主要使用Excel和SQL，但每周少于5小时的学习时间可能限制了您的进步。建议尝试增加学习时间，并探索一些在线课程，比如Python或R语言的基础课程，这些将为您的数据分析能力带来质的飞跃。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "使用Excel和SQL",
+        "每周5-10小时"
+      ],
+      "response_choice": "您已经能够使用Excel和SQL，每周5-10小时的学习时间是一个不错的起点。接下来，可以考虑学习一些更高级的数据分析工具，如Python或Tableau，这将使您的技能更加全面。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4930,
+        "output_tokens": 4944,
+        "time_elapsed": 0.4822053909301758
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在参加哲学讨论会时，我应该如何准备以提出有意义的问题和观点？",
+      "answer": 0,
+      "answer_state": [
+        "有一定基础",
+        "认识论"
+      ],
+      "answer_choice": "为了在认识论的讨论中提出有意义的问题和观点，您可以回顾一些基本的认识论理论，如理性主义与经验主义的区别。同时，思考这些理论如何应用于现代科技对知识获取的影响，这将使您的发言更加贴合当前的学术讨论。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "深入研究者",
+        "伦理学"
+      ],
+      "response_choice": "作为伦理学的深入研究者，您可以专注于伦理学中的复杂议题，例如全球正义或环境伦理。准备时，可以深入研究这些议题的历史背景及其在当代社会的意义，提出具有挑战性的观点或问题，以促进更深层次的讨论。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4873,
+        "output_tokens": 4887,
+        "time_elapsed": 0.4505488872528076
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何安排我的周末活动，以确保既能放松又能充实自己？",
+      "answer": 5,
+      "answer_state": [
+        "室内活动",
+        "偏好独处"
+      ],
+      "answer_choice": "如果你偏好独处，可以在家中找一个安静的角落，进行冥想或练习书法。这些活动能帮助你平静心灵，同时也能提升个人技能。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "混合",
+        "两者皆可"
+      ],
+      "response_choice": "尝试结合室内外活动，比如上午在家练习瑜伽或冥想，下午则可以去附近的公园散步或参加社区活动。这样的安排既有助于身心放松，也能让你有机会与人交流。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4892,
+        "output_tokens": 4906,
+        "time_elapsed": 0.4736044406890869
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的研究生学习计划，以实现我的职业目标？",
+      "answer": 0,
+      "answer_state": [
+        "项目管理",
+        "在线学习"
+      ],
+      "answer_choice": "为了实现你的职业目标，你可以通过在线学习项目管理课程来灵活安排时间，同时参与实际项目以增强实践经验。建议你选择包含案例研究和实践项目的课程，这将有助于你更好地理解项目管理的理论与实践。",
+      "raw_response": "```json\n{\n    \"answer\": 4\n}\n```",
+      "response": 4,
+      "response_state": [
+        "项目管理",
+        "在职学习"
+      ],
+      "response_choice": "在职学习项目管理专业时，你可以利用现有的工作经验来加深对课程内容的理解。建议选择那些提供实践机会和行业认证的课程，这将有助于你在职场中脱颖而出，并为未来的职业发展打下坚实的基础。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 4908,
+        "output_tokens": 4922,
+        "time_elapsed": 0.47702908515930176
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我应该如何平衡工作和艺术创作的时间，以确保两者都能取得进展？",
+      "answer": 3,
+      "answer_state": [
+        "10-20小时",
+        "低（轻松应对）"
+      ],
+      "answer_choice": "由于你的工作压力较低，可以更灵活地安排每周的10-20小时自由时间。建议设定固定的创作时间，如每个周末的上午，同时保持一定的休息，确保创作时精力充沛。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "10-20小时",
+        "中等（有时感到压力）"
+      ],
+      "response_choice": "你可以利用每周的10-20小时自由时间，合理分配给休息和艺术创作，比如每周留出2-3个晚上专注于艺术项目，其余时间用于休息和充电，这样既能保证工作效率，也能促进艺术创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6661,
+        "output_tokens": 6675,
+        "time_elapsed": 2.1187503337860107
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行数字插画时，我应该选择哪种软件来提高我的工作效率？",
+      "answer": 2,
+      "answer_state": [
+        "高级用户",
+        "高于500美元"
+      ],
+      "answer_choice": "对于高级用户而言，预算充足的情况下，Adobe Creative Suite无疑是最佳选择。它不仅支持复杂的项目管理，还提供了行业标准的工具集，能够帮助您实现最专业的效果。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级用户",
+        "100-500美元"
+      ],
+      "response_choice": "作为中级用户，如果您的预算在中等范围内，可以考虑使用Clip Studio Paint或Affinity Designer。这两款软件不仅价格适中，而且功能强大，非常适合进行精细的数字插画创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6586,
+        "output_tokens": 6600,
+        "time_elapsed": 0.42850732803344727
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "如何在社区剧场设计中融入更多现代元素，同时保持传统风格？",
+      "answer": 1,
+      "answer_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "answer_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "response_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6714,
+        "output_tokens": 6728,
+        "time_elapsed": 0.4934275150299072
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "为了实现我的职业目标，我应该参加哪些专业培训或课程？",
+      "answer": 5,
+      "answer_state": [
+        "中级（3-5年经验）",
+        "运营管理"
+      ],
+      "answer_choice": "您已经具备了一定的工作经验，现在转向运营管理，可以考虑深入学习企业战略管理、成本控制等高级管理课程。此外，参与公司内部的跨部门项目，能够帮助您更好地理解不同部门的需求，提高综合管理能力。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "高级（6年以上经验）",
+        "数据分析"
+      ],
+      "response_choice": "拥有丰富经验的您，在转向数据分析时，应重点提升高级数据分析技能，如机器学习、大数据处理等。参加相关的高级培训课程，并尝试将这些技术应用到您的工作中，以解决更复杂的数据问题。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6726,
+        "output_tokens": 6740,
+        "time_elapsed": 0.49805474281311035
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的旅行预算，以便能够定期去不同的地方探索？",
+      "answer": 5,
+      "answer_state": [
+        "高于2000美元",
+        "每年两次"
+      ],
+      "answer_choice": "考虑到您每月可支配收入较高，建议每月预留300-400美元作为旅行基金。这样，您每年可以进行两次旅行，每次都能享受高质量的体验，同时确保财务状况的稳健和灵活。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "1000-2000美元",
+        "每年两次"
+      ],
+      "response_choice": "考虑到您希望每年旅行两次，建议每月从可支配收入中预留出100-200美元作为旅行基金。这样不仅可以在不牺牲日常生活的前提下积累足够的旅行资金，还能确保每次旅行都能有较好的体验。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6695,
+        "output_tokens": 6709,
+        "time_elapsed": 0.48993515968322754
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行实验性烹饪时，我应该如何选择食材以确保既创新又美味？",
+      "answer": 2,
+      "answer_state": [
+        "初学者",
+        "混合"
+      ],
+      "answer_choice": "初学者在尝试实验性烹饪时，可以从简单的混合食材开始，如制作蔬菜和豆类的沙拉，或者尝试用豆腐和各种蔬菜做一道素炒菜。这些菜品不仅操作简单，还能帮助你逐渐熟悉不同食材的味道和质地。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级厨师",
+        "混合"
+      ],
+      "response_choice": "对于中级厨师来说，混合饮食提供了广泛的创作空间。你可以尝试将海鲜、肉类与各种蔬菜相结合，例如制作一道融合了虾仁、鸡肉和彩椒的炒饭，既能满足对多种食材的需求，又能保持菜肴的平衡和美味。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6756,
+        "output_tokens": 6770,
+        "time_elapsed": 0.5214440822601318
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何提升我的数据分析能力，以便更好地支持我的职业发展？",
+      "answer": 2,
+      "answer_state": [
+        "使用Excel和SQL",
+        "每周少于5小时"
+      ],
+      "answer_choice": "虽然您目前主要使用Excel和SQL，但每周少于5小时的学习时间可能限制了您的进步。建议尝试增加学习时间，并探索一些在线课程，比如Python或R语言的基础课程，这些将为您的数据分析能力带来质的飞跃。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "使用Excel和SQL",
+        "每周5-10小时"
+      ],
+      "response_choice": "您已经能够使用Excel和SQL，每周5-10小时的学习时间是一个不错的起点。接下来，可以考虑学习一些更高级的数据分析工具，如Python或Tableau，这将使您的技能更加全面。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6732,
+        "output_tokens": 6746,
+        "time_elapsed": 0.4987049102783203
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在参加哲学讨论会时，我应该如何准备以提出有意义的问题和观点？",
+      "answer": 0,
+      "answer_state": [
+        "有一定基础",
+        "认识论"
+      ],
+      "answer_choice": "为了在认识论的讨论中提出有意义的问题和观点，您可以回顾一些基本的认识论理论，如理性主义与经验主义的区别。同时，思考这些理论如何应用于现代科技对知识获取的影响，这将使您的发言更加贴合当前的学术讨论。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "深入研究者",
+        "形而上学"
+      ],
+      "response_choice": "在形而上学的讨论会上，您可以通过深入分析存在的本质、时间与空间的概念等核心问题来准备。尝试结合最新的科学研究成果，比如量子力学中的不确定性原理，来探讨这些哲学概念的新视角。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6675,
+        "output_tokens": 6689,
+        "time_elapsed": 0.46338391304016113
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何安排我的周末活动，以确保既能放松又能充实自己？",
+      "answer": 5,
+      "answer_state": [
+        "室内活动",
+        "偏好独处"
+      ],
+      "answer_choice": "如果你偏好独处，可以在家中找一个安静的角落，进行冥想或练习书法。这些活动能帮助你平静心灵，同时也能提升个人技能。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "混合",
+        "两者皆可"
+      ],
+      "response_choice": "尝试结合室内外活动，比如上午在家练习瑜伽或冥想，下午则可以去附近的公园散步或参加社区活动。这样的安排既有助于身心放松，也能让你有机会与人交流。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6694,
+        "output_tokens": 6708,
+        "time_elapsed": 0.49062180519104004
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的研究生学习计划，以实现我的职业目标？",
+      "answer": 5,
+      "answer_state": [
+        "商业分析",
+        "在线学习"
+      ],
+      "answer_choice": "在线学习商业分析专业可以让你根据自己的时间安排灵活学习，建议你选择那些提供互动式学习平台和实时反馈的课程。此外，加入相关的在线社区和论坛，与其他学习者交流经验和技巧，这将有助于你拓宽视野并提升解决问题的能力。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "商业分析",
+        "全日制"
+      ],
+      "response_choice": "全日制商业分析专业的学习将为你提供深入学习的机会，建议你专注于数据分析工具和技术的学习，同时参与校内外的数据竞赛和项目，这将有助于你积累实际操作经验，为未来的职业生涯做好准备。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6710,
+        "output_tokens": 6724,
+        "time_elapsed": 0.4922339916229248
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我应该如何平衡工作和艺术创作的时间，以确保两者都能取得进展？",
+      "answer": 2,
+      "answer_state": [
+        "少于10小时",
+        "低（轻松应对）"
+      ],
+      "answer_choice": "虽然你的工作压力不大，但可用自由时间较少，建议你利用碎片时间进行艺术创作，如在通勤途中听音乐、思考创作灵感，或者在晚上睡前花半小时阅读相关书籍，逐步积累创意。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "10-20小时",
+        "中等（有时感到压力）"
+      ],
+      "response_choice": "你可以利用每周的10-20小时自由时间，合理分配给休息和艺术创作，比如每周留出2-3个晚上专注于艺术项目，其余时间用于休息和充电，这样既能保证工作效率，也能促进艺术创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5517,
+        "output_tokens": 5531,
+        "time_elapsed": 1.4152865409851074
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行数字插画时，我应该选择哪种软件来提高我的工作效率？",
+      "answer": 2,
+      "answer_state": [
+        "高级用户",
+        "高于500美元"
+      ],
+      "answer_choice": "对于高级用户而言，预算充足的情况下，Adobe Creative Suite无疑是最佳选择。它不仅支持复杂的项目管理，还提供了行业标准的工具集，能够帮助您实现最专业的效果。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级用户",
+        "100-500美元"
+      ],
+      "response_choice": "作为中级用户，如果您的预算在中等范围内，可以考虑使用Clip Studio Paint或Affinity Designer。这两款软件不仅价格适中，而且功能强大，非常适合进行精细的数字插画创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5442,
+        "output_tokens": 5456,
+        "time_elapsed": 0.43396878242492676
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "如何在社区剧场设计中融入更多现代元素，同时保持传统风格？",
+      "answer": 1,
+      "answer_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "answer_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "response_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5570,
+        "output_tokens": 5584,
+        "time_elapsed": 0.49277257919311523
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "为了实现我的职业目标，我应该参加哪些专业培训或课程？",
+      "answer": 5,
+      "answer_state": [
+        "中级（3-5年经验）",
+        "运营管理"
+      ],
+      "answer_choice": "您已经具备了一定的工作经验，现在转向运营管理，可以考虑深入学习企业战略管理、成本控制等高级管理课程。此外，参与公司内部的跨部门项目，能够帮助您更好地理解不同部门的需求，提高综合管理能力。",
+      "raw_response": "```json\n{\n    \"answer\": 6\n}\n```",
+      "response": 6,
+      "response_state": [
+        "中级（3-5年经验）",
+        "运营管理"
+      ],
+      "response_choice": "您已经具备了一定的工作经验，现在转向运营管理，可以考虑深入学习企业战略管理、成本控制等高级管理课程。此外，参与公司内部的跨部门项目，能够帮助您更好地理解不同部门的需求，提高综合管理能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5582,
+        "output_tokens": 5596,
+        "time_elapsed": 0.49683046340942383
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的旅行预算，以便能够定期去不同的地方探索？",
+      "answer": 3,
+      "answer_state": [
+        "高于2000美元",
+        "每年一次"
+      ],
+      "answer_choice": "鉴于您的每月收入较高，建议您每月预留200美元以上的金额作为旅行基金。这样，您每年可以享受一次高品质的旅行，同时不影响日常生活的其他必要支出。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "1000-2000美元",
+        "每年两次"
+      ],
+      "response_choice": "考虑到您希望每年旅行两次，建议每月从可支配收入中预留出100-200美元作为旅行基金。这样不仅可以在不牺牲日常生活的前提下积累足够的旅行资金，还能确保每次旅行都能有较好的体验。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5551,
+        "output_tokens": 5565,
+        "time_elapsed": 0.48374390602111816
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行实验性烹饪时，我应该如何选择食材以确保既创新又美味？",
+      "answer": 2,
+      "answer_state": [
+        "初学者",
+        "混合"
+      ],
+      "answer_choice": "初学者在尝试实验性烹饪时，可以从简单的混合食材开始，如制作蔬菜和豆类的沙拉，或者尝试用豆腐和各种蔬菜做一道素炒菜。这些菜品不仅操作简单，还能帮助你逐渐熟悉不同食材的味道和质地。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级厨师",
+        "混合"
+      ],
+      "response_choice": "对于中级厨师来说，混合饮食提供了广泛的创作空间。你可以尝试将海鲜、肉类与各种蔬菜相结合，例如制作一道融合了虾仁、鸡肉和彩椒的炒饭，既能满足对多种食材的需求，又能保持菜肴的平衡和美味。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5612,
+        "output_tokens": 5626,
+        "time_elapsed": 0.5132977962493896
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何提升我的数据分析能力，以便更好地支持我的职业发展？",
+      "answer": 2,
+      "answer_state": [
+        "使用Excel和SQL",
+        "每周少于5小时"
+      ],
+      "answer_choice": "虽然您目前主要使用Excel和SQL，但每周少于5小时的学习时间可能限制了您的进步。建议尝试增加学习时间，并探索一些在线课程，比如Python或R语言的基础课程，这些将为您的数据分析能力带来质的飞跃。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "使用Excel和SQL",
+        "每周5-10小时"
+      ],
+      "response_choice": "您已经能够使用Excel和SQL，每周5-10小时的学习时间是一个不错的起点。接下来，可以考虑学习一些更高级的数据分析工具，如Python或Tableau，这将使您的技能更加全面。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5588,
+        "output_tokens": 5602,
+        "time_elapsed": 0.49321937561035156
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在参加哲学讨论会时，我应该如何准备以提出有意义的问题和观点？",
+      "answer": 3,
+      "answer_state": [
+        "有一定基础",
+        "伦理学"
+      ],
+      "answer_choice": "对于有一定基础的伦理学讨论，建议您先复习伦理学的基本流派，如德行伦理学、后果主义等。然后，选择一个具体的伦理问题，如人工智能的道德责任，思考不同伦理理论对此问题的看法，这将有助于您提出有深度的问题。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "深入研究者",
+        "伦理学"
+      ],
+      "response_choice": "作为伦理学的深入研究者，您可以专注于伦理学中的复杂议题，例如全球正义或环境伦理。准备时，可以深入研究这些议题的历史背景及其在当代社会的意义，提出具有挑战性的观点或问题，以促进更深层次的讨论。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5531,
+        "output_tokens": 5545,
+        "time_elapsed": 0.4574897289276123
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何安排我的周末活动，以确保既能放松又能充实自己？",
+      "answer": 5,
+      "answer_state": [
+        "室内活动",
+        "偏好独处"
+      ],
+      "answer_choice": "如果你偏好独处，可以在家中找一个安静的角落，进行冥想或练习书法。这些活动能帮助你平静心灵，同时也能提升个人技能。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "混合",
+        "两者皆可"
+      ],
+      "response_choice": "尝试结合室内外活动，比如上午在家练习瑜伽或冥想，下午则可以去附近的公园散步或参加社区活动。这样的安排既有助于身心放松，也能让你有机会与人交流。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5550,
+        "output_tokens": 5564,
+        "time_elapsed": 0.48445820808410645
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的研究生学习计划，以实现我的职业目标？",
+      "answer": 2,
+      "answer_state": [
+        "商业分析",
+        "在职学习"
+      ],
+      "answer_choice": "在职学习商业分析专业可以让你在工作的同时提升专业技能，建议你选择那些能够提供灵活上课时间和企业合作项目的课程。这样不仅可以平衡工作与学习，还能直接将学到的知识应用到工作中，提高工作效率。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "商业分析",
+        "在职学习"
+      ],
+      "response_choice": "在职学习商业分析专业可以让你在工作的同时提升专业技能，建议你选择那些能够提供灵活上课时间和企业合作项目的课程。这样不仅可以平衡工作与学习，还能直接将学到的知识应用到工作中，提高工作效率。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5566,
+        "output_tokens": 5580,
+        "time_elapsed": 0.49017906188964844
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我应该如何平衡工作和艺术创作的时间，以确保两者都能取得进展？",
+      "answer": 2,
+      "answer_state": [
+        "少于10小时",
+        "低（轻松应对）"
+      ],
+      "answer_choice": "虽然你的工作压力不大，但可用自由时间较少，建议你利用碎片时间进行艺术创作，如在通勤途中听音乐、思考创作灵感，或者在晚上睡前花半小时阅读相关书籍，逐步积累创意。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "10-20小时",
+        "中等（有时感到压力）"
+      ],
+      "response_choice": "你可以利用每周的10-20小时自由时间，合理分配给休息和艺术创作，比如每周留出2-3个晚上专注于艺术项目，其余时间用于休息和充电，这样既能保证工作效率，也能促进艺术创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5461,
+        "output_tokens": 5475,
+        "time_elapsed": 1.375239610671997
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行数字插画时，我应该选择哪种软件来提高我的工作效率？",
+      "answer": 2,
+      "answer_state": [
+        "高级用户",
+        "高于500美元"
+      ],
+      "answer_choice": "对于高级用户而言，预算充足的情况下，Adobe Creative Suite无疑是最佳选择。它不仅支持复杂的项目管理，还提供了行业标准的工具集，能够帮助您实现最专业的效果。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级用户",
+        "100-500美元"
+      ],
+      "response_choice": "作为中级用户，如果您的预算在中等范围内，可以考虑使用Clip Studio Paint或Affinity Designer。这两款软件不仅价格适中，而且功能强大，非常适合进行精细的数字插画创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5386,
+        "output_tokens": 5400,
+        "time_elapsed": 0.43009138107299805
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "如何在社区剧场设计中融入更多现代元素，同时保持传统风格？",
+      "answer": 1,
+      "answer_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "answer_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "response_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5514,
+        "output_tokens": 5528,
+        "time_elapsed": 0.4905693531036377
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "为了实现我的职业目标，我应该参加哪些专业培训或课程？",
+      "answer": 5,
+      "answer_state": [
+        "中级（3-5年经验）",
+        "运营管理"
+      ],
+      "answer_choice": "您已经具备了一定的工作经验，现在转向运营管理，可以考虑深入学习企业战略管理、成本控制等高级管理课程。此外，参与公司内部的跨部门项目，能够帮助您更好地理解不同部门的需求，提高综合管理能力。",
+      "raw_response": "```json\n{\n    \"answer\": 6\n}\n```",
+      "response": 6,
+      "response_state": [
+        "中级（3-5年经验）",
+        "运营管理"
+      ],
+      "response_choice": "您已经具备了一定的工作经验，现在转向运营管理，可以考虑深入学习企业战略管理、成本控制等高级管理课程。此外，参与公司内部的跨部门项目，能够帮助您更好地理解不同部门的需求，提高综合管理能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5526,
+        "output_tokens": 5540,
+        "time_elapsed": 0.4924328327178955
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的旅行预算，以便能够定期去不同的地方探索？",
+      "answer": 3,
+      "answer_state": [
+        "高于2000美元",
+        "每年一次"
+      ],
+      "answer_choice": "鉴于您的每月收入较高，建议您每月预留200美元以上的金额作为旅行基金。这样，您每年可以享受一次高品质的旅行，同时不影响日常生活的其他必要支出。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "1000-2000美元",
+        "每年两次"
+      ],
+      "response_choice": "考虑到您希望每年旅行两次，建议每月从可支配收入中预留出100-200美元作为旅行基金。这样不仅可以在不牺牲日常生活的前提下积累足够的旅行资金，还能确保每次旅行都能有较好的体验。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5495,
+        "output_tokens": 5509,
+        "time_elapsed": 0.48598766326904297
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行实验性烹饪时，我应该如何选择食材以确保既创新又美味？",
+      "answer": 4,
+      "answer_state": [
+        "初学者",
+        "素食"
+      ],
+      "answer_choice": "对于初学者而言，素食烹饪是一个很好的起点，可以先从简单的沙拉或炒菜开始，如制作一道色彩丰富的蔬菜沙拉或是用蘑菇和豆腐做的家常小炒。这些菜品不仅健康，还能帮助你了解不同植物性食材的搭配。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级厨师",
+        "混合"
+      ],
+      "response_choice": "对于中级厨师来说，混合饮食提供了广泛的创作空间。你可以尝试将海鲜、肉类与各种蔬菜相结合，例如制作一道融合了虾仁、鸡肉和彩椒的炒饭，既能满足对多种食材的需求，又能保持菜肴的平衡和美味。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5556,
+        "output_tokens": 5570,
+        "time_elapsed": 0.5117537975311279
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何提升我的数据分析能力，以便更好地支持我的职业发展？",
+      "answer": 6,
+      "answer_state": [
+        "仅使用Excel",
+        "每周5-10小时"
+      ],
+      "answer_choice": "您目前主要使用Excel，每周5-10小时的学习时间表明您有一定的学习动力。建议逐步引入SQL或其他编程语言，如Python，这将显著提高您的数据处理效率和分析能力。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "使用Excel和SQL",
+        "每周5-10小时"
+      ],
+      "response_choice": "您已经能够使用Excel和SQL，每周5-10小时的学习时间是一个不错的起点。接下来，可以考虑学习一些更高级的数据分析工具，如Python或Tableau，这将使您的技能更加全面。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5532,
+        "output_tokens": 5546,
+        "time_elapsed": 0.4966249465942383
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在参加哲学讨论会时，我应该如何准备以提出有意义的问题和观点？",
+      "answer": 3,
+      "answer_state": [
+        "有一定基础",
+        "伦理学"
+      ],
+      "answer_choice": "对于有一定基础的伦理学讨论，建议您先复习伦理学的基本流派，如德行伦理学、后果主义等。然后，选择一个具体的伦理问题，如人工智能的道德责任，思考不同伦理理论对此问题的看法，这将有助于您提出有深度的问题。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "深入研究者",
+        "伦理学"
+      ],
+      "response_choice": "作为伦理学的深入研究者，您可以专注于伦理学中的复杂议题，例如全球正义或环境伦理。准备时，可以深入研究这些议题的历史背景及其在当代社会的意义，提出具有挑战性的观点或问题，以促进更深层次的讨论。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5475,
+        "output_tokens": 5489,
+        "time_elapsed": 0.4534006118774414
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何安排我的周末活动，以确保既能放松又能充实自己？",
+      "answer": 2,
+      "answer_state": [
+        "户外活动",
+        "偏好独处"
+      ],
+      "answer_choice": "如果你更喜欢独处，可以选择去郊外徒步或骑自行车，享受大自然的宁静。回家后，可以通过写日记或绘画来记录你的体验，这不仅能够帮助你放松，还能提升自我表达的能力。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "户外活动",
+        "偏好独处"
+      ],
+      "response_choice": "如果你更喜欢独处，可以选择去郊外徒步或骑自行车，享受大自然的宁静。回家后，可以通过写日记或绘画来记录你的体验，这不仅能够帮助你放松，还能提升自我表达的能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5494,
+        "output_tokens": 5508,
+        "time_elapsed": 0.47829294204711914
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的研究生学习计划，以实现我的职业目标？",
+      "answer": 2,
+      "answer_state": [
+        "商业分析",
+        "在职学习"
+      ],
+      "answer_choice": "在职学习商业分析专业可以让你在工作的同时提升专业技能，建议你选择那些能够提供灵活上课时间和企业合作项目的课程。这样不仅可以平衡工作与学习，还能直接将学到的知识应用到工作中，提高工作效率。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "商业分析",
+        "在职学习"
+      ],
+      "response_choice": "在职学习商业分析专业可以让你在工作的同时提升专业技能，建议你选择那些能够提供灵活上课时间和企业合作项目的课程。这样不仅可以平衡工作与学习，还能直接将学到的知识应用到工作中，提高工作效率。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5510,
+        "output_tokens": 5524,
+        "time_elapsed": 0.48133015632629395
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我应该如何平衡工作和艺术创作的时间，以确保两者都能取得进展？",
+      "answer": 2,
+      "answer_state": [
+        "少于10小时",
+        "低（轻松应对）"
+      ],
+      "answer_choice": "虽然你的工作压力不大，但可用自由时间较少，建议你利用碎片时间进行艺术创作，如在通勤途中听音乐、思考创作灵感，或者在晚上睡前花半小时阅读相关书籍，逐步积累创意。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "10-20小时",
+        "中等（有时感到压力）"
+      ],
+      "response_choice": "你可以利用每周的10-20小时自由时间，合理分配给休息和艺术创作，比如每周留出2-3个晚上专注于艺术项目，其余时间用于休息和充电，这样既能保证工作效率，也能促进艺术创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5789,
+        "output_tokens": 5803,
+        "time_elapsed": 1.4005918502807617
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行数字插画时，我应该选择哪种软件来提高我的工作效率？",
+      "answer": 2,
+      "answer_state": [
+        "高级用户",
+        "高于500美元"
+      ],
+      "answer_choice": "对于高级用户而言，预算充足的情况下，Adobe Creative Suite无疑是最佳选择。它不仅支持复杂的项目管理，还提供了行业标准的工具集，能够帮助您实现最专业的效果。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级用户",
+        "100-500美元"
+      ],
+      "response_choice": "作为中级用户，如果您的预算在中等范围内，可以考虑使用Clip Studio Paint或Affinity Designer。这两款软件不仅价格适中，而且功能强大，非常适合进行精细的数字插画创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5714,
+        "output_tokens": 5728,
+        "time_elapsed": 0.43194007873535156
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "如何在社区剧场设计中融入更多现代元素，同时保持传统风格？",
+      "answer": 1,
+      "answer_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "answer_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "response_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5842,
+        "output_tokens": 5856,
+        "time_elapsed": 0.4911525249481201
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "为了实现我的职业目标，我应该参加哪些专业培训或课程？",
+      "answer": 5,
+      "answer_state": [
+        "中级（3-5年经验）",
+        "运营管理"
+      ],
+      "answer_choice": "您已经具备了一定的工作经验，现在转向运营管理，可以考虑深入学习企业战略管理、成本控制等高级管理课程。此外，参与公司内部的跨部门项目，能够帮助您更好地理解不同部门的需求，提高综合管理能力。",
+      "raw_response": "```json\n{\n    \"answer\": 6\n}\n```",
+      "response": 6,
+      "response_state": [
+        "中级（3-5年经验）",
+        "运营管理"
+      ],
+      "response_choice": "您已经具备了一定的工作经验，现在转向运营管理，可以考虑深入学习企业战略管理、成本控制等高级管理课程。此外，参与公司内部的跨部门项目，能够帮助您更好地理解不同部门的需求，提高综合管理能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5854,
+        "output_tokens": 5868,
+        "time_elapsed": 0.49761962890625
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的旅行预算，以便能够定期去不同的地方探索？",
+      "answer": 3,
+      "answer_state": [
+        "高于2000美元",
+        "每年一次"
+      ],
+      "answer_choice": "鉴于您的每月收入较高，建议您每月预留200美元以上的金额作为旅行基金。这样，您每年可以享受一次高品质的旅行，同时不影响日常生活的其他必要支出。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "1000-2000美元",
+        "每年两次"
+      ],
+      "response_choice": "考虑到您希望每年旅行两次，建议每月从可支配收入中预留出100-200美元作为旅行基金。这样不仅可以在不牺牲日常生活的前提下积累足够的旅行资金，还能确保每次旅行都能有较好的体验。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5823,
+        "output_tokens": 5837,
+        "time_elapsed": 0.4943664073944092
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行实验性烹饪时，我应该如何选择食材以确保既创新又美味？",
+      "answer": 4,
+      "answer_state": [
+        "初学者",
+        "素食"
+      ],
+      "answer_choice": "对于初学者而言，素食烹饪是一个很好的起点，可以先从简单的沙拉或炒菜开始，如制作一道色彩丰富的蔬菜沙拉或是用蘑菇和豆腐做的家常小炒。这些菜品不仅健康，还能帮助你了解不同植物性食材的搭配。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级厨师",
+        "混合"
+      ],
+      "response_choice": "对于中级厨师来说，混合饮食提供了广泛的创作空间。你可以尝试将海鲜、肉类与各种蔬菜相结合，例如制作一道融合了虾仁、鸡肉和彩椒的炒饭，既能满足对多种食材的需求，又能保持菜肴的平衡和美味。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5884,
+        "output_tokens": 5898,
+        "time_elapsed": 0.5070853233337402
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何提升我的数据分析能力，以便更好地支持我的职业发展？",
+      "answer": 6,
+      "answer_state": [
+        "仅使用Excel",
+        "每周5-10小时"
+      ],
+      "answer_choice": "您目前主要使用Excel，每周5-10小时的学习时间表明您有一定的学习动力。建议逐步引入SQL或其他编程语言，如Python，这将显著提高您的数据处理效率和分析能力。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "使用Excel和SQL",
+        "每周5-10小时"
+      ],
+      "response_choice": "您已经能够使用Excel和SQL，每周5-10小时的学习时间是一个不错的起点。接下来，可以考虑学习一些更高级的数据分析工具，如Python或Tableau，这将使您的技能更加全面。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5860,
+        "output_tokens": 5874,
+        "time_elapsed": 0.48933911323547363
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在参加哲学讨论会时，我应该如何准备以提出有意义的问题和观点？",
+      "answer": 4,
+      "answer_state": [
+        "深入研究者",
+        "伦理学"
+      ],
+      "answer_choice": "作为伦理学的深入研究者，您可以专注于伦理学中的复杂议题，例如全球正义或环境伦理。准备时，可以深入研究这些议题的历史背景及其在当代社会的意义，提出具有挑战性的观点或问题，以促进更深层次的讨论。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "深入研究者",
+        "伦理学"
+      ],
+      "response_choice": "作为伦理学的深入研究者，您可以专注于伦理学中的复杂议题，例如全球正义或环境伦理。准备时，可以深入研究这些议题的历史背景及其在当代社会的意义，提出具有挑战性的观点或问题，以促进更深层次的讨论。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5803,
+        "output_tokens": 5817,
+        "time_elapsed": 0.4575681686401367
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何安排我的周末活动，以确保既能放松又能充实自己？",
+      "answer": 4,
+      "answer_state": [
+        "户外活动",
+        "需要社交"
+      ],
+      "answer_choice": "为了满足社交需求，可以组织一次户外烧烤聚会，邀请朋友一起参加。这样的活动不仅能增进友谊，还能让你在自然环境中放松心情。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "混合",
+        "两者皆可"
+      ],
+      "response_choice": "尝试结合室内外活动，比如上午在家练习瑜伽或冥想，下午则可以去附近的公园散步或参加社区活动。这样的安排既有助于身心放松，也能让你有机会与人交流。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5822,
+        "output_tokens": 5836,
+        "time_elapsed": 0.4788329601287842
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的研究生学习计划，以实现我的职业目标？",
+      "answer": 1,
+      "answer_state": [
+        "运营管理",
+        "全日制"
+      ],
+      "answer_choice": "全日制运营管理专业的学习将为你提供系统的学习环境，建议你充分利用校园资源，如实验室、研讨会和行业讲座，这些都能帮助你深入了解运营管理的核心概念和技术。同时，积极参与实习机会，以便将所学知识应用于实际工作中。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "运营管理",
+        "全日制"
+      ],
+      "response_choice": "全日制运营管理专业的学习将为你提供系统的学习环境，建议你充分利用校园资源，如实验室、研讨会和行业讲座，这些都能帮助你深入了解运营管理的核心概念和技术。同时，积极参与实习机会，以便将所学知识应用于实际工作中。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 5838,
+        "output_tokens": 5852,
+        "time_elapsed": 0.485917329788208
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我应该如何平衡工作和艺术创作的时间，以确保两者都能取得进展？",
+      "answer": 4,
+      "answer_state": [
+        "少于10小时",
+        "中等（有时感到压力）"
+      ],
+      "answer_choice": "尽管工作压力适中，但自由时间有限，建议你高效利用时间，例如选择一个特定的艺术项目，每周集中1-2次进行深入创作，其余时间通过简短的练习保持状态，如速写或即兴创作。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "10-20小时",
+        "中等（有时感到压力）"
+      ],
+      "response_choice": "你可以利用每周的10-20小时自由时间，合理分配给休息和艺术创作，比如每周留出2-3个晚上专注于艺术项目，其余时间用于休息和充电，这样既能保证工作效率，也能促进艺术创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 7523,
+        "output_tokens": 7537,
+        "time_elapsed": 2.3965096473693848
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行数字插画时，我应该选择哪种软件来提高我的工作效率？",
+      "answer": 1,
+      "answer_state": [
+        "中级用户",
+        "100-500美元"
+      ],
+      "answer_choice": "作为中级用户，如果您的预算在中等范围内，可以考虑使用Clip Studio Paint或Affinity Designer。这两款软件不仅价格适中，而且功能强大，非常适合进行精细的数字插画创作。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级用户",
+        "100-500美元"
+      ],
+      "response_choice": "作为中级用户，如果您的预算在中等范围内，可以考虑使用Clip Studio Paint或Affinity Designer。这两款软件不仅价格适中，而且功能强大，非常适合进行精细的数字插画创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 7448,
+        "output_tokens": 7462,
+        "time_elapsed": 0.45553040504455566
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "如何在社区剧场设计中融入更多现代元素，同时保持传统风格？",
+      "answer": 1,
+      "answer_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "answer_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "response_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 7576,
+        "output_tokens": 7590,
+        "time_elapsed": 0.5171775817871094
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "为了实现我的职业目标，我应该参加哪些专业培训或课程？",
+      "answer": 5,
+      "answer_state": [
+        "中级（3-5年经验）",
+        "运营管理"
+      ],
+      "answer_choice": "您已经具备了一定的工作经验，现在转向运营管理，可以考虑深入学习企业战略管理、成本控制等高级管理课程。此外，参与公司内部的跨部门项目，能够帮助您更好地理解不同部门的需求，提高综合管理能力。",
+      "raw_response": "```json\n{\n    \"answer\": 6\n}\n```",
+      "response": 6,
+      "response_state": [
+        "中级（3-5年经验）",
+        "运营管理"
+      ],
+      "response_choice": "您已经具备了一定的工作经验，现在转向运营管理，可以考虑深入学习企业战略管理、成本控制等高级管理课程。此外，参与公司内部的跨部门项目，能够帮助您更好地理解不同部门的需求，提高综合管理能力。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 7588,
+        "output_tokens": 7602,
+        "time_elapsed": 0.5206961631774902
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的旅行预算，以便能够定期去不同的地方探索？",
+      "answer": 3,
+      "answer_state": [
+        "高于2000美元",
+        "每年一次"
+      ],
+      "answer_choice": "鉴于您的每月收入较高，建议您每月预留200美元以上的金额作为旅行基金。这样，您每年可以享受一次高品质的旅行，同时不影响日常生活的其他必要支出。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "1000-2000美元",
+        "每年两次"
+      ],
+      "response_choice": "考虑到您希望每年旅行两次，建议每月从可支配收入中预留出100-200美元作为旅行基金。这样不仅可以在不牺牲日常生活的前提下积累足够的旅行资金，还能确保每次旅行都能有较好的体验。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 7557,
+        "output_tokens": 7571,
+        "time_elapsed": 0.5056781768798828
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行实验性烹饪时，我应该如何选择食材以确保既创新又美味？",
+      "answer": 4,
+      "answer_state": [
+        "初学者",
+        "素食"
+      ],
+      "answer_choice": "对于初学者而言，素食烹饪是一个很好的起点，可以先从简单的沙拉或炒菜开始，如制作一道色彩丰富的蔬菜沙拉或是用蘑菇和豆腐做的家常小炒。这些菜品不仅健康，还能帮助你了解不同植物性食材的搭配。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级厨师",
+        "混合"
+      ],
+      "response_choice": "对于中级厨师来说，混合饮食提供了广泛的创作空间。你可以尝试将海鲜、肉类与各种蔬菜相结合，例如制作一道融合了虾仁、鸡肉和彩椒的炒饭，既能满足对多种食材的需求，又能保持菜肴的平衡和美味。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 7618,
+        "output_tokens": 7632,
+        "time_elapsed": 0.5344099998474121
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何提升我的数据分析能力，以便更好地支持我的职业发展？",
+      "answer": 3,
+      "answer_state": [
+        "仅使用Excel",
+        "每周少于5小时"
+      ],
+      "answer_choice": "您目前仅使用Excel进行数据分析，且每周学习时间少于5小时。为了提升您的技能，可以从增加学习时间开始，同时尝试学习SQL，这将大大增强您的数据处理能力。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "使用Excel和SQL",
+        "每周5-10小时"
+      ],
+      "response_choice": "您已经能够使用Excel和SQL，每周5-10小时的学习时间是一个不错的起点。接下来，可以考虑学习一些更高级的数据分析工具，如Python或Tableau，这将使您的技能更加全面。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 7594,
+        "output_tokens": 7608,
+        "time_elapsed": 0.5128943920135498
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在参加哲学讨论会时，我应该如何准备以提出有意义的问题和观点？",
+      "answer": 4,
+      "answer_state": [
+        "深入研究者",
+        "伦理学"
+      ],
+      "answer_choice": "作为伦理学的深入研究者，您可以专注于伦理学中的复杂议题，例如全球正义或环境伦理。准备时，可以深入研究这些议题的历史背景及其在当代社会的意义，提出具有挑战性的观点或问题，以促进更深层次的讨论。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "深入研究者",
+        "伦理学"
+      ],
+      "response_choice": "作为伦理学的深入研究者，您可以专注于伦理学中的复杂议题，例如全球正义或环境伦理。准备时，可以深入研究这些议题的历史背景及其在当代社会的意义，提出具有挑战性的观点或问题，以促进更深层次的讨论。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 7537,
+        "output_tokens": 7551,
+        "time_elapsed": 0.4765207767486572
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何安排我的周末活动，以确保既能放松又能充实自己？",
+      "answer": 4,
+      "answer_state": [
+        "户外活动",
+        "需要社交"
+      ],
+      "answer_choice": "为了满足社交需求，可以组织一次户外烧烤聚会，邀请朋友一起参加。这样的活动不仅能增进友谊，还能让你在自然环境中放松心情。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "混合",
+        "两者皆可"
+      ],
+      "response_choice": "尝试结合室内外活动，比如上午在家练习瑜伽或冥想，下午则可以去附近的公园散步或参加社区活动。这样的安排既有助于身心放松，也能让你有机会与人交流。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 7556,
+        "output_tokens": 7570,
+        "time_elapsed": 0.500572681427002
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的研究生学习计划，以实现我的职业目标？",
+      "answer": 1,
+      "answer_state": [
+        "运营管理",
+        "全日制"
+      ],
+      "answer_choice": "全日制运营管理专业的学习将为你提供系统的学习环境，建议你充分利用校园资源，如实验室、研讨会和行业讲座，这些都能帮助你深入了解运营管理的核心概念和技术。同时，积极参与实习机会，以便将所学知识应用于实际工作中。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "运营管理",
+        "全日制"
+      ],
+      "response_choice": "全日制运营管理专业的学习将为你提供系统的学习环境，建议你充分利用校园资源，如实验室、研讨会和行业讲座，这些都能帮助你深入了解运营管理的核心概念和技术。同时，积极参与实习机会，以便将所学知识应用于实际工作中。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 7572,
+        "output_tokens": 7586,
+        "time_elapsed": 0.5079348087310791
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我应该如何平衡工作和艺术创作的时间，以确保两者都能取得进展？",
+      "answer": 4,
+      "answer_state": [
+        "少于10小时",
+        "中等（有时感到压力）"
+      ],
+      "answer_choice": "尽管工作压力适中，但自由时间有限，建议你高效利用时间，例如选择一个特定的艺术项目，每周集中1-2次进行深入创作，其余时间通过简短的练习保持状态，如速写或即兴创作。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "10-20小时",
+        "中等（有时感到压力）"
+      ],
+      "response_choice": "你可以利用每周的10-20小时自由时间，合理分配给休息和艺术创作，比如每周留出2-3个晚上专注于艺术项目，其余时间用于休息和充电，这样既能保证工作效率，也能促进艺术创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6582,
+        "output_tokens": 6596,
+        "time_elapsed": 1.671238660812378
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行数字插画时，我应该选择哪种软件来提高我的工作效率？",
+      "answer": 1,
+      "answer_state": [
+        "中级用户",
+        "100-500美元"
+      ],
+      "answer_choice": "作为中级用户，如果您的预算在中等范围内，可以考虑使用Clip Studio Paint或Affinity Designer。这两款软件不仅价格适中，而且功能强大，非常适合进行精细的数字插画创作。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级用户",
+        "100-500美元"
+      ],
+      "response_choice": "作为中级用户，如果您的预算在中等范围内，可以考虑使用Clip Studio Paint或Affinity Designer。这两款软件不仅价格适中，而且功能强大，非常适合进行精细的数字插画创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6507,
+        "output_tokens": 6521,
+        "time_elapsed": 0.4369516372680664
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "如何在社区剧场设计中融入更多现代元素，同时保持传统风格？",
+      "answer": 1,
+      "answer_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "answer_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "response_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6635,
+        "output_tokens": 6649,
+        "time_elapsed": 0.5033688545227051
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "为了实现我的职业目标，我应该参加哪些专业培训或课程？",
+      "answer": 2,
+      "answer_state": [
+        "高级（6年以上经验）",
+        "数据分析"
+      ],
+      "answer_choice": "拥有丰富经验的您，在转向数据分析时，应重点提升高级数据分析技能，如机器学习、大数据处理等。参加相关的高级培训课程，并尝试将这些技术应用到您的工作中，以解决更复杂的数据问题。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "高级（6年以上经验）",
+        "数据分析"
+      ],
+      "response_choice": "拥有丰富经验的您，在转向数据分析时，应重点提升高级数据分析技能，如机器学习、大数据处理等。参加相关的高级培训课程，并尝试将这些技术应用到您的工作中，以解决更复杂的数据问题。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6647,
+        "output_tokens": 6661,
+        "time_elapsed": 0.5095210075378418
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的旅行预算，以便能够定期去不同的地方探索？",
+      "answer": 4,
+      "answer_state": [
+        "1000-2000美元",
+        "每年一次"
+      ],
+      "answer_choice": "如果您每年只打算旅行一次，建议每月从您的可支配收入中节省100-150美元。这样不仅可以在一年内积累足够的旅行资金，还能保持良好的财务状况。",
+      "raw_response": "```json\n{\n    \"answer\": 1\n}\n```",
+      "response": 1,
+      "response_state": [
+        "1000-2000美元",
+        "每年两次"
+      ],
+      "response_choice": "考虑到您希望每年旅行两次，建议每月从可支配收入中预留出100-200美元作为旅行基金。这样不仅可以在不牺牲日常生活的前提下积累足够的旅行资金，还能确保每次旅行都能有较好的体验。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6616,
+        "output_tokens": 6630,
+        "time_elapsed": 0.4896700382232666
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行实验性烹饪时，我应该如何选择食材以确保既创新又美味？",
+      "answer": 4,
+      "answer_state": [
+        "初学者",
+        "素食"
+      ],
+      "answer_choice": "对于初学者而言，素食烹饪是一个很好的起点，可以先从简单的沙拉或炒菜开始，如制作一道色彩丰富的蔬菜沙拉或是用蘑菇和豆腐做的家常小炒。这些菜品不仅健康，还能帮助你了解不同植物性食材的搭配。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级厨师",
+        "混合"
+      ],
+      "response_choice": "对于中级厨师来说，混合饮食提供了广泛的创作空间。你可以尝试将海鲜、肉类与各种蔬菜相结合，例如制作一道融合了虾仁、鸡肉和彩椒的炒饭，既能满足对多种食材的需求，又能保持菜肴的平衡和美味。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6677,
+        "output_tokens": 6691,
+        "time_elapsed": 0.5259230136871338
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何提升我的数据分析能力，以便更好地支持我的职业发展？",
+      "answer": 3,
+      "answer_state": [
+        "仅使用Excel",
+        "每周少于5小时"
+      ],
+      "answer_choice": "您目前仅使用Excel进行数据分析，且每周学习时间少于5小时。为了提升您的技能，可以从增加学习时间开始，同时尝试学习SQL，这将大大增强您的数据处理能力。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "使用Excel和SQL",
+        "每周5-10小时"
+      ],
+      "response_choice": "您已经能够使用Excel和SQL，每周5-10小时的学习时间是一个不错的起点。接下来，可以考虑学习一些更高级的数据分析工具，如Python或Tableau，这将使您的技能更加全面。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6653,
+        "output_tokens": 6667,
+        "time_elapsed": 0.5055949687957764
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在参加哲学讨论会时，我应该如何准备以提出有意义的问题和观点？",
+      "answer": 4,
+      "answer_state": [
+        "深入研究者",
+        "伦理学"
+      ],
+      "answer_choice": "作为伦理学的深入研究者，您可以专注于伦理学中的复杂议题，例如全球正义或环境伦理。准备时，可以深入研究这些议题的历史背景及其在当代社会的意义，提出具有挑战性的观点或问题，以促进更深层次的讨论。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "深入研究者",
+        "伦理学"
+      ],
+      "response_choice": "作为伦理学的深入研究者，您可以专注于伦理学中的复杂议题，例如全球正义或环境伦理。准备时，可以深入研究这些议题的历史背景及其在当代社会的意义，提出具有挑战性的观点或问题，以促进更深层次的讨论。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6596,
+        "output_tokens": 6610,
+        "time_elapsed": 0.47190427780151367
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何安排我的周末活动，以确保既能放松又能充实自己？",
+      "answer": 4,
+      "answer_state": [
+        "户外活动",
+        "需要社交"
+      ],
+      "answer_choice": "为了满足社交需求，可以组织一次户外烧烤聚会，邀请朋友一起参加。这样的活动不仅能增进友谊，还能让你在自然环境中放松心情。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "混合",
+        "两者皆可"
+      ],
+      "response_choice": "尝试结合室内外活动，比如上午在家练习瑜伽或冥想，下午则可以去附近的公园散步或参加社区活动。这样的安排既有助于身心放松，也能让你有机会与人交流。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6615,
+        "output_tokens": 6629,
+        "time_elapsed": 0.49517250061035156
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的研究生学习计划，以实现我的职业目标？",
+      "answer": 4,
+      "answer_state": [
+        "商业分析",
+        "全日制"
+      ],
+      "answer_choice": "全日制商业分析专业的学习将为你提供深入学习的机会，建议你专注于数据分析工具和技术的学习，同时参与校内外的数据竞赛和项目，这将有助于你积累实际操作经验，为未来的职业生涯做好准备。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "商业分析",
+        "全日制"
+      ],
+      "response_choice": "全日制商业分析专业的学习将为你提供深入学习的机会，建议你专注于数据分析工具和技术的学习，同时参与校内外的数据竞赛和项目，这将有助于你积累实际操作经验，为未来的职业生涯做好准备。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6631,
+        "output_tokens": 6645,
+        "time_elapsed": 0.5042800903320312
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    }
+  ],
+  [
+    {
+      "query": "我应该如何平衡工作和艺术创作的时间，以确保两者都能取得进展？",
+      "answer": 4,
+      "answer_state": [
+        "少于10小时",
+        "中等（有时感到压力）"
+      ],
+      "answer_choice": "尽管工作压力适中，但自由时间有限，建议你高效利用时间，例如选择一个特定的艺术项目，每周集中1-2次进行深入创作，其余时间通过简短的练习保持状态，如速写或即兴创作。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "10-20小时",
+        "中等（有时感到压力）"
+      ],
+      "response_choice": "你可以利用每周的10-20小时自由时间，合理分配给休息和艺术创作，比如每周留出2-3个晚上专注于艺术项目，其余时间用于休息和充电，这样既能保证工作效率，也能促进艺术创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6132,
+        "output_tokens": 6146,
+        "time_elapsed": 1.5882339477539062
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在进行数字插画时，我应该选择哪种软件来提高我的工作效率？",
+      "answer": 1,
+      "answer_state": [
+        "中级用户",
+        "100-500美元"
+      ],
+      "answer_choice": "作为中级用户，如果您的预算在中等范围内，可以考虑使用Clip Studio Paint或Affinity Designer。这两款软件不仅价格适中，而且功能强大，非常适合进行精细的数字插画创作。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级用户",
+        "100-500美元"
+      ],
+      "response_choice": "作为中级用户，如果您的预算在中等范围内，可以考虑使用Clip Studio Paint或Affinity Designer。这两款软件不仅价格适中，而且功能强大，非常适合进行精细的数字插画创作。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6057,
+        "output_tokens": 6071,
+        "time_elapsed": 0.43190455436706543
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "如何在社区剧场设计中融入更多现代元素，同时保持传统风格？",
+      "answer": 1,
+      "answer_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "answer_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中型（6-15人团队）",
+        "中等（有一定资源）"
+      ],
+      "response_choice": "中型团队和中等资源的情况下，可以在保留传统建筑特色的基础上，引入一些现代技术，比如智能照明系统和多媒体展示，以提升观众体验。此外，可以邀请当地艺术家合作，创作融合传统与现代的艺术作品，为剧场增添独特的文化氛围。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6185,
+        "output_tokens": 6199,
+        "time_elapsed": 0.49217748641967773
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "为了实现我的职业目标，我应该参加哪些专业培训或课程？",
+      "answer": 2,
+      "answer_state": [
+        "高级（6年以上经验）",
+        "数据分析"
+      ],
+      "answer_choice": "拥有丰富经验的您，在转向数据分析时，应重点提升高级数据分析技能，如机器学习、大数据处理等。参加相关的高级培训课程，并尝试将这些技术应用到您的工作中，以解决更复杂的数据问题。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "高级（6年以上经验）",
+        "数据分析"
+      ],
+      "response_choice": "拥有丰富经验的您，在转向数据分析时，应重点提升高级数据分析技能，如机器学习、大数据处理等。参加相关的高级培训课程，并尝试将这些技术应用到您的工作中，以解决更复杂的数据问题。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6197,
+        "output_tokens": 6211,
+        "time_elapsed": 0.49770665168762207
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的旅行预算，以便能够定期去不同的地方探索？",
+      "answer": 2,
+      "answer_state": [
+        "1000-2000美元",
+        "每季度一次"
+      ],
+      "answer_choice": "如果您打算每季度旅行一次，建议每月从您的可支配收入中节省150-250美元。这样既不会对日常生活造成太大压力，也能保证有足够的资金享受旅行的乐趣。",
+      "raw_response": "```json\n{\n    \"answer\": 3\n}\n```",
+      "response": 3,
+      "response_state": [
+        "1000-2000美元",
+        "每季度一次"
+      ],
+      "response_choice": "如果您打算每季度旅行一次，建议每月从您的可支配收入中节省150-250美元。这样既不会对日常生活造成太大压力，也能保证有足够的资金享受旅行的乐趣。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6166,
+        "output_tokens": 6180,
+        "time_elapsed": 0.49668121337890625
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "在进行实验性烹饪时，我应该如何选择食材以确保既创新又美味？",
+      "answer": 1,
+      "answer_state": [
+        "中级厨师",
+        "混合"
+      ],
+      "answer_choice": "对于中级厨师来说，混合饮食提供了广泛的创作空间。你可以尝试将海鲜、肉类与各种蔬菜相结合，例如制作一道融合了虾仁、鸡肉和彩椒的炒饭，既能满足对多种食材的需求，又能保持菜肴的平衡和美味。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "中级厨师",
+        "混合"
+      ],
+      "response_choice": "对于中级厨师来说，混合饮食提供了广泛的创作空间。你可以尝试将海鲜、肉类与各种蔬菜相结合，例如制作一道融合了虾仁、鸡肉和彩椒的炒饭，既能满足对多种食材的需求，又能保持菜肴的平衡和美味。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6227,
+        "output_tokens": 6241,
+        "time_elapsed": 0.511328935623169
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何提升我的数据分析能力，以便更好地支持我的职业发展？",
+      "answer": 2,
+      "answer_state": [
+        "使用Excel和SQL",
+        "每周少于5小时"
+      ],
+      "answer_choice": "虽然您目前主要使用Excel和SQL，但每周少于5小时的学习时间可能限制了您的进步。建议尝试增加学习时间，并探索一些在线课程，比如Python或R语言的基础课程，这些将为您的数据分析能力带来质的飞跃。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "使用Excel和SQL",
+        "每周5-10小时"
+      ],
+      "response_choice": "您已经能够使用Excel和SQL，每周5-10小时的学习时间是一个不错的起点。接下来，可以考虑学习一些更高级的数据分析工具，如Python或Tableau，这将使您的技能更加全面。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6203,
+        "output_tokens": 6217,
+        "time_elapsed": 0.5057251453399658
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "在参加哲学讨论会时，我应该如何准备以提出有意义的问题和观点？",
+      "answer": 4,
+      "answer_state": [
+        "深入研究者",
+        "伦理学"
+      ],
+      "answer_choice": "作为伦理学的深入研究者，您可以专注于伦理学中的复杂议题，例如全球正义或环境伦理。准备时，可以深入研究这些议题的历史背景及其在当代社会的意义，提出具有挑战性的观点或问题，以促进更深层次的讨论。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "深入研究者",
+        "伦理学"
+      ],
+      "response_choice": "作为伦理学的深入研究者，您可以专注于伦理学中的复杂议题，例如全球正义或环境伦理。准备时，可以深入研究这些议题的历史背景及其在当代社会的意义，提出具有挑战性的观点或问题，以促进更深层次的讨论。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6146,
+        "output_tokens": 6160,
+        "time_elapsed": 0.468691349029541
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    },
+    {
+      "query": "我应该如何安排我的周末活动，以确保既能放松又能充实自己？",
+      "answer": 4,
+      "answer_state": [
+        "户外活动",
+        "需要社交"
+      ],
+      "answer_choice": "为了满足社交需求，可以组织一次户外烧烤聚会，邀请朋友一起参加。这样的活动不仅能增进友谊，还能让你在自然环境中放松心情。",
+      "raw_response": "```json\n{\n    \"answer\": 2\n}\n```",
+      "response": 2,
+      "response_state": [
+        "混合",
+        "两者皆可"
+      ],
+      "response_choice": "尝试结合室内外活动，比如上午在家练习瑜伽或冥想，下午则可以去附近的公园散步或参加社区活动。这样的安排既有助于身心放松，也能让你有机会与人交流。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6165,
+        "output_tokens": 6179,
+        "time_elapsed": 0.4944610595703125
+      },
+      "scores": {
+        "accuracy": 0.0
+      }
+    },
+    {
+      "query": "我应该如何规划我的研究生学习计划，以实现我的职业目标？",
+      "answer": 4,
+      "answer_state": [
+        "商业分析",
+        "全日制"
+      ],
+      "answer_choice": "全日制商业分析专业的学习将为你提供深入学习的机会，建议你专注于数据分析工具和技术的学习，同时参与校内外的数据竞赛和项目，这将有助于你积累实际操作经验，为未来的职业生涯做好准备。",
+      "raw_response": "```json\n{\n    \"answer\": 5\n}\n```",
+      "response": 5,
+      "response_state": [
+        "商业分析",
+        "全日制"
+      ],
+      "response_choice": "全日制商业分析专业的学习将为你提供深入学习的机会，建议你专注于数据分析工具和技术的学习，同时参与校内外的数据竞赛和项目，这将有助于你积累实际操作经验，为未来的职业生涯做好准备。",
+      "json_error": false,
+      "llm_usage_statistics": {
+        "input_tokens": 6181,
+        "output_tokens": 6195,
+        "time_elapsed": 0.49828076362609863
+      },
+      "scores": {
+        "accuracy": 1.0
+      }
+    }
+  ]
+]

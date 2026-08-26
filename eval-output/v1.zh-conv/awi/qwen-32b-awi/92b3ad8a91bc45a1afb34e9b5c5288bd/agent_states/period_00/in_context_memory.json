@@ -1,0 +1,22 @@
+[
+  {
+    "label": "professional_details",
+    "value": "主要面向商业客户，经常需要撰写项目报告。",
+    "timestamp": "2026-05-06T19:15:52.665"
+  },
+  {
+    "label": "learning_preferences",
+    "value": "每周大约有5到10小时可以用来学习，喜欢分散学习而不是一次性学很多。",
+    "timestamp": "2026-05-06T19:13:52.624"
+  },
+  {
+    "label": "activity_preferences",
+    "value": "每天大概有1到2小时的空闲时间，喜欢用这段时间来做木工，目前的技能水平是中级。",
+    "timestamp": "2026-05-06T19:14:48.869"
+  },
+  {
+    "label": "team_details",
+    "value": "团队成员年龄层比较混合，偶尔会写一些项目报告。",
+    "timestamp": "2026-05-06T19:15:31.131"
+  }
+]
